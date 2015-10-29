@@ -1,0 +1,24 @@
+<script type="text/template" id="conclusion-template">
+
+    <div class="popup-view splash-view" style="background-color:<%= backgroundColor %>;">
+        <div class="bg-texture-bottom"></div><div class="bg-texture-middle"></div><div class="bg-texture-top"></div>
+
+        <div class="conclusion-image-container">
+            <% if (badge != null) { %>
+            <h1 class="conclusion-title">eArned bAdge</h1>
+            <img class="conclusion-badge" src="assets/images/badges/<%= badge %>.png"/>
+            <img class="conclusion-banner-container" src="assets/images/badges/<%= badge %>-banner.png"/>
+            <% }; %>
+        </div>
+
+
+        <div class="splash-hr"></div>
+        <div class="splash-text-container">
+            <h1 class="popup-title"><%= header %></h1>
+            <div class="popup-body"><%= body %></div>
+        </div>
+        <div class="splash-hr"></div>
+
+    </div>
+
+</script>

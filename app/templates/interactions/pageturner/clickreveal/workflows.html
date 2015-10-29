@@ -1,0 +1,19 @@
+<script type="text/template" id="cr-workflows-template">
+
+    
+    <div id="cr-workflows-text-box" class="reveal-text-box sketch-box-solid">
+        <div class="top"></div><div class="right"></div><div class="bottom"></div><div class="left"></div><div class="center"></div>
+        <div class="content"></div>
+        <div class="reveal-text-pointer"></div>
+    </div>
+
+    <div id="cr-workflows-items-container" class="reveal-items-container">
+        <% _.each(items, function (item, i) { %>
+            <div class="reveal-item" data-id="<%= i %>">
+
+            </div>
+        <% }); %>
+    </div>
+
+
+</script>

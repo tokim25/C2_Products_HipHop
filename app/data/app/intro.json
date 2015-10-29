@@ -1,0 +1,32 @@
+{
+    "name": "School of Rock",
+
+    "assetManifest": [
+
+    ],
+
+    "modulename": "intro",
+
+    "backgroundColor": "#336699",
+
+    "text": {
+        "roleChooser": {
+            "label": "Hey Rocker! To get started, choose your role and enter your name:",
+            "roles": [
+                {"id": "national", "title": "National"},
+                {"id": "local", "title": "Local"},
+                {"id": "inside", "title": "Inside"},
+                {"id": "performance", "title": "Performance"},
+                {"id": "anz", "title": "ANZ"}
+            ]
+        },
+        "splash": {
+            "header": "Welcome",
+            "body": [
+                "<p>Welcome 1...</p>",
+                "<p>Welcome 2...</p>",
+                "<p>Welcome 3...</p>"
+            ]
+        }
+    }
+}

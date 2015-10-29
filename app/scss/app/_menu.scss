@@ -1,0 +1,244 @@
+#menu-view {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  max-width: 1500px;
+  max-height: 900px;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+#menu-content {
+  position: absolute;
+  width: 100vw;
+  max-width: $max-width;
+  height: 5400px;
+  //overflow: hidden;
+}
+
+.menu-button {
+
+  padding-left: 30px;
+  position: relative;
+  cursor: pointer;
+
+  & p:hover {
+    margin-left: 5px;
+    text-decoration: underline;
+  }
+  & p {
+    transition: margin .2s;
+  }
+
+  & .status-icon {
+    position: absolute;
+    left: 8px;
+    top: -2px;
+    width: 16px;
+    height: 20px;
+    background: url('../assets/images/menu/menu-status-icons.png') no-repeat;
+  }
+
+  &.locked {
+    & p {
+      opacity: 0.6;
+    }
+    cursor: default;
+    pointer-events: none;
+    & .status-icon {
+      background-position: 0px -48px;
+    }
+  }
+  &.not-started.locked {
+    opacity: 0.6;
+    cursor: default;
+    pointer-events: none;
+    & .status-icon {
+      background-position: 0px -60px;
+    }
+  }
+  &.not-started {
+    & .status-icon {
+      background-position: 0px 0px;
+    }
+  }
+  &.started {
+    & .status-icon {
+      background-position: 0px -20px;
+    }
+  }
+  &.completed {
+    & .status-icon {
+      background-position: 0px -40px;
+    }
+  }
+}
+
+
+.menu-scroll-container {
+  @include horizontal-align();
+  width: 1200px;
+}
+
+.menu-path {
+  fill:none;
+  stroke-width:6;
+  stroke:#fff;
+  stroke-miterlimit:10;
+}
+
+.menu-setlist {
+  min-width: 350px;
+  min-height: 200px;
+}
+
+.setlist-box {
+
+  &#setlist-welcome {
+    background: url(../assets/images/menu/setlist/welcome-bg.png) no-repeat;
+    width: 387px;
+    height: 205px;
+    & .content {
+      left: 45px;
+      top: 30px;
+    }
+  }
+
+  &#setlist-pandora-story {
+    background: url(../assets/images/menu/setlist/pandora-story-bg.png) no-repeat;
+    width: 387px;
+    height: 214px;
+    & .content {
+      left: 15px;
+      top: 30px;
+    }
+  }
+
+  &#setlist-introcs {
+    background: url(../assets/images/menu/setlist/introcs-bg.png) no-repeat;
+    width: 417px;
+    height: 228px;
+    & .content {
+      left: 45px;
+      top: 40px;
+    }
+  }
+
+  &#setlist-process {
+    background: url(../assets/images/menu/setlist/process-bg.png) no-repeat;
+    width: 375px;
+    height: 328px;
+    & .content {
+      left: 70px;
+      top: 90px;
+    }
+  }
+
+  &#setlist-workflow {
+    background: url(../assets/images/menu/setlist/workflow-bg.png) no-repeat;
+    width: 415px;
+    height: 335px;
+    & .content {
+      left: 25px;
+      top: 65px;
+    }
+  }
+
+  & .content {
+    position: relative;
+    box-sizing: border-box;
+    padding-left: 40px;
+    padding-top: 20px;
+
+    & h2 {
+      font-family: $font-h1;
+      font-size: 3.2em;
+      font-weight: 400;
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    & p, li, ul {
+
+      font-size: 2em;
+      color: #333;
+      font-family: $font-body;
+
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    & ul {
+      margin-left: 1em;
+    }
+  }
+}
+
+.menu-banner {
+  pointer-events: none;
+}
+
+#cloud-guitar2 {
+  width: 714px;
+  height: 620px;
+  & :first-child {
+    display: block;
+    position: absolute;
+    bottom: 0px;
+    @include horizontal-align();
+  }
+  & :last-child {
+    display: block;
+    position: absolute;
+    top: 0px;
+
+  }
+}
+
+#cloud-guitar1 {
+  width: 600px;
+  height: 520px;
+  & :first-child {
+    display: block;
+    position: absolute;
+    bottom: 0px;
+    @include horizontal-align();
+  }
+  & :last-child {
+    display: block;
+    position: absolute;
+    top: 0px;
+    width: 600px;
+    height: auto;
+    @include scaleX(-1);
+  }
+}
+
+#tv {
+  background: url(../assets/images/menu/tv.png);
+  width: 505px;
+  height: 629px;
+  & #tv-screen {
+    background: url(../assets/images/menu/tv-screen.png) no-repeat;
+    position: absolute;
+    width: 204px;
+    height: 148px;
+    left: 110px;
+    top: 250px;
+  }
+}
+#dial-eleven {
+  width: 424px;
+  height: 184px;
+  background: url(../assets/images/menu/dial-eleven-bg.png);
+  & img {
+    display: block;
+    top: 0px;
+    position: absolute;
+  }
+}
+
+#snapshot {
+  background: url(../assets/images/menu/snapshot.png) no-repeat;
+  width: 170px;
+  height: 196px;
+}
+

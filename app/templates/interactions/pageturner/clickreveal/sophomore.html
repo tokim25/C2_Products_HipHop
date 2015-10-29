@@ -1,0 +1,17 @@
+<script type="text/template" id="cr-sophomore-template">
+
+    
+    <div id="cr-sophomore-text-box" class="reveal-text-box sketch-box-solid">
+        <div class="top"></div><div class="right"></div><div class="bottom"></div><div class="left"></div><div class="center"></div>
+        <div class="content"></div>
+        <div class="reveal-text-pointer"></div>
+    </div>
+
+    <div id="cr-sophomore-items-container" class="reveal-items-container">
+        <% _.each(items, function (item, i) { %>
+            <div class="reveal-item" id="reveal-item<%= i + 1 %>" data-id="<%= i %>"></div>
+        <% }); %>
+    </div>
+
+
+</script>

@@ -1,0 +1,574 @@
+.popup-container {
+  //position: absolute;
+  //top: 0px;
+  //left: 0px;
+  //width: 100vw;
+  //height: 100vh;
+  //pointer-events: none;
+}
+
+.generic-popup {
+  position: absolute;
+  max-width: 400px;
+  @include border-radius(6px);
+  @include center-align();
+
+  background: whitesmoke;
+  padding: 20px 30px;
+  margin: 0 auto;
+}
+
+.popup-view {
+  & h1 {
+    font-family: $font-h1;
+    font-size: 2.8em;
+  }
+
+  & p, li {
+    font-family: $font-body;
+    font-size: 1.6em;
+    font-weight: 400;
+  }
+
+  //pointer-events: all;
+}
+
+.text-popup {
+  position: absolute;
+  max-width: 400px;
+
+  & h1 {
+    color: white;
+  }
+
+  & p, li {
+    color: white;
+  }
+}
+
+.sketch-popup-400 {
+  position: absolute;
+  width: 404px;
+  box-sizing: border-box;
+  height: 300px;
+  background-image: url('../assets/images/ui/popup/sketch-bottom-400.png'), url('../assets/images/ui/popup/sketch-top-400.png');
+  background-position: left bottom, left top;
+  background-repeat: no-repeat;
+
+
+  & .content {
+    padding: 20px;
+  }
+
+  & .sketch-popup-mid {
+    background-image: url('../assets/images/ui/popup/sketch-mid-400.png');
+    position: absolute;
+    width: 404px;
+    top: 20px;
+    bottom: 20px;
+  }
+
+  & h1 {
+    color: white;
+  }
+
+  & p, li {
+    color: white;
+  }
+}
+
+.sketch-popup-250 {
+  position: absolute;
+  width: 250px;
+  box-sizing: border-box;
+  min-height: 45px;
+  background-image: url(../assets/images/ui/popup/sketch-bottom-250.png), url(../assets/images/ui/popup/sketch-top-250.png);
+  background-position: left bottom, left top;
+  background-repeat: no-repeat;
+
+
+  & .content {
+    padding: 20px;
+  }
+
+  & .sketch-popup-mid {
+    background-image: url(../assets/images/ui/popup/sketch-mid-250.png);
+    position: absolute;
+    width: 250px;
+    top: 20px;
+    bottom: 20px;
+  }
+
+
+  & h1 {
+    color: white;
+  }
+
+  & p, li {
+    color: white;
+  }
+}
+
+.tamborine-popup {
+
+  background: url(../assets/images/ui/popup/tamborine.png) no-repeat;
+  width: 615px;
+  height: 615px;
+
+
+  @include horizontal-align();
+  & .content {
+    text-align: center;
+    @include horizontal-align();
+    margin-top: 175px;
+    width: 430px;
+  }
+  & h1, p, li {
+    color: #2c220d;
+  }
+
+  & p, li {
+    font-size: 16px;
+  }
+
+
+  & .popup-button {
+    @include horizontal-align();
+    position: absolute;
+    bottom: 125px;
+  }
+}
+
+.licenseplate-popup {
+
+  background: url(../assets/images/ui/popup/licenseplate.png) no-repeat;
+  width: 554px;
+  height: 293px;
+
+
+  @include horizontal-align();
+  & .content {
+    text-align: center;
+    @include horizontal-align();
+    margin-top: 50px;
+    width: 475px;
+  }
+  & h1, p, li {
+    color: #2c220d;
+  }
+
+  & p, li {
+    font-size: 16px;
+  }
+
+  & .popup-button {
+    @include horizontal-align();
+    position: absolute;
+    bottom: 40px;
+  }
+}
+
+.coins-popup {
+
+  background: url(../assets/images/ui/popup/coins.png) no-repeat;
+  width: 650px;
+  height: 500px;
+
+  @include horizontal-align();
+  & .content {
+    position: absolute;
+    left: 125px;
+    top: 50px;
+    width: 400px;
+  }
+  & h1, p, li {
+    color: #2c220d;
+  }
+  & p {
+    font-size: 1.8em;
+  }
+  & .popup-button {
+    @include horizontal-align();
+    position: absolute;
+    bottom: 115px;
+  }
+}
+
+.marquee-popup {
+  position: absolute;
+  @include rotate(10deg);
+  background: url(../assets/images/ui/popup/marquee.png) no-repeat;
+  width: 600px;
+  height: 280px;
+  & .content {
+    position: absolute;
+    left: 100px;
+    top: 85px;
+    width: 430px;
+  }
+  & h1, p, li {
+    color: #2c220d;
+  }
+  & .popup-button {
+    @include horizontal-align();
+    position: absolute;
+    bottom: 25px;
+    right: 65px;
+  }
+}
+
+.marquee-left-popup {
+  position: absolute;
+
+  background: url(../assets/images/ui/popup/marquee-left.png) no-repeat;
+  width: 630px;
+  height: 310px;
+
+  &.incorrect {
+    background-position: 0px -310px;
+  }
+
+  & .content {
+    position: absolute;
+    left: 75px;
+    top: 90px;
+    width: 430px;
+  }
+  & h1, p, li {
+    color: #2c220d;
+  }
+  & .popup-button {
+    position: absolute;
+    bottom: 45px;
+    right: 110px;
+    left: auto;
+  }
+}
+
+.marquee-hang-popup {
+  position: absolute;
+  @include rotate(-5deg);
+
+  background: url(../assets/images/ui/popup/marquee-hang.png) no-repeat;
+  width: 630px;
+  height: 850px;
+
+  &.incorrect {
+    background-position: -630px 0px;
+  }
+
+  & .content {
+    position: absolute;
+    left: 115px;
+    top: 650px;
+    width: 430px;
+  }
+  & h1, p, li {
+    color: #2c220d;
+  }
+  & .popup-button {
+    position: absolute;
+    bottom: 45px;
+    right: 110px;
+    left: auto;
+  }
+}
+
+.vintagemarquee-popup {
+  position: absolute;
+  background: url(../assets/images/ui/popup/vintagemarquee.png) no-repeat;
+  width: 707px;
+  height: 527px;
+  & .content {
+    position: absolute;
+    left: 260px;
+    top: 220px;
+    width: 340px;
+    @include rotate(7deg);
+  }
+  & h1, p, li {
+    color: #2c220d;
+  }
+  & .popup-button {
+    position: absolute;
+    bottom: 110px;
+    right: 125px;
+  }
+}
+
+.pick-popup {
+  @include center-align();
+  background: url(../assets/images/ui/popup/pick.png) no-repeat;
+  width: 500px;
+  height: 550px;
+  & .content {
+    position: absolute;
+    left: 120px;
+    top: 100px;
+    width: 260px;
+    text-align: center;
+
+
+  }
+  & h1, p, li {
+    color: white;
+  }
+  & .popup-button {
+    @include horizontal-align();
+    bottom: 175px;
+  }
+}
+
+
+
+.close-x-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  background: url('../assets/images/ui/close-x-button.png') no-repeat;
+  background-position: 0px 0px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  &:hover {
+    background-position: 0px -24px;
+  }
+}
+
+.sketch-box-solid {
+  position: absolute;
+  width: 250px;
+  min-height: 40px;
+  box-sizing: border-box;
+  min-height: 45px;
+  background-image: url(../assets/images/ui/popup/sketchbox_solid/tl.png), url(../assets/images/ui/popup/sketchbox_solid/tr.png), url(../assets/images/ui/popup/sketchbox_solid/br.png), url(../assets/images/ui/popup/sketchbox_solid/bl.png);
+  background-position: left top, right top, right bottom, left bottom;
+  background-repeat: no-repeat;
+
+  & .content {
+    position: relative;
+    padding: 5px 20px;
+
+    & h2 {
+      font-family: $font-h2;
+      font-size: 20px;
+      font-weight: 400;
+      margin-bottom: 5px;
+      color: darkred;
+    }
+
+    & p, li, ul {
+      font-family: $font-body;
+      font-size: 16px;
+      font-weight: 400;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    & ul {
+      margin-left: 1em;
+    }
+  }
+
+  & .center {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+    background: white;
+  }
+
+  & .top {
+    position: absolute;
+    height: 20px;
+    top: 0px;
+    left: 20px;
+    right: 20px;
+    background: url(../assets/images/ui/popup/sketchbox_solid/top.png);
+  }
+
+  & .bottom {
+    position: absolute;
+    height: 20px;
+    bottom: 0px;
+    left: 20px;
+    right: 20px;
+    background: url(../assets/images/ui/popup/sketchbox_solid/bottom.png);
+  }
+
+  & .left {
+    position: absolute;
+    width: 20px;
+    bottom: 20px;
+    top: 20px;
+    left: 0px;
+    background: url(../assets/images/ui/popup/sketchbox_solid/left.png);
+  }
+  & .right {
+    position: absolute;
+    width: 20px;
+    bottom: 20px;
+    top: 20px;
+    right: 0px;
+    background: url(../assets/images/ui/popup/sketchbox_solid/right.png);
+  }
+}
+
+.sketch-box-line-lg {
+  position: absolute;
+  /*width: 1000px;
+  height: 600px;*/
+  min-height: 40px;
+  box-sizing: border-box;
+  min-height: 45px;
+  background-image: url(../assets/images/ui/popup/sketchbox_line_lg/tl.png), url(../assets/images/ui/popup/sketchbox_line_lg/tr.png), url(../assets/images/ui/popup/sketchbox_line_lg/br.png), url(../assets/images/ui/popup/sketchbox_line_lg/bl.png);
+  background-position: left top, right top, right bottom, left bottom;
+  background-repeat: no-repeat;
+
+  & .content {
+    position: relative;
+    padding: 5px 20px;
+
+    & h2 {
+      font-family: $font-h2;
+      font-size: 20px;
+      font-weight: 400;
+      margin-bottom: 5px;
+      color: darkred;
+    }
+
+    & p {
+      font-family: $font-body;
+      font-size: 16px;
+      font-weight: 400;
+      margin-bottom: 10px;
+      color: #333;
+    }
+  }
+
+  & .top {
+    position: absolute;
+    height: 30px;
+    top: 0px;
+    left: 30px;
+    right: 30px;
+    background: url(../assets/images/ui/popup/sketchbox_line_lg/top.png);
+  }
+
+  & .bottom {
+    position: absolute;
+    height: 30px;
+    bottom: 0px;
+    left: 30px;
+    right: 30px;
+    background: url(../assets/images/ui/popup/sketchbox_line_lg/bottom.png);
+  }
+
+  & .left {
+    position: absolute;
+    width: 30px;
+    bottom: 30px;
+    top: 30px;
+    left: 0px;
+    background: url(../assets/images/ui/popup/sketchbox_line_lg/left.png);
+  }
+  & .right {
+    position: absolute;
+    width: 30px;
+    bottom: 30px;
+    top: 30px;
+    right: 0px;
+    background: url(../assets/images/ui/popup/sketchbox_line_lg/right.png);
+  }
+}
+
+.sketch-box-line-med {
+  position: absolute;
+  min-height: 60px;
+  box-sizing: border-box;
+  width: 60px;
+  background-image: url(../assets/images/ui/popup/sketchbox_line_med/tl.png), url(../assets/images/ui/popup/sketchbox_line_med/tr.png), url(../assets/images/ui/popup/sketchbox_line_med/br.png), url(../assets/images/ui/popup/sketchbox_line_med/bl.png);
+  background-position: left top, right top, right bottom, left bottom;
+  background-repeat: no-repeat;
+
+  & .content {
+    position: relative;
+    padding: 5px 20px;
+
+    & h2 {
+      font-family: $font-h2;
+      font-size: 20px;
+      font-weight: 400;
+      margin-bottom: 5px;
+      color: darkred;
+    }
+
+    & p {
+      font-family: $font-body;
+      font-size: 16px;
+      font-weight: 400;
+      margin-bottom: 10px;
+      color: #333;
+    }
+  }
+
+  & .top {
+    position: absolute;
+    height: 30px;
+    top: 0px;
+    left: 30px;
+    right: 30px;
+    background: url(../assets/images/ui/popup/sketchbox_line_med/top.png);
+  }
+
+  & .bottom {
+    position: absolute;
+    height: 30px;
+    bottom: 0px;
+    left: 30px;
+    right: 30px;
+    background: url(../assets/images/ui/popup/sketchbox_line_med/bottom.png);
+  }
+
+  & .left {
+    position: absolute;
+    width: 30px;
+    bottom: 30px;
+    top: 30px;
+    left: 0px;
+    background: url(../assets/images/ui/popup/sketchbox_line_med/left.png);
+  }
+  & .right {
+    position: absolute;
+    width: 30px;
+    bottom: 30px;
+    top: 30px;
+    right: 0px;
+    background: url(../assets/images/ui/popup/sketchbox_line_med/right.png);
+  }
+}
+
+.white-box-transparent {
+  box-sizing: border-box;
+  padding: 20px;
+  & h1 {
+    font-family: $font-h1;
+    font-size: 2.8em;
+    font-weight: 400;
+    margin-bottom: 5px;
+    color: white;
+  }
+
+  & p, li, ul {
+    font-family: $font-body;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    color: white;
+  }
+  & ul {
+    margin-left: 1em;
+  }
+}
+

@@ -1,0 +1,1 @@
+function trace(e,l){if(l=l||0,!(logLevel>l))try{console.log(e)}catch(o){}}var logLevel=3;

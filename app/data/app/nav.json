@@ -1,0 +1,21 @@
+{
+    "name": "Nav",
+    "buttons": [
+        {
+            "label": "Menu",
+            "id": "menu"
+        },
+        {
+            "label": "Badges",
+            "id": "badges"
+        },
+        {
+            "label": "Progress",
+            "id": "progress"
+        },
+        {
+            "label": "Help",
+            "id": "help"
+        }
+    ]
+}

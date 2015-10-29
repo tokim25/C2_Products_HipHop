@@ -1,0 +1,32 @@
+<script type="text/template" id="navview-template">
+
+    <div id="nav-view">
+        <div class="nav-info-container"></div>
+
+        <div id="nav-info-button"></div>
+
+        <div class="nav-slideout-container">
+
+
+            <div class="badge-container slideout-view">
+                <div class="bg-texture-bottom"></div><div class="bg-texture-middle"></div><div class="bg-texture-top"></div>
+
+            </div>
+
+            <div id="progress-view" class="slideout-view">
+                <div class="bg-texture-bottom"></div><div class="bg-texture-middle"></div><div class="bg-texture-top"></div>
+                <img class="slideout-img" src="assets/images/nav/progress.png"/>
+            </div>
+        </div>
+        <div class="nav-sidebar">
+            <% _.each(buttons, function(button, index) { %>
+            <div id="nav-button-<%=button.id%>" data-id="<%=button.id%>" class="nav-button"><%=button.label%></div>
+            <% }); %>
+
+        </div>
+        <div id="nav-main-button"></div>
+
+    </div>
+
+
+</script>

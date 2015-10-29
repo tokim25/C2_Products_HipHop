@@ -1,0 +1,1041 @@
+{
+    "assetManifest": [
+        {"id": "school-of-rock", "src": "assets/images/menu/school-of-rock.png"},
+        {"id": "cloud-dark", "src": "assets/images/menu/cloud-dark.png"},
+        {"id": "cloud-bg", "src": "assets/images/menu/cloud-bg.png"},
+        {"id": "txt-hardcorecenter", "src": "assets/images/menu/txt-hardcorecenter.png"},
+        {"id": "txt-rrplanet", "src": "assets/images/menu/txt-rrplanet.png"},
+        {"id": "txt-scrolldown", "src": "assets/images/menu/txt-scrolldown.png"},
+        {"id": "menu-pick", "src": "assets/images/menu/menu-pick.png"},
+        {"id": "banner-welcome", "src": "assets/images/menu/banner-welcome.png"},
+        {"id": "record-stack", "src": "assets/images/menu/record-stack.png"},
+        {"id": "record-player", "src": "assets/images/menu/record-player.png"},
+        {"id": "record", "src": "assets/images/menu/record.png"},
+        {"id": "record-jacket", "src": "assets/images/menu/record-jacket.png"},
+        {"id": "record-arm", "src": "assets/images/menu/record-arm.png"},
+        {"id": "banner-pandora-story", "src": "assets/images/menu/banner-pandora-story.png"},
+        {"id": "tv", "src": "assets/images/menu/tv.png"},
+        {"id": "tv-screen", "src": "assets/images/menu/tv-screen.png"},
+        {"id": "rock-lives", "src": "assets/images/menu/rock-lives.png"},
+        {"id": "posters", "src": "assets/images/menu/posters.png"},
+        {"id": "banner-introcs", "src": "assets/images/menu/banner-introcs.png"},
+        {"id": "gretsch", "src": "assets/images/menu/gretsch.png"},
+        {"id": "dial-eleven", "src": "assets/images/menu/dial-eleven.png"},
+        {"id": "dial-eleven-bg", "src": "assets/images/menu/dial-eleven-bg.png"},
+        {"id": "banner-process", "src": "assets/images/menu/banner-process.png"},
+        {"id": "polaroid", "src": "assets/images/menu/polaroid.png"},
+        {"id": "snapshot", "src": "assets/images/menu/snapshot.png"},
+        {"id": "txt-shakeit", "src": "assets/images/menu/txt-shakeit.png"},
+        {"id": "vest", "src": "assets/images/menu/vest.png"},
+        {"id": "banner-workflow", "src": "assets/images/menu/banner-workflow.png"},
+        {"id": "guitar-amp", "src": "assets/images/menu/guitar-amp.png"},
+        {"id": "bus", "src": "assets/images/menu/bus.png"},
+        {"id": "pinwheel", "src": "assets/images/menu/pinwheel.png"},
+        {"id": "pedals", "src": "assets/images/menu/pedals.png"}
+    ],
+
+    "backgroundColor": "#1183c3",
+
+    "elements": [
+        {
+            "id": "school-of-rock",
+            "class": "horizontal-center",
+            "el": "<img src='assets/images/menu/school-of-rock.png' />",
+            "props": {
+                "top": "60"
+            }
+        },
+        {
+            "id": "cloud1-bg",
+            "class": "",
+            "el": "<img src='assets/images/menu/cloud-bg.png' />",
+            "props": {
+                "left": "685",
+                "top": "-10"
+            }
+        },
+        {
+            "id": "cloud2-bg",
+            "class": "",
+            "el": "<img src='assets/images/menu/cloud-bg.png' />",
+            "props": {
+                "left": "-115",
+                "top": "70"
+            }
+        },
+        {
+            "id": "txt-hardcorecenter",
+            "class": "",
+            "el": "<img src='assets/images/menu/txt-hardcorecenter.png' />",
+            "props": {
+                "left": "375",
+                "top": "280"
+            }
+        },
+        {
+            "id": "txt-rrplanet",
+            "class": "",
+            "el": "<img src='assets/images/menu/txt-rrplanet.png' />",
+            "props": {
+                "left": "600",
+                "top": "410"
+            }
+        },
+        {
+            "id": "cloud1",
+            "class": "",
+            "el": "<img src='assets/images/menu/cloud-dark.png' />",
+            "props": {
+                "left": "100",
+                "top": "160"
+            }
+        },
+        {
+            "id": "cloud2",
+            "class": "",
+            "el": "<img src='assets/images/menu/cloud-dark.png' />",
+            "props": {
+                "left": "500",
+                "top": "310",
+                "scaleX": -1
+
+            }
+        },
+        {
+            "id": "cloud-guitar1",
+            "class": "",
+            "el": "<div ><img src='assets/images/menu/cloud-guitar1.png'/><img src='assets/images/menu/cloud-dark.png'/></div>",
+            "props": {
+                "left": "-70",
+                "top": "400"
+            }
+        },
+        {
+            "id": "cloud-guitar2",
+            "class": "",
+            "el": "<div ><img src='assets/images/menu/cloud-guitar2.png'/><img src='assets/images/menu/cloud-dark.png'/></div>",
+            "props": {
+                "left": "550",
+                "top": "460",
+                "scale": 0.7
+            }
+        },
+        {
+            "id": "menu-pick",
+            "el": "<img src='assets/images/menu/menu-scroll-pick.png' />",
+            "props": {
+                "top": "572",
+                "left": "45.5%"
+            }
+        },
+        {
+            "id": "line-welcome",
+            "class": "menu-line",
+            "el": "<div><svg x='0' y='0' viewBox='0 0 118 650' enable-background='new 0 0 118 650'><polyline class='menu-path' points='118 0 118 650 0 650 '/></svg></div>",
+            "props": {
+                "left": "495",
+                "top": "709",
+                "width": "118",
+                "height": "650"
+            }
+        },
+        {
+            "id": "setlist-welcome",
+            "class": "menu-setlist setlist-box",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "120",
+                "top": "1255",
+                "rotation": "-5deg"
+            }
+        },
+        {
+            "id": "banner-welcome",
+            "class": "menu-banner",
+            "el": "<img src='assets/images/menu/banner-welcome.png' />",
+            "props": {
+                "left": "-30",
+                "top": "1170"
+            }
+        },
+        {
+            "id": "record-stack",
+            "class": "",
+            "el": "<img src='assets/images/menu/record-stack.png' />",
+            "props": {
+                "left": "680",
+                "top": "1175"
+            }
+        },
+        {
+            "id": "line-pandora-story",
+            "class": "menu-line",
+            "el": "<div><svg x='0' y='0' viewBox='0 0 345 797' enable-background='new 0 0 345.5 797.5'><polyline class='menu-path' points='0.5 0 0.5 252.7 99.1 252.7 99.1 541.9 250.5 541.9 250.5 797 345.5 797 '/></svg></div>",
+            "props": {
+                "left": "323",
+                "top": "1460",
+                "width": "345",
+                "height": "797"
+            }
+        },
+        {
+            "id": "record-player",
+            "class": "",
+            "el": "<img src='assets/images/menu/record-player.png' />",
+            "props": {
+                "left": "-170",
+                "top": "1550"
+            }
+        },
+        {
+            "id": "record",
+            "class": "",
+            "el": "<img src='assets/images/menu/record.png' />",
+            "props": {
+                "left": "582",
+                "top": "1492"
+            }
+        },
+        {
+            "id": "record-jacket",
+            "class": "",
+            "el": "<img src='assets/images/menu/record-jacket.png' />",
+            "props": {
+                "left": "560",
+                "top": "1469",
+                "rotation": "15deg"
+            }
+        },
+        {
+            "id": "record-arm",
+            "class": "",
+            "el": "<img src='assets/images/menu/record-arm.png' />",
+            "props": {
+                "left": "100",
+                "top": "1565",
+                "dr": "40 36"
+            }
+        },
+
+        {
+            "id": "setlist-pandora-story",
+            "class": "menu-setlist setlist-box",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "670",
+                "top": "2155",
+                "rotation": "5deg"
+            }
+        },
+        {
+            "id": "banner-pandora-story",
+            "class": "menu-banner",
+            "el": "<img src='assets/images/menu/banner-pandora-story.png' />",
+            "props": {
+                "left": "755",
+                "top": "2054"
+            }
+        },
+        {
+            "id": "tv",
+            "class": "",
+            "el": "<div><div id='tv-screen'></div></div>",
+            "props": {
+                "left": "63",
+                "top": "2041"
+            }
+        },
+        {
+            "id": "rock-lives",
+            "class": "",
+            "el": "<img src='assets/images/menu/rock-lives.png' />",
+            "props": {
+                "left": "915",
+                "top": "2950"
+            }
+        },
+        {
+            "id": "posters",
+            "class": "",
+            "el": "<img src='assets/images/menu/posters.png' />",
+            "props": {
+                "left": "775",
+                "top": "2450"
+            }
+        },
+
+        {
+            "id": "line-introcs",
+            "class": "menu-line",
+            "el": "<div><svg x='0' y='0' viewBox='0 0 219 724.5' xml:space='preserve' enable-background='new 0 0 219 724.5'><polyline class='menu-path' points='210 0 210 85.1 0.5 85.1 0.5 505.4 218.5 505.4 218.5 724 149.1 724 '/></svg></div>",
+            "props": {
+                "left": "645",
+                "top": "2346",
+                "width": "219",
+                "height": "724"
+            }
+        },
+        {
+            "id": "setlist-introcs",
+            "class": "menu-setlist setlist-box",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "370",
+                "top": "2950",
+                "rotation": "-5deg"
+            }
+        },
+        {
+            "id": "gretsch",
+            "class": "",
+            "el": "<img src='assets/images/menu/gretsch.png' />",
+            "props": {
+                "left": "66",
+                "top": "2748"
+            }
+        },
+        {
+            "id": "banner-introcs",
+            "class": "menu-banner",
+            "el": "<img src='assets/images/menu/banner-introcs.png' />",
+            "props": {
+                "left": "44",
+                "top": "2876"
+            }
+        },
+        {
+            "id": "dial-eleven",
+            "class": "",
+            "el": "<div><img id='dial-eleven-face' src='assets/images/menu/dial-eleven.png' /></div>",
+            "props": {
+                "left": "627",
+                "top": "3250"
+            }
+        },
+
+        {
+            "id": "line-process",
+            "class": "menu-line",
+            "el": "<div><svg x='0' y='0' viewBox='0 0 244.5 559' enable-background='new 0 0 244.5 559'><polyline class='menu-path' points='0.5 0 0.5 486.9 188.3 486.9 188.3 558.5 244.5 558.5 '/></svg></div>",
+            "props": {
+                "left": "565",
+                "top": "3185",
+                "width": "244",
+                "height": "559"
+            }
+        },
+        {
+            "id": "setlist-process",
+            "class": "menu-setlist setlist-box",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "812",
+                "top": "3647",
+                "rotation": "10deg"
+            }
+        },
+        {
+            "id": "banner-process",
+            "class": "menu-banner",
+            "el": "<img src='assets/images/menu/banner-process.png' />",
+            "props": {
+                "left": "728",
+                "top": "3518"
+            }
+        },
+        {
+            "id": "polaroid",
+            "class": "",
+            "el": "<img src='assets/images/menu/polaroid.png' />",
+            "props": {
+                "left": "344",
+                "top": "3744"
+            }
+        },
+        {
+            "id": "snapshot",
+            "class": "",
+            "el": "<div></div>",
+            "props": {
+                "left": "520",
+                "top": "3992"
+            }
+        },
+        {
+            "id": "txt-shakeit",
+            "class": "",
+            "el": "<img src='assets/images/menu/txt-shakeit.png' />",
+            "props": {
+                "left": "722",
+                "top": "3984"
+            }
+        },
+        {
+            "id": "vest",
+            "class": "",
+            "el": "<img src='assets/images/menu/vest.png' />",
+            "props": {
+                "left": "-250",
+                "top": "3400"
+            }
+        },
+
+        {
+            "id": "line-workflow",
+            "class": "menu-line",
+            "el": "<div><svg x='0' y='0' viewBox='0 0 576 740' enable-background='new 0 0 576.2 740.5'><polyline class='menu-path' points='483.8 0 483.8 68.9 575.7 68.9 575.7 417.6 177 417.6 177 740 0 740 '/></svg></div>",
+            "props": {
+                "left": "500",
+                "top": "3990",
+                "width": "576",
+                "height": "740"
+            }
+        },
+        {
+            "id": "setlist-workflow",
+            "class": "menu-setlist setlist-box",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "105",
+                "top": "4600",
+                "rotation": "3deg"
+            }
+        },
+        {
+            "id": "banner-workflow",
+            "class": "menu-banner",
+            "el": "<img src='assets/images/menu/banner-workflow.png' />",
+            "props": {
+                "left": "-40",
+                "top": "4500"
+            }
+        },
+        {
+            "id": "bus",
+            "class": "",
+            "el": "<img src='assets/images/menu/bus.png' />",
+            "props": {
+                "left": "100",
+                "top": "5180"
+            }
+        },
+        {
+            "id": "guitar-amp",
+            "class": "",
+            "el": "<img src='assets/images/menu/guitar-amp.png' />",
+            "props": {
+                "left": "-132",
+                "top": "4518",
+                "pointerEvents": "none"
+            }
+        },
+        {
+            "id": "pinwheel",
+            "class": "",
+            "el": "<img src='assets/images/menu/pinwheel.png' />",
+            "props": {
+                "left": "920",
+                "top": "4700"
+            }
+        },
+        {
+            "id": "pedals",
+            "class": "",
+            "el": "<img src='assets/images/menu/pedals.png' />",
+            "props": {
+                "left": "750",
+                "top": "4550"
+            }
+        }
+
+
+    ],
+
+    "scenes": [
+
+        {
+            "id": "intro",
+            "animations": [
+
+                {
+                    "el": "#menu-pick",
+                    "scene": {
+                        "triggerHook": "onLeave",
+                        "offset": "-600",
+                        "duration": 800
+                    },
+                    "tween": {
+                        "type": "to",
+                        "duration": 0.4,
+                        "props": {
+                            "top": "-=10px",
+                            "repeat": -1,
+                            "yoyo": true,
+                            "ease": "Power1.easeInOut"
+                        }
+                    }
+                },
+                {
+                    "el": "#cloud1",
+                    "scene": {
+                        "triggerHook": "onLeave",
+                        "offset": "-125",
+                        "duration": "90"
+                    },
+                    "tween": {
+                        "type": "to",
+                        "props": {
+                            "left": "-=400px",
+                            "ease": "Circ.easeIn"
+                        }
+                    }
+                },
+                {
+                    "el": "#cloud2",
+                    "scene": {
+                        "triggerHook": "onLeave",
+                        "offset": "-300",
+                        "duration": "100"
+                    },
+                    "tween": {
+                        "type": "to",
+                        "props": {
+                            "left": "+=300px",
+                            "ease": "Circ.easeIn"
+                        }
+                    }
+
+                },
+                {
+                    "el": "#cloud-guitar1",
+                    "scene": {
+                        "offset": "-50",
+                        "duration": 900
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 6,
+                        "props": {
+                            "left": "-=150px",
+                            "repeat": -1,
+                            "yoyo": true,
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+
+                },
+                {
+                    "el": "#cloud-guitar2",
+                    "scene": {
+                        "offset": "-250",
+                        "duration": 900
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 6,
+                        "props": {
+                            "left": "+=150px",
+                            "repeat": -1,
+                            "yoyo": true,
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+
+                }
+            ]
+        },
+        {
+            "id": "welcome",
+            "animations": [
+                {
+                    "el": "#line-welcome .menu-path",
+                    "scene": {
+                        "duration": 750,
+                        "triggerElement": "#line-welcome",
+                        "offset": -150
+                    },
+                    "tween": {
+                        "type": "to",
+
+                        "props": {
+                            "drawSVG": "0 100%",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "#setlist-welcome",
+                    "scene": {
+                        "offset": -125,
+                        "triggerElement": "#banner-welcome"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "scale": 0.8,
+                            "rotation": "-=20deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "#record-jacket",
+                    "scene": {
+                        "offset": 300,
+                        "triggerElement": "#banner-welcome"
+                    },
+                    "tween": {
+                        "type": "to",
+                        "duration": 0.4,
+                        "props": {
+
+                            "rotation": "-=22deg",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "#record",
+                    "scene": {
+                        "offset": 375,
+                        "triggerElement": "#banner-welcome",
+                        "duration": 150
+                    },
+                    "tween": {
+                        "type": "to",
+                        "duration": 1.0,
+                        "props": {
+                            "left": "-=750",
+                            "top": "+=115",
+                            "rotation": "-180deg",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "#record-arm",
+                    "scene": {
+                        "offset": 550,
+                        "triggerElement": "#banner-welcome"
+                    },
+                    "tween": {
+                        "type": "to",
+                        "duration": 0.5,
+                        "props": {
+                            "transformOrigin": "38px 38px",
+                            "rotation": "+=15deg",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "#record",
+                    "scene": {
+                        "offset": 550,
+                        "triggerElement": "#banner-welcome",
+                        "duration": 550
+                    },
+                    "tween": {
+                        "type": "to",
+                        "duration": 3,
+                        "props": {
+                            "rotation": "+=360deg",
+                            "ease": "Linear.easeNone",
+                            "repeat": -1,
+                            "immediateRender": false
+                        }
+                    }
+                }
+
+            ]
+        },
+        {
+            "id": "pandora-story",
+            "animations": [
+                {
+                    "el": "#line-pandora-story .menu-path",
+                    "scene": {
+                        "duration": 550,
+
+                        "triggerElement": "#line-pandora-story"
+                    },
+                    "tween": {
+                        "type": "to",
+
+                        "props": {
+                            "drawSVG": "0 100%",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "#setlist-pandora-story",
+                    "scene": {
+                        "offset": -150,
+                        "triggerElement": "#banner-pandora-story"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "scale": 0.8,
+                            "rotation": "+=15deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "#tv-screen",
+                    "scene": {
+                        "offset": 150,
+                        "triggerElement": "#banner-pandora-story"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+                            "autoAlpha": 0
+                        }
+                    }
+                },
+                {
+                    "el": "#tv-screen",
+                    "scene": {
+                        "offset": 160,
+                        "triggerElement": "#banner-pandora-story",
+                        "duration": 550
+                    },
+                    "tween": {
+                        "type": "to",
+                        "duration": 0.4,
+                        "increments": 2,
+                        "props": {
+                            "backgroundPosition": "0px -298px",
+                            "ease": "SteppedEase",
+                            "repeat": -1
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": "introcs",
+            "animations": [
+                {
+                    "el": "#line-introcs .menu-path",
+                    "scene": {
+                        "duration": 550,
+                        "triggerElement": "#line-introcs"
+                    },
+                    "tween": {
+                        "type": "to",
+
+                        "props": {
+                            "drawSVG": "0 100%",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "#setlist-introcs",
+                    "scene": {
+                        "offset": -75,
+                        "triggerElement": "#banner-introcs"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "scale": 0.8,
+                            "rotation": "-=20deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": "process",
+            "animations": [
+                {
+                    "el": "#line-process .menu-path",
+                    "scene": {
+                        "duration": 550,
+                        "triggerElement": "#line-process"
+                    },
+                    "tween": {
+                        "type": "to",
+
+                        "props": {
+                            "drawSVG": "0 100%",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "#setlist-process",
+                    "scene": {
+                        "offset": 200,
+                        "triggerElement": "#banner-process"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "scale": 0.8,
+                            "rotation": "-=20deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "#dial-eleven-face",
+                    "scene": {
+                        "offset": -200,
+                        "triggerElement": "#banner-process",
+                        "duration": 300
+                    },
+                    "tween": {
+                        "type": "to",
+                        "duration": 1.5,
+
+                        "props": {
+                            "rotation": "+270deg",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "#snapshot",
+                    "scene": {
+                        "offset": 300,
+                        "triggerElement": "#banner-process"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 1.5,
+
+                        "props": {
+                            "backgroundPosition": "0px -196px",
+                            "ease": "Circ.easeOut"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": "workflow",
+            "animations": [
+                {
+                    "el": "#line-workflow .menu-path",
+                    "scene": {
+                        "duration": 550,
+                        "triggerElement": "#line-workflow"
+                    },
+                    "tween": {
+                        "type": "to",
+
+                        "props": {
+                            "drawSVG": "0 100%",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "#setlist-workflow",
+                    "scene": {
+                        "offset": 75,
+                        "triggerElement": "#banner-workflow"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "scale": 0.8,
+                            "rotation": "-=20deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "#pedals",
+                    "scene": {
+                        "offset": 155,
+                        "triggerElement": "#banner-workflow"
+                    },
+                    "tween": {
+                        "type": "to",
+                        "duration": 2,
+
+                        "props": {
+                            "rotation": "+=360deg",
+                            "ease": "Linear.easeInOut",
+                            "repeat": 2
+                        }
+                    }
+                },
+                {
+                    "el": "#bus",
+                    "scene": {
+                        "offset": 355,
+                        "triggerElement": "#banner-workflow"
+                    },
+                    "tween": {
+                        "type": "to",
+                        "duration": 3,
+
+                        "props": {
+                            "left": "+=450",
+                            "ease": "Circ.easeOut"
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+
+
+    "menu_": [
+        {
+            "name": "Main Module 1",
+            "id": "welcome",
+            "modules": [
+                {
+                    "title": "Welcome and Intro",
+                    "moduleName": "PageturnerWelcome",
+                    "path": "interactions/pageturner/module_welcome",
+                    "url": "data/interactions/pageturner_welcome.json",
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
+        },
+        {
+            "name": "Module 2",
+            "id": "pandora-story",
+            "modules": [
+                {
+                    "title": "The Pandora Story",
+                    "moduleName": "PandoraStory",
+                    "path": "interactions/video/module",
+                    "url": "data/interactions/welcome_video.json",
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+        },
+        {
+            "name": "Module 3",
+            "id": "introcs",
+            "modules": [
+                {
+                    "title": "Intro to Client Services",
+                    "moduleName": "IntroPodcast",
+                    "path": "interactions/video/module",
+                    "url": "data/interactions/intro_podcast.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Quiz: Client Services",
+                    "moduleName": "QuizCS",
+                    "path": "interactions/quiz_cs/module",
+                    "url": "data/interactions/quiz_cs.json",
+                    "status": 0,
+                    "badge": "badge1",
+                    "points": 10
+                }
+            ]
+        },
+        {
+            "name": "Module 4",
+            "id": "process",
+            "modules": [
+                {
+                    "title": "Process Overview",
+                    "moduleName": "ProcessOverview",
+                    "path": "interactions/pageturner/module_process",
+                    "url": "data/interactions/pageturner_process.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Players",
+                    "moduleName": "Players",
+                    "path": "interactions/playerspod/module",
+                    "url": "data/interactions/players.json",
+                    "status": 0,
+                    "badge": "badge2",
+                    "points": 10
+                },
+                {
+                    "title": "Pod",
+                    "moduleName": "Pod",
+                    "path": "interactions/playerspod/module",
+                    "url": "data/interactions/pod.json",
+                    "status": 0,
+                    "badge": "badge2",
+                    "points": 10
+                }
+            ]
+        },
+        {
+            "name": "Module 5",
+            "id": "workflow",
+            "modules": [
+                {
+                    "title": "Workflows Overview",
+                    "moduleName": "WorkflowsOverview",
+                    "path": "interactions/pageturner/module_workflows",
+                    "url": "data/interactions/pageturner_workflows.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Life of a Deal",
+                    "moduleName": "LifeOfDeal",
+                    "path": "interactions/lifeofdeal/module",
+                    "url": "data/interactions/lifeofdeal.json",
+                    "status": 0,
+                    "badge": "badge3",
+                    "points": 10
+                },
+                {
+                    "title": "Responsibilities: AE & AS",
+                    "moduleName": "Responsibilities1",
+                    "path": "interactions/responsibilities1/module",
+                    "url": "data/interactions/responsibilities1.json",
+                    "status": 0,
+                    "badge": "badge4",
+                    "points": 10
+                },
+                {
+                    "title": "Responsibilities: AS & CS",
+                    "moduleName": "Responsibilities2",
+                    "path": "interactions/responsibilities2/module",
+                    "url": "data/interactions/responsibilities2.json",
+                    "status": 0,
+                    "badge": "badge5",
+                    "points": 10
+                },
+                {
+                    "title": "Quiz: Workflows",
+                    "moduleName": "QuizWorkflows",
+                    "path": "interactions/quiz_wf/module",
+                    "url": "data/interactions/quiz_workflows.json",
+                    "status": 0,
+                    "badge": "badge6",
+                    "points": 10
+                }
+            ]
+        }
+
+    ]
+}

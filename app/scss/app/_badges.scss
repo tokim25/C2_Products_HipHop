@@ -1,0 +1,37 @@
+#badge-view {
+  width: 885px;
+  height: 540px;
+  background: url(../assets/images/badges/badges-banner.png) no-repeat top center;
+  padding-top: 130px;
+  @include center-align();
+
+  .badge-holder {
+    position: relative;
+    width: 275px;
+    height: 215px;
+    float: left;
+    margin: 30px 10px 0px 10px;
+
+
+    background: url(../assets/images/badges/ghost-badge.png) no-repeat;
+
+    & .badge {
+      position: absolute;
+      display: block;
+      width: 150px;
+      height: 159px;
+      top: 0px;
+      left: 50%;
+      margin-left: -75px;
+    }
+
+    & .badge-banner {
+      position: absolute;
+      display: block;
+      bottom: 0px;
+      left: 50%;
+      margin-left: -145px;
+    }
+
+  }
+}

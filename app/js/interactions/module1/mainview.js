@@ -1,0 +1,147 @@
+/**
+ * Created by jhoffsis on 7/13/15.
+ */
+
+define(["marionette", "ui/popup", "text!templates/interactions/module1/mainview.html", "text!templates/ui/popup.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], function (Marionette, Popup, text, popuptext, splashtext, conclusiontext) {
+    return Marionette.ItemView.extend({
+
+        template : text,
+
+        ui: {
+            //
+            textboxContainer: '.popup-container',
+            splashContainer: '.splash-container',
+            conclusionContainer: '.conclusion-container',
+            continueButton: '.continue-button'
+        },
+
+        events : {
+            'click @ui.myButton': 'onButtonClicked'
+        },
+
+        initialize: function () {
+            trace('mainview: initialize()');
+
+            this.model = options.model;
+
+        },
+
+        onRender: function() {
+            var textObj = {
+                'template': popuptext,
+                'showTitle': true,
+                'title': '',
+                'body': '',
+                'buttons': [],
+                'containerClass': ''
+            }
+            this.textbox = new Popup(textObj);
+
+            this.ui.textboxContainer.append(this.textbox.render().el);
+
+            var splashModel = {
+                    backgroundColor: this.model.get('backgroundColor'),
+                    modulename: this.model.get('menuModel').get('moduleName').toLowerCase()
+                },
+                body = this.model.get('text').splash.body,
+                multiScreen = $.isArray(body) && body.length > 1,
+                splashObj = {
+                    'template': splashtext,
+                    'title': this.model.get('text').splash.title,
+                    'body': this.model.get('text').splash.body,
+                    'model': new Backbone.Model(splashModel),
+                    'buttons': [
+                        {'id': 'continue', 'label': multiScreen ? 'Next' : 'Continue'}
+                    ],
+                    'containerClass': 'splash-popup'
+                }
+            this.splash = new Popup(splashObj);
+            this.ui.splashContainer.append(this.splash.render().el);
+            this.listenTo(this.splash, 'continue:clicked', multiScreen ? this.nextSplashScreen : this.startInteraction);
+            this.listenTo(this.splash, 'popup:last-screen', this.lastSplashScreen);
+
+            var conclModel = this.model.get('text').conclusion,
+                conclObj;
+
+            conclModel.backgroundColor = this.model.get('backgroundColor');
+            conclModel.badge = this.model.get('menuModel').get('badge');
+            conclObj = {
+                'template': conclusiontext,
+                'model': new Backbone.Model(conclModel),
+                'buttons': [
+                    {'id': 'continue', 'label': 'Continue'}
+                ],
+                'containerClass': 'splash-popup'
+            }
+            this.conclusion = new Popup(conclObj);
+            this.ui.conclusionContainer.append(this.conclusion.render().el);
+            this.listenToOnce(this.conclusion, 'continue:clicked', this.endInteraction);
+
+
+            this.constructInteraction();
+
+            //this.ui.continueButton.removeClass('enabled').addClass('disabled')
+
+            this.splash.$el.show();
+        },
+
+        nextSplashScreen: function () {
+            this.splash.nextScreen();
+        },
+
+        lastSplashScreen: function () {
+            var $textbox = this.splash.$el.find('.splash-text-container'),
+                $button = this.splash.$el.find('.popup-button');
+
+            $button.html('Continue');
+
+            this.stopListening(this.splash, 'continue:clicked', this.nextSplashScreen);
+            this.listenToOnce(this.splash, 'continue:clicked', this.startInteraction);
+        },
+
+        startInteraction: function () {
+            this.splash.$el.fadeOut();
+            this.trigger('mainview:activity-start');
+        },
+
+        onButtonClicked: function () {
+            var $button = $(e.currentTarget),
+                id = $button.attr('id'),
+                dataID = $button.attr('data-id');
+
+            this.showConclusion();
+        },
+
+        showText: function (textObj) {
+            this.textbox.$el.fadeOut(function () {
+                this.textbox.setText(textObj);
+                this.textbox.$el.fadeIn();
+            }.bind(this));
+        },
+
+        hideText: function () {
+            this.textbox.$el.fadeOut()
+        },
+
+        showPopup: function () {
+            this.popup.$el.show();
+            setTimeout(function () {
+                this.popup.setText({header:'New Header...', body:'Lorem ipsum bacon...'})
+            }.bind(this), 4000)
+        },
+
+        showConclusion: function () {
+            this.conclusion.$el.fadeIn();
+            this.trigger('mainview:show-conclusion');
+        },
+
+        endInteraction: function () {
+            this.trigger('mainview:activity-complete');
+        },
+
+        onDestroy: function () {
+            this.stopVU();
+        }
+    });
+
+});

@@ -1,0 +1,53 @@
+#cr-workflows-text-box {
+  width: 600px;
+  right: 300px;
+  bottom: 225px;
+
+  & .reveal-text-pointer {
+    background: url('../assets/images/ui/popup/sketchbox_solid/pointer-bottom.png') no-repeat;
+    position: absolute;
+    width: 71px;
+    height: 41px;
+    @include horizontal-align();
+    bottom: - 36px;
+
+  }
+
+}
+
+#cr-workflows-items-container {
+
+
+  bottom: 50px;
+  @include horizontal-align();
+  width: 400px;
+  height: 130px;
+  overflow: hidden;
+
+  & .reveal-item {
+    position: absolute;
+    background: url('../assets/images/pt_workflows/toggle-button.png') no-repeat;
+    background-position: 0px -150px;
+    width: 100px;
+    height: 130px;
+    overflow: hidden;
+    cursor:pointer;
+
+    &:nth-of-type(2) {
+      left: 150px;
+    }
+    &:nth-of-type(3) {
+      left: 300px;
+    }
+
+    &:hover {
+      //background-position: 0px -107px;
+    }
+    &.selected {
+      background-position: 0px 0px;
+      cursor:default;
+    }
+
+  }
+
+}

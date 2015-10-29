@@ -1,0 +1,13 @@
+<script type="text/template" id="badgeview-template">
+
+
+    <div id="badge-view">
+        <% _.each(badges, function (module, index) { %>
+            <div class="badge-holder" id="<%= module.get('badge') %>">
+                <img class="badge" src="assets/images/badges/<%= module.get('badge') %>.png" />
+                <img class="badge-banner" src="assets/images/badges/<%= module.get('badge') %>-banner.png" />
+            </div>
+        <% }); %>
+    </div>
+
+</script>

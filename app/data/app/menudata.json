@@ -1,0 +1,20 @@
+{
+    "menu_national": [
+        {
+            "name": "Main Module 1",
+            "id": "welcome",
+            "modules": [
+                {
+                    "title": "Cassette",
+                    "moduleName": "Cassette",
+                    "path": "interactions/cassette/module",
+                    "url": "data/interactions/cassette.json",
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
+        }
+
+    ]
+}

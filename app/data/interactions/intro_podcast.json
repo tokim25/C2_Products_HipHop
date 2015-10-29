@@ -1,0 +1,18 @@
+{
+    "name": "Intro to Client Services",
+
+    "assetManifest": [
+
+    ],
+
+    "backgroundColor": "#336699",
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": ["<p>In the following podcast you'll learn about what Revenue Operations and Client Services are, the role evolution and resources and pod meetings.</p>"]
+        }
+    },
+
+    "videoPath": "assets/videos/intropodcast"
+}

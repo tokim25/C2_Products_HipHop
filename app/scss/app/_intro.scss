@@ -1,0 +1,62 @@
+#intro-view {
+  @extend %view;
+}
+
+.intro-container {
+  @extend %view;
+  & .intro-title {
+    @include horizontal-align;
+    top: 5%;
+  }
+}
+
+.intro-rolechooser-container {
+  @include horizontal-align;
+  width: 500px;
+  top: 50%;
+
+  & .intro-rolechooser-title {
+    text-align: center;
+  }
+
+  & .intro-rolechooser-input {
+    text-align: left;
+
+    input[type="text"] {
+      font-family: $font-body;
+      font-size: 20px;
+      height: 28px;
+      width: 300px;
+      padding-left: 10px;
+    }
+    & .input-item {
+      position: relative;
+      width: 500px;
+      height: 40px;
+      margin: 20px 0px;
+      & .input-label {
+        font-family: $font-body;
+        text-align: right;
+        width: 85px;
+        float: left;
+        font-size: 20px;
+        padding: 9px;
+      }
+      & #intro-user-name, #intro-user-role {
+        float: left;
+
+      }
+      & #intro-user-role{
+        width: 310px;
+        height: 34px;
+        overflow: hidden;
+        background-color: white;
+        font-size: 20px;
+        border: 1px solid #ccc;
+      }
+    }
+  }
+}
+
+
+

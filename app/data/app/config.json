@@ -1,0 +1,71 @@
+{
+    "projectTitle": "Academy FrameworkJS Template Course",
+    "JIRAEnabled": false,
+    "inLMS": false,
+    "LMSType": "SCORM",
+    "hasIntro": true,
+    "hasConclusion": true,
+    "isRoleFiltered": true,
+    "defaultRole": "inside",
+    "alwaysShowIntro": true,
+    "roleType": "",
+    "lockingMode": "linear",
+    "returnToMenuAfterInteraction": true,
+    "returnToMenuAfterLastSubModule": true,
+    "viewInteractionAtCourseStart": false,
+    "showDebugger": false,
+    "muteAudio": false,
+
+    "modules": [
+        {
+            "name": "Tracking",
+            "path": "app/tracking/trackingmodule",
+            "url": ""
+        },
+        {
+            "name": "Menu",
+            "path": "app/menu/menumodule",
+            "url": "data/app/menu.json"
+        },
+        {
+            "name": "Nav",
+            "path": "app/nav/navmodule",
+            "url": "data/app/nav.json"
+        },
+        {
+            "name": "Intro",
+            "path": "app/intro/intromodule",
+            "url": "data/app/intro.json"
+        }
+    ],
+
+    "modules--": [
+        {
+            "name": "Tracking",
+            "path": "app/tracking/trackingmodule",
+            "url": ""
+        },
+        {
+            "name": "Menu",
+            "path": "app/menu/menumodule",
+            "url": "data/app/menu.json"
+        },
+        {
+            "name": "Nav",
+            "path": "app/nav/navmodule",
+            "url": "data/app/nav.json"
+        },
+        {
+            "name": "Intro",
+            "path": "app/intro/intromodule",
+            "url": "data/app/intro.json"
+        },
+        {
+            "name": "Conclusion",
+            "path": "app/conclusion/conclusionmodule",
+            "url": "data/app/conclusion.json"
+        }
+    ]
+
+
+}
