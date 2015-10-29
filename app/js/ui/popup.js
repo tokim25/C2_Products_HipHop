@@ -22,8 +22,8 @@ define( ["marionette", "text!templates/ui/popup.html"], function (Marionette, te
             'click @ui.closeButton': 'onButtonClick'
         },
 
-        title: 'This is the title',
-        body: 'This is the body of the message!',
+        title: '',
+        body: '',
         buttons: [],
         containerClass: 'generic-popup',
         showTitle: false,
@@ -87,7 +87,7 @@ define( ["marionette", "text!templates/ui/popup.html"], function (Marionette, te
 
         setText: function (textObj) {
             if (textObj.header) {
-                this.ui.header.html(textObj.header);
+                this.ui.title.html(textObj.header);
             }
             if (textObj.body) {
                 this.ui.body.html(textObj.body);
