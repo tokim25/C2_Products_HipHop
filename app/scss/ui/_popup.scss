@@ -319,23 +319,6 @@
   }
 }
 
-
-
-.close-x-button {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-
-  background: url('../assets/images/ui/close-x-button.png') no-repeat;
-  background-position: 0px 0px;
-  width: 24px;
-  height: 24px;
-  cursor: pointer;
-  &:hover {
-    background-position: 0px -24px;
-  }
-}
-
 .sketch-box-solid {
   position: absolute;
   width: 250px;

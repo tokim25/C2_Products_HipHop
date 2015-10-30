@@ -261,7 +261,37 @@ body {
     color: #323232;
     -webkit-transform: scale(1.1, 1.1);
     transform: scale(1.1, 1.1); }
+  .standard-button:active {
+    -webkit-transform: scale(1, 1);
+    transform: scale(1, 1); }
   .standard-button.disabled {
+    cursor: default;
+    pointer-events: none;
+    opacity: 0.4; }
+
+.close-x-button {
+  position: absolute;
+  background: url(../assets/images/ui/close-x-button.png) no-repeat;
+  height: 38px;
+  width: 38px;
+  top: 15px;
+  right: 15px;
+  -moz-border-radius: 19px;
+  -webkit-border-radius: 19px;
+  border-radius: 19px;
+  -moz-box-shadow: rgba(0, 0, 0, 0.3) 2px 2px 6px, 0px 0px 0px;
+  -webkit-box-shadow: rgba(0, 0, 0, 0.3) 2px 2px 6px, 0px 0px 0px;
+  box-shadow: rgba(0, 0, 0, 0.3) 2px 2px 6px, 0px 0px 0px;
+  pointer-events: all;
+  transition: all 0.15s;
+  cursor: pointer; }
+  .close-x-button:hover {
+    -webkit-transform: scale(1.1, 1.1);
+    transform: scale(1.1, 1.1); }
+  .close-x-button:active {
+    -webkit-transform: scale(1, 1);
+    transform: scale(1, 1); }
+  .close-x-button.disabled {
     cursor: default;
     pointer-events: none;
     opacity: 0.4; }
@@ -295,6 +325,9 @@ body {
     color: #323232;
     -webkit-transform: scale(1.1, 1.1);
     transform: scale(1.1, 1.1); }
+  .main-button:active {
+    -webkit-transform: scale(1, 1);
+    transform: scale(1, 1); }
   .main-button.disabled {
     cursor: default;
     pointer-events: none;
@@ -331,11 +364,28 @@ body {
     color: #323232;
     -webkit-transform: scale(1.1, 1.1);
     transform: scale(1.1, 1.1); }
+  .popup-button:active {
+    -webkit-transform: scale(1, 1);
+    transform: scale(1, 1); }
   .popup-button.disabled {
     cursor: default;
     pointer-events: none;
     opacity: 0.4; }
 
+.button-reveal {
+  -webkit-animation: buttonReveal 1.0s ease-in-out 0s;
+  -moz-animation: buttonReveal 1.0s ease-in-out 0s;
+  animation: buttonReveal 1.0s ease-in-out 0s; }
+
+@keyframes buttonReveal {
+  50% {
+    transform: scale(1.4); } }
+@-webkit-keyframes buttonReveal {
+  50% {
+    -webkit-transform: scale(1.4); } }
+@-moz-keyframes buttonReveal {
+  50% {
+    -moz-transform: scale(1.4); } }
 .vertical-center {
   position: absolute;
   top: 50%;
@@ -1144,18 +1194,6 @@ body {
     -ms-transform: translateX(-50%);
     transform: translateX(-50%);
     bottom: 175px; }
-
-.close-x-button {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  background: url("../assets/images/ui/close-x-button.png") no-repeat;
-  background-position: 0px 0px;
-  width: 24px;
-  height: 24px;
-  cursor: pointer; }
-  .close-x-button:hover {
-    background-position: 0px -24px; }
 
 .sketch-box-solid {
   position: absolute;
