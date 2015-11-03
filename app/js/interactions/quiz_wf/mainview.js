@@ -2,367 +2,367 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.html", "text!templates/ui/popup_sketchbox.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], 
+define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.html", "text!templates/ui/popup_sketchbox.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"],
     function (Marionette, Popup, text, popuptext, splashtext, conclusiontext) {
-    return Marionette.ItemView.extend({
+        return Marionette.ItemView.extend({
 
-        template: text,
+            template: text,
 
-        ui: {
-            //
-            splashContainer: '.splash-container',
-            conclusionContainer: '.conclusion-container',
-            feedbackContainer: '.quizwf-feedback-box',
-            questionBox: '.quizwf-question-box',
-            rolesBox: '.quizwf-roles-box',
-            answerBox: '.quizwf-answer-box',
-            answerChoice: '.quizwf-answer-choice.enabled',
-            lines: '.quizwf-line',
-            pedals: '.quizwf-pedal',
-            scrim: '.scrim-background'
-        },
+            ui: {
+                //
+                splashContainer: '.splash-container',
+                conclusionContainer: '.conclusion-container',
+                feedbackContainer: '.quizwf-feedback-box',
+                questionBox: '.quizwf-question-box',
+                rolesBox: '.quizwf-roles-box',
+                answerBox: '.quizwf-answer-box',
+                answerChoice: '.quizwf-answer-choice.enabled',
+                lines: '.quizwf-line',
+                pedals: '.quizwf-pedal',
+                scrim: '.scrim-background'
+            },
 
-        events: {
-            'click @ui.continueButton': 'onButtonClicked',
-            'click @ui.answerChoice.enabled': 'onChoiceClicked'
-        },
-        
-        initialize: function (options) {
-            this.model = options.model;
+            events: {
+                'click @ui.continueButton': 'onButtonClicked',
+                'click @ui.answerChoice.enabled': 'onChoiceClicked'
+            },
 
-            this.listenTo(this.model, 'model:update', this.onModelUpdate);
-            this.listenTo(this.model, 'model:complete', this.onInteractionComplete);
+            initialize: function (options) {
+                this.model = options.model;
 
-        },
+                this.listenTo(this.model, 'model:update', this.onModelUpdate);
+                this.listenTo(this.model, 'model:complete', this.onInteractionComplete);
 
-        onRender: function () {
-            var textObj = {
-                'template': popuptext,
-                'showTitle': true,
-                'title': '',
-                'body': '',
-                'buttons': [{'id': 'continue', 'label': 'Got it!'}],
-                'containerClass': 'marquee-hang-popup'
-            }
-            this.feedback = new Popup(textObj);
-            this.listenTo(this.feedback, 'continue:clicked', this.checkAnswer);
+            },
 
-            this.ui.feedbackContainer.append(this.feedback.render().el);
+            onRender: function () {
+                var textObj = {
+                    'template': popuptext,
+                    'showTitle': true,
+                    'title': '',
+                    'body': '',
+                    'buttons': [{'id': 'continue', 'label': 'Got it!'}],
+                    'containerClass': 'marquee-hang-popup'
+                }
+                this.feedback = new Popup(textObj);
+                this.listenTo(this.feedback, 'continue:clicked', this.checkAnswer);
 
-            var finalFeedbackObj = {
-                'template': popuptext,
-                'showTitle': true,
-                'title': '',
-                'body': '',
-                'buttons': [{'id': 'continue', 'label': 'OK'}],
-                'containerClass': 'pick-popup'
-            }
-            this.finalFeedback = new Popup(finalFeedbackObj);
-            this.listenTo(this.finalFeedback, 'continue:clicked', this.onFinalFeedbackDismissed);
+                this.ui.feedbackContainer.append(this.feedback.render().el);
 
-            this.ui.feedbackContainer.append(this.finalFeedback.render().el);
+                var finalFeedbackObj = {
+                    'template': popuptext,
+                    'showTitle': true,
+                    'title': '',
+                    'body': '',
+                    'buttons': [{'id': 'continue', 'label': 'OK'}],
+                    'containerClass': 'pick-popup'
+                }
+                this.finalFeedback = new Popup(finalFeedbackObj);
+                this.listenTo(this.finalFeedback, 'continue:clicked', this.onFinalFeedbackDismissed);
+
+                this.ui.feedbackContainer.append(this.finalFeedback.render().el);
 
 
-            var splashModel = {
-                    backgroundColor: this.model.get('backgroundColor'),
-                    modulename: this.model.get('menuModel').get('moduleName').toLowerCase()
-                },
-                body = this.model.get('text').splash.body,
-                multiScreen = $.isArray(body) && body.length > 1,
-                splashObj = {
-                    'template': splashtext,
-                    'title': this.model.get('text').splash.title,
-                    'body': this.model.get('text').splash.body,
-                    'model': new Backbone.Model(splashModel),
+                var splashModel = {
+                        backgroundColor: this.model.get('backgroundColor'),
+                        modulename: this.model.get('menuModel').get('moduleName').toLowerCase()
+                    },
+                    body = this.model.get('text').splash.body,
+                    multiScreen = $.isArray(body) && body.length > 1,
+                    splashObj = {
+                        'template': splashtext,
+                        'title': this.model.get('text').splash.title,
+                        'body': this.model.get('text').splash.body,
+                        'model': new Backbone.Model(splashModel),
+                        'buttons': [
+                            {'id': 'continue', 'label': multiScreen ? 'Next' : 'Continue'}
+                        ],
+                        'containerClass': 'splash-popup'
+                    }
+                this.splash = new Popup(splashObj);
+                this.ui.splashContainer.append(this.splash.render().el);
+                this.listenTo(this.splash, 'continue:clicked', multiScreen ? this.nextSplashScreen : this.startInteraction);
+                this.listenTo(this.splash, 'popup:last-screen', this.lastSplashScreen);
+
+                var conclModel = this.model.get('text').conclusion,
+                    conclObj;
+
+                conclModel.backgroundColor = this.model.get('backgroundColor');
+                conclModel.badge = this.model.get('menuModel').get('badge');
+                conclObj = {
+                    'template': conclusiontext,
+                    'model': new Backbone.Model(conclModel),
                     'buttons': [
-                        {'id': 'continue', 'label': multiScreen ? 'Next' : 'Continue'}
+                        {'id': 'continue', 'label': 'Continue'}
                     ],
                     'containerClass': 'splash-popup'
                 }
-            this.splash = new Popup(splashObj);
-            this.ui.splashContainer.append(this.splash.render().el);
-            this.listenTo(this.splash, 'continue:clicked', multiScreen ? this.nextSplashScreen : this.startInteraction);
-            this.listenTo(this.splash, 'popup:last-screen', this.lastSplashScreen);
+                this.conclusion = new Popup(conclObj);
+                this.ui.conclusionContainer.append(this.conclusion.render().el);
+                this.listenToOnce(this.conclusion, 'continue:clicked', this.endInteraction);
 
-            var conclModel = this.model.get('text').conclusion,
-                conclObj;
+                this.ui.scrim.hide();
 
-            conclModel.backgroundColor = this.model.get('backgroundColor');
-            conclModel.badge = this.model.get('menuModel').get('badge');
-            conclObj = {
-                'template': conclusiontext,
-                'model': new Backbone.Model(conclModel),
-                'buttons': [
-                    {'id': 'continue', 'label': 'Continue'}
-                ],
-                'containerClass': 'splash-popup'
-            }
-            this.conclusion = new Popup(conclObj);
-            this.ui.conclusionContainer.append(this.conclusion.render().el);
-            this.listenToOnce(this.conclusion, 'continue:clicked', this.endInteraction);
+                this.constructInteraction();
 
-            this.ui.scrim.hide();
+                this.$win = $(document);
 
-            this.constructInteraction();
-
-            this.$win = $(document);
-
-            TweenMax.set(this.ui.questionBox, {autoAlpha: 0.0});
-            TweenMax.set('.quizwf-answer-choice', {autoAlpha: 0.0});
-            TweenMax.set(this.finalFeedback.$el.find('.popup-view'), {autoAlpha: 0.0, top: '0%'});
-            TweenMax.set(this.feedback.$el.find('.popup-view'), {top: -850});
-
-            TweenMax.set(this.ui.lines, {autoAlpha: 0});
-            TweenMax.set(this.ui.lines.find('path'), {drawSVG: 0});
-            TweenMax.set(this.ui.pedals, {autoAlpha: 0.0});
-
-            this.splash.$el.show();
-        },
-
-        nextSplashScreen: function () {
-            this.splash.nextScreen();
-        },
-
-        lastSplashScreen: function () {
-            var $textbox = this.splash.$el.find('.splash-text-container'),
-                $button = this.splash.$el.find('.popup-button');
-
-            $button.html('Continue');
-
-            this.stopListening(this.splash, 'continue:clicked', this.nextSplashScreen);
-            this.listenToOnce(this.splash, 'continue:clicked', this.startInteraction);
-        },
-
-        startInteraction: function () {
-            this.splash.$el.fadeOut();
-
-            this.feedback.$el.show();
-            this.finalFeedback.$el.show();
-
-            this.model.reinitialize();
-
-            this.model.nextQuestion(1);
-            this.trigger('mainview:activity-start');
-
-        },
-
-        onModelUpdate: function () {
-            var curQuestion = this.model.curQuestion,
-                $questionDiv = this.ui.questionBox.find('.content'),
-                $rolesDiv = this.ui.rolesBox.find('.content'),
-                $answerDiv = this.ui.answerBox.find('.content'),
-                $proto = this.$('.proto'),
-                $choice;
-
-            //TODO: Animate answer and question onto screen
-
-            $answerDiv.empty();
-            
-            _.each(curQuestion.choices, function (choice, index) {
-                $choice = $proto.clone();
-                $choice.removeClass('proto');
-                $choice.find('.content').html('<li>' + choice.text + '</li>')
-                $choice.data('choice', choice);
-                $choice.data('index', index);
-                $answerDiv.append($choice);
-                TweenMax.set($choice, {autoAlpha: 0.0})
-            }.bind(this));
-
-            $questionDiv.html(curQuestion.text);
-
-            $rolesDiv.html(curQuestion.roles);
-            TweenMax.set($rolesDiv.find('li'), {autoAlpha: 0.0});
-            TweenMax.to(this.ui.rolesBox, 0.5, {autoAlpha: 1.0});
-
-            setTimeout(function () {
-                TweenMax.set(this.ui.questionBox, {autoAlpha: 1.0});
-                var heightOffset = this.ui.questionBox.find('.content').height() + this.ui.questionBox.position().top;
                 TweenMax.set(this.ui.questionBox, {autoAlpha: 0.0});
+                TweenMax.set('.quizwf-answer-choice', {autoAlpha: 0.0});
+                TweenMax.set(this.finalFeedback.$el.find('.popup-view'), {autoAlpha: 0.0, top: '0%'});
+                TweenMax.set(this.feedback.$el.find('.popup-view'), {top: -850});
 
-                //TweenMax.set(this.ui.answerChoice, {autoAlpha: 0.0});
+                TweenMax.set(this.ui.lines, {autoAlpha: 0});
+                TweenMax.set(this.ui.lines.find('path'), {drawSVG: 0});
+                TweenMax.set(this.ui.pedals, {autoAlpha: 0.0});
 
-                trace('heightOffset: ' + this.ui.questionBox.find('.content').height(), 4)
+                this.splash.$el.show();
+            },
 
-                this.ui.rolesBox.css('top', heightOffset + 30 + 'px');
+            nextSplashScreen: function () {
+                this.splash.nextScreen();
+            },
 
-                heightOffset += $rolesDiv.height();
+            lastSplashScreen: function () {
+                var $textbox = this.splash.$el.find('.splash-text-container'),
+                    $button = this.splash.$el.find('.popup-button');
 
-                this.ui.answerBox.css('top', heightOffset + 50 + 'px');
-                TweenMax.set(this.ui.questionBox, {rotationX: '-=180deg'});
+                $button.html('Continue');
 
-                var tl = new TimelineMax();
-                tl.add(TweenMax.to(this.ui.questionBox, 0.5, {rotationX: '+=180deg', autoAlpha: 1.0}))
-                    .add(TweenMax.staggerTo(this.ui.rolesBox.find('li'), 0.5, {delay: 0.5, autoAlpha: 1.0}, 0.4))
-                    .add(TweenMax.staggerTo('.quizwf-answer-choice', 1.0, {delay: 0.3, autoAlpha: 1.0}, 0.4));
-            }.bind(this), 100);
+                this.stopListening(this.splash, 'continue:clicked', this.nextSplashScreen);
+                this.listenToOnce(this.splash, 'continue:clicked', this.startInteraction);
+            },
 
+            startInteraction: function () {
+                this.splash.$el.fadeOut();
 
+                this.feedback.$el.show();
+                this.finalFeedback.$el.show();
 
-        },
+                this.model.reinitialize();
 
-        nextQuestion: function () {
-            this.model.nextQuestion(1);
-        },
-
-        onChoiceClicked: function (e) {
-            var $choice = $(e.currentTarget),
-                choice = $choice.data('choice'),
-                index = $choice.data('index'),
-                feedbackObj = {
-                    header: this.model.get('text').feedbackTitle[choice.result],
-                    body: '<p>' + choice.feedback + '</p>'
-                };
-
-            $choice.addClass('selected').removeClass('enabled');
-
-            this.$selectedChoice = $choice;
-
-            this.model.updateChoice(index);
-
-            this.showFeedback(feedbackObj, 0.2);
-
-            //TODO: remove the following. Leaving in for now because moved this funcitonality into feedback continue button
-
-        },
-
-        onButtonClicked: function (e) {
-            var $button = $(e.currentTarget),
-                id = $button.attr('id'),
-                dataID = $button.attr('data-id');
-
-            // Interaction is complete
-        },
-
-        checkAnswer: function () {
-            
-            this.hideFeedback(0);
-            
-            if(this.model.isCorrect()) {
-                this.doPedal();
-
-            } else {
-                this.$selectedChoice.addClass('disabled').removeClass('enabled selected');
-            }
-        },
-
-        doPedal: function () {
-            var index = this.model.curIndex,
-                $pedal = this.$('#quizwf-pedal' + index),
-                $line = this.$('#quizwf-line' + index),
-                $path = $line.find('path'),
-                tl = new TimelineMax({onComplete: this.pedalComplete, onCompleteScope: this});
-
-            tl.add(TweenMax.set($line, {autoAlpha: 1.0}))
-                .add(TweenMax.to($path, 1.5, {drawSVG: '0 100%', ease: Power3.easeOut}))
-                .add(TweenMax.set($pedal, {scale: 0.3}))
-                .add(TweenMax.to($pedal, 0.5, {autoAlpha: 1.0, scale: 1.0, ease:Back.easeOut}), 1.3);
-
-        },
-
-        pedalComplete: function () {
-            TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 0.0});
-            TweenMax.to(this.ui.rolesBox, 0.5, {autoAlpha: 0.0});
-            TweenMax.staggerTo('.quizwf-answer-choice', 0.5, {autoAlpha: 0.0}, 0.2);
-
-            setTimeout(function () {
                 this.model.nextQuestion(1);
-            }.bind(this), 2000);
-        },
+                this.trigger('mainview:activity-start');
 
-        showFeedback: function (content, delay) {
-            delay = delay || 0;
+            },
 
-            this.feedback.setText(content);
+            onModelUpdate: function () {
+                var curQuestion = this.model.curQuestion,
+                    $questionDiv = this.ui.questionBox.find('.content'),
+                    $rolesDiv = this.ui.rolesBox.find('.content'),
+                    $answerDiv = this.ui.answerBox.find('.content'),
+                    $proto = this.$('.proto'),
+                    $choice;
 
-            var correct = this.model.isCorrect(),
-                $popup = this.feedback.$el.find('.popup-view'),
-                offset = this.$selectedChoice.offset(),
-                leftPos = offset.left + this.$selectedChoice.width()-70,
-                yPos = offset.top - 600;
-            TweenMax.set($popup, {left: leftPos})
-            TweenMax.to($popup, 0.5, {delay:delay, top: yPos + 'px', ease: Back.easeOut});
+                //TODO: Animate answer and question onto screen
 
-            if (correct) {
-                $popup.removeClass('incorrect');
-            } else {
-                $popup.addClass('incorrect');
+                $answerDiv.empty();
+
+                _.each(curQuestion.choices, function (choice, index) {
+                    $choice = $proto.clone();
+                    $choice.removeClass('proto');
+                    $choice.find('.content').html('<li>' + choice.text + '</li>')
+                    $choice.data('choice', choice);
+                    $choice.data('index', index);
+                    $answerDiv.append($choice);
+                    TweenMax.set($choice, {autoAlpha: 0.0})
+                }.bind(this));
+
+                $questionDiv.html(curQuestion.text);
+
+                $rolesDiv.html(curQuestion.roles);
+                TweenMax.set($rolesDiv.find('li'), {autoAlpha: 0.0});
+                TweenMax.to(this.ui.rolesBox, 0.5, {autoAlpha: 1.0});
+
+                setTimeout(function () {
+                    TweenMax.set(this.ui.questionBox, {autoAlpha: 1.0});
+                    var heightOffset = this.ui.questionBox.find('.content').height() + this.ui.questionBox.position().top;
+                    TweenMax.set(this.ui.questionBox, {autoAlpha: 0.0});
+
+                    //TweenMax.set(this.ui.answerChoice, {autoAlpha: 0.0});
+
+                    trace('heightOffset: ' + this.ui.questionBox.find('.content').height(), 4)
+
+                    this.ui.rolesBox.css('top', heightOffset + 30 + 'px');
+
+                    heightOffset += $rolesDiv.height();
+
+                    this.ui.answerBox.css('top', heightOffset + 50 + 'px');
+                    TweenMax.set(this.ui.questionBox, {rotationX: '-=180deg'});
+
+                    var tl = new TimelineMax();
+                    tl.add(TweenMax.to(this.ui.questionBox, 0.5, {rotationX: '+=180deg', autoAlpha: 1.0}))
+                        .add(TweenMax.staggerTo(this.ui.rolesBox.find('li'), 0.5, {delay: 0.5, autoAlpha: 1.0}, 0.4))
+                        .add(TweenMax.staggerTo('.quizwf-answer-choice', 1.0, {delay: 0.3, autoAlpha: 1.0}, 0.4));
+                }.bind(this), 100);
+
+
+
+            },
+
+            nextQuestion: function () {
+                this.model.nextQuestion(1);
+            },
+
+            onChoiceClicked: function (e) {
+                var $choice = $(e.currentTarget),
+                    choice = $choice.data('choice'),
+                    index = $choice.data('index'),
+                    feedbackObj = {
+                        header: this.model.get('text').feedbackTitle[choice.result],
+                        body: '<p>' + choice.feedback + '</p>'
+                    };
+
+                $choice.addClass('selected').removeClass('enabled');
+
+                this.$selectedChoice = $choice;
+
+                this.model.updateChoice(index);
+
+                this.showFeedback(feedbackObj, 0.2);
+
+                //TODO: remove the following. Leaving in for now because moved this funcitonality into feedback continue button
+
+            },
+
+            onButtonClicked: function (e) {
+                var $button = $(e.currentTarget),
+                    id = $button.attr('id'),
+                    dataID = $button.attr('data-id');
+
+                // Interaction is complete
+            },
+
+            checkAnswer: function () {
+
+                this.hideFeedback(0);
+
+                if(this.model.isCorrect()) {
+                    this.doPedal();
+
+                } else {
+                    this.$selectedChoice.addClass('disabled').removeClass('enabled selected');
+                }
+            },
+
+            doPedal: function () {
+                var index = this.model.curIndex,
+                    $pedal = this.$('#quizwf-pedal' + index),
+                    $line = this.$('#quizwf-line' + index),
+                    $path = $line.find('path'),
+                    tl = new TimelineMax({onComplete: this.pedalComplete, onCompleteScope: this});
+
+                tl.add(TweenMax.set($line, {autoAlpha: 1.0}))
+                    .add(TweenMax.to($path, 1.5, {drawSVG: '0 100%', ease: Power3.easeOut}))
+                    .add(TweenMax.set($pedal, {scale: 0.3}))
+                    .add(TweenMax.to($pedal, 0.5, {autoAlpha: 1.0, scale: 1.0, ease:Back.easeOut}), 1.3);
+
+            },
+
+            pedalComplete: function () {
+                TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 0.0});
+                TweenMax.to(this.ui.rolesBox, 0.5, {autoAlpha: 0.0});
+                TweenMax.staggerTo('.quizwf-answer-choice', 0.5, {autoAlpha: 0.0}, 0.2);
+
+                setTimeout(function () {
+                    this.model.nextQuestion(1);
+                }.bind(this), 2000);
+            },
+
+            showFeedback: function (content, delay) {
+                delay = delay || 0;
+
+                this.feedback.setText(content);
+
+                var correct = this.model.isCorrect(),
+                    $popup = this.feedback.$el.find('.popup-view'),
+                    offset = this.$selectedChoice.offset(),
+                    leftPos = offset.left + this.$selectedChoice.width()-70,
+                    yPos = offset.top - 600;
+                TweenMax.set($popup, {left: leftPos})
+                TweenMax.to($popup, 0.5, {delay:delay, top: yPos + 'px', ease: Back.easeOut});
+
+                if (correct) {
+                    $popup.removeClass('incorrect');
+                } else {
+                    $popup.addClass('incorrect');
+                }
+
+
+                //TODO: size the scrim to $win dimensions, or include onresize method
+                this.ui.scrim.fadeIn(300);
+            },
+
+            hideFeedback: function (delay) {
+
+                delay = delay || 0;
+
+                //this.feedback.$el.delay(delay).fadeOut();
+                TweenMax.to(this.feedback.$el.find('.popup-view'), 0.5, {delay:delay, top: -850, ease: Power3.easeOut})
+
+                this.ui.scrim.fadeOut(300);
+            },
+
+            showFinalFeedback: function (content) {
+
+                var $line = this.ui.lines.last(),
+                    $path = $line.find('path'),
+                    $popup = this.finalFeedback.$el.find('.popup-view'),
+                    tl = new TimelineMax({onComplete: this.pedalComplete, onCompleteScope: this});
+
+                tl.add(TweenMax.set($line, {autoAlpha: 1.0}))
+                    .add(TweenMax.to($path, 1.5, {drawSVG: '0 100%', ease: Power3.easeOut}))
+                    .add(TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 1.0, top: '50%', ease: Back.easeOut}));
+
+                this.finalFeedback.setText(content);
+
+                //TODO: size the scrim to $win dimensions, or include onresize method
+                this.ui.scrim.fadeIn(300);
+            },
+
+            hideFinalFeedback: function (delay) {
+
+                delay = delay || 0;
+
+                //this.feedback.$el.delay(delay).fadeOut();
+                TweenMax.to(this.finalFeedback.$el.find('.popup-view'), 0.5, {delay:delay, autoAlpha: 0.0, top: '0%'})
+
+                this.ui.scrim.fadeOut(300);
+            },
+
+            onInteractionComplete: function () {
+                //this.showFinalFeedback(this.showFinalFeedback(this.model.get('text').finalFeedback));
+                var $line = this.ui.lines.last(),
+                    $path = $line.find('path'),
+                    tl = new TimelineMax({onComplete: this.showConclusion, onCompleteScope: this});
+
+                tl.add(TweenMax.set($line, {autoAlpha: 1.0}))
+                    .add(TweenMax.to($path, 1.5, {drawSVG: '0 100%', ease: Power3.easeOut}));
+                //this.showConclusion();
+            },
+
+            constructInteraction: function () {
+
+            },
+
+            onFinalFeedbackDismissed: function () {
+                this.hideFinalFeedback(0);
+                this.showConclusion();
+            },
+
+            showConclusion: function () {
+                this.conclusion.$el.fadeIn();
+                this.trigger('mainview:show-conclusion');
+            },
+
+            endInteraction: function () {
+                this.trigger('mainview:activity-complete');
+            },
+
+            onDestroy: function () {
             }
 
-            
-            //TODO: size the scrim to $win dimensions, or include onresize method
-            this.ui.scrim.fadeIn(300);
-        },
 
-        hideFeedback: function (delay) {
-            
-            delay = delay || 0;
-            
-            //this.feedback.$el.delay(delay).fadeOut();
-            TweenMax.to(this.feedback.$el.find('.popup-view'), 0.5, {delay:delay, top: -850, ease: Power3.easeOut})
-            
-            this.ui.scrim.fadeOut(300);
-        },
-
-        showFinalFeedback: function (content) {
-
-            var $line = this.ui.lines.last(),
-                $path = $line.find('path'),
-                $popup = this.finalFeedback.$el.find('.popup-view'),
-                tl = new TimelineMax({onComplete: this.pedalComplete, onCompleteScope: this});
-
-            tl.add(TweenMax.set($line, {autoAlpha: 1.0}))
-                .add(TweenMax.to($path, 1.5, {drawSVG: '0 100%', ease: Power3.easeOut}))
-                .add(TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 1.0, top: '50%', ease: Back.easeOut}));
-
-            this.finalFeedback.setText(content);
-
-            //TODO: size the scrim to $win dimensions, or include onresize method
-            this.ui.scrim.fadeIn(300);
-        },
-
-        hideFinalFeedback: function (delay) {
-
-            delay = delay || 0;
-
-            //this.feedback.$el.delay(delay).fadeOut();
-            TweenMax.to(this.finalFeedback.$el.find('.popup-view'), 0.5, {delay:delay, autoAlpha: 0.0, top: '0%'})
-
-            this.ui.scrim.fadeOut(300);
-        },
-
-        onInteractionComplete: function () {
-            //this.showFinalFeedback(this.showFinalFeedback(this.model.get('text').finalFeedback));
-            var $line = this.ui.lines.last(),
-                $path = $line.find('path'),
-                tl = new TimelineMax({onComplete: this.showConclusion, onCompleteScope: this});
-
-            tl.add(TweenMax.set($line, {autoAlpha: 1.0}))
-                .add(TweenMax.to($path, 1.5, {drawSVG: '0 100%', ease: Power3.easeOut}));
-            //this.showConclusion();
-        },
-
-        constructInteraction: function () {
-
-        },
-
-        onFinalFeedbackDismissed: function () {
-            this.hideFinalFeedback(0);
-            this.showConclusion();
-        },
-
-        showConclusion: function () {
-            this.conclusion.$el.fadeIn();
-            this.trigger('mainview:show-conclusion');
-        },
-
-        endInteraction: function () {
-            this.trigger('mainview:activity-complete');
-        },
-
-        onDestroy: function () {
-        }
-
+        });
 
     });
-
-});

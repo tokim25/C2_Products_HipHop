@@ -6,7 +6,7 @@
     "hasIntro": true,
     "hasConclusion": true,
     "isRoleFiltered": true,
-    "defaultRole": "inside",
+    "defaultRole": "national",
     "alwaysShowIntro": true,
     "roleType": "",
     "lockingMode": "linear",

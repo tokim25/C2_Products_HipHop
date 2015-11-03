@@ -245,7 +245,7 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
                 direction = -1;
             }
 
-             this.lastScrollTop = st;
+            this.lastScrollTop = st;
 
             return direction;
 
@@ -337,7 +337,7 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
                     this.$textBox.tl.play('enter_up');
 
                     if(scene.enter_up != undefined && scene.enter_up == 'reverse') {
-                    //if(scene.enter_up != undefined && scene.enter_up == 'enter' || !tweenObj.complete) {
+                        //if(scene.enter_up != undefined && scene.enter_up == 'enter' || !tweenObj.complete) {
                         if(tweenObj['leave'] != undefined) {
                             trace('enter_up_reverse (reverse leave tween)', 4)
                             tweenObj['leave'].reverse(tweenObj['leave'].duration());
@@ -504,10 +504,11 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
             } else if (newIndex == this.scene_ar.length - 1) {
                 nextScene = this.model.get('scenes')[newIndex]
                 if(nextScene.interaction == undefined) {
-                    this.ui.continueButton.fadeIn();
+                    this.ui.continueButton.show();
+                    this.buttonEnable(this.ui.continueButton, true);
                 }
             } else {
-                //this.ui.continueButton.fadeOut();
+                this.ui.continueButton.fadeOut();
             }
 
             if (this.currentInteraction) {
@@ -519,7 +520,18 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
 
             this.renderScene('leave');
         },
-        
+
+        buttonEnable: function ($button, enable) {
+            if(enable) {
+                $button.addClass('enabled button-reveal').removeClass('disabled');
+                setTimeout(function () {
+                    $button.removeClass('button-reveal');
+                }.bind(this), 1600)
+            } else {
+                $button.removeClass('enabled').addClass('disabled');
+            }
+        },
+
         goToNext: function () {
             var newIndex = this.index + this.scrollDirection;
 
@@ -531,7 +543,7 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
             this.index = newIndex;
             this.goTo(this.index);
         },
-        
+
         goTo: function (n) {
             var yPos = this.$win.height()*this.index * -1
 
@@ -560,8 +572,8 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
 
         onRevealItemClicked: function () {
             /*if (complete) {
-                this.enableScroll();
-            }*/
+             this.enableScroll();
+             }*/
             if(this.currentInteraction.isComplete()) {
                 if (this.index == this.scene_ar.length - 1) {
                     this.ui.continueButton.fadeIn();

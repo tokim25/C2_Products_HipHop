@@ -80,7 +80,7 @@ define(["marionette", "ui/popup", "text!templates/interactions/cassette/mainview
 
             this.constructInteraction();
 
-            //this.ui.continueButton.removeClass('enabled').addClass('disabled')
+            this.buttonEnable(this.ui.continueButton, false);
 
             this.splash.$el.show();
         },
@@ -110,6 +110,17 @@ define(["marionette", "ui/popup", "text!templates/interactions/cassette/mainview
                 dataID = $button.attr('data-id');
 
             this.showConclusion();
+        },
+
+        buttonEnable: function ($button, enable) {
+            if(enable) {
+                $button.addClass('enabled button-reveal').removeClass('disabled');
+                setTimeout(function () {
+                    $button.removeClass('button-reveal');
+                }.bind(this), 1600)
+            } else {
+                $button.removeClass('enabled').addClass('disabled');
+            }
         },
 
         showText: function (textObj) {
