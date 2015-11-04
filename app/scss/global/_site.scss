@@ -43,6 +43,13 @@ body {
   overflow: hidden;
 }
 
+.menu-dev-container {
+  width: 400px;
+  top: 100px;
+  background: rgba(255,255,255,0.2);
+  @include horizontal-align;
+}
+
 %view {
   height: 100vh;
   width: 100vw;
@@ -87,7 +94,7 @@ body {
 }
 
 .bg-texture-top, .bg-texture-middle, .bg-texture-bottom {
-  background: url(../assets/images/textures/bg-texture-chalk.jpg) repeat-y;
+  background: url(../assets/images/textures/bg-texture.jpg) repeat-y;
   @include horizontal-align();
   position: absolute;
   width: 100vw;

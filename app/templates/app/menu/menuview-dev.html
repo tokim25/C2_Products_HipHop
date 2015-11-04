@@ -1,0 +1,30 @@
+<script type="text/template" id="menuview-dev-template">
+    <div id="menu-view">
+        <div id="menu-content" style="background-color:<%= backgroundColor %>;">
+            <div class="bg-texture-bottom"></div><div class="bg-texture-middle"></div><div class="bg-texture-top"></div>
+
+
+            <div class="menu-dev-container">
+                <% _.each(app.model.get('menu'), function(item) { %>
+                    <% _.each(item.modules, function(module) { %>
+                        <% var statusClass = module.status == 0 ? 'not-started' : module.status == 1 ? 'started' : 'completed';  %>
+                        <div id="menu-button-<%= module.moduleName %>" data-id="<%= module.moduleName %>" class="menu-button <%= statusClass %>"><div class="status-icon"></div><p><%= module.title %></p></div>
+                    <%  }); %>
+                <%  }); %>
+            </div>
+
+            <div class="popup-view splatter-popup">
+                <div class="content">
+                    <h1 class="popup-title">This is the title</h1>
+                    <div class="popup-body"><p>Bacon ipsum dolor amet pork loin picanha cow ribeye turkey, beef kielbasa filet mignon doner cupim ham hock jerky drumstick flank alcatra. Jowl shankle strip steak short loin bresaola pig cupim turducken andouille alcatra. Jerky alcatra landjaeger, sirloin beef ribs shankle hamburger spare ribs ham meatball pork chop salami. Cow prosciutto bacon shank, tongue brisket spare ribs sirloin chuck kevin shankle venison flank rump.</p>
+
+                        <p>Alcatra ground round kevin ribeye tri-tip. Pork belly ribeye turkey, alcatra chuck cow kielbasa tongue shoulder ball tip. Swine corned beef salami doner venison tri-tip. Frankfurter tail alcatra jerky tongue. Sirloin t-bone capicola salami short loin. Tail venison short loin, prosciutto shank fatback shankle drumstick alcatra meatball hamburger leberkas doner.</p></div>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+
+</script>
