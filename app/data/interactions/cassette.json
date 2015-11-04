@@ -1,5 +1,5 @@
 {
-    "name": "Intro to Client Services",
+    "name": "Third Party Served",
 
     "assetManifest": [
 
@@ -10,9 +10,74 @@
     "text": {
         "splash": {
             "header": "Directions",
-            "body": ["<p>In the following podcast you'll learn about what Revenue Operations and Client Services are, the role evolution and resources and pod meetings.</p>"]
+            "body": ["<p></p>"]
         }
     },
 
-    "videoPath": "assets/videos/intropodcast"
+    "elements": [
+        {
+            "id": "1",
+            "title": "Third Party Creativity",
+            "header": "Why serve creative through a third party ad server?",
+            "body": [
+                "<p>The Interactive Advertising Bureau — or IAB — established standard ad specifications for digital advertising. The benefit for advertisers is that these standards make it easier to create the same creative to run on multiple publishers’ platforms.</p>",
+                "<p>Pandora is an advertising publisher, and we use Google’s DoubleClick For Publishers — in order to serve and to host ad creative and track ad delivery. This gives us the benefit of having a central place to manage ad impression inventory and monitor campaign performance.</p>",
+                "<p>When clients use a third party ad server, it gives them similar benefits. Third party ad servers allow clients to store and/or track their ads across different publishers’ sites, allowing them to track results.</p>",
+                "<p>In addition to serving ads remotely, third party ad servers can also track impressions or clicks, just like DFP, using an element called a third party tag. A <b>Third Party Tag</b> is a piece of code with a URL embedded in the code that relays impression data back to the advertiser’s third party server whenever the creative has been viewed. </p>",
+                "<p>It’s standard in the industry to see variation in the publisher’s impression delivery numbers and the numbers that a third party tag reports back to a third party ad server. If you’d like to learn more about this, check out the Trafficking 101 course and the Post-Launch curriculum of the Academy.</p>"
+            ]
+
+        },
+        {
+            "id": "2",
+            "title": "You got (3rd party) served",
+            "header": "What Pandora ad products can be third party served?",
+            "body": [
+                "<p>Only three out of the five Pandora platforms support ad products that can be third party served. Click on each ad product to see an example from our advertising.pandora.com site.</p>",
+
+                "<p><b>Web Platform</b></p><ul><li><a href='http://advertising.pandora.com/product/banner-2/' target='_blank'>300x250 & 300x600 Web Banners</a></li><li><a href='http://advertising.pandora.com/product/auto-play-video/' target='_blank'>Web Auto-Play Video (via VAST or VPAID Tags)</a></li><li><a href='http://advertising.pandora.com/product/animated-overlay/' target='_blank'>Animated Overlay</a></li><li><a href='http://advertising.pandora.com/product/billboard/' target='_blank'>Billboard</a></li></ul>",
+
+                "<p><b>Mobile Platform</b></p><ul><li><a href='http://advertising.pandora.com/product/banner-2/' target='_blank'>300x250 Mobile Banners</a></li><li><a href='http://advertising.pandora.com/product/mobile-welcome-interstitial/' target='_blank'>Interstitial (A client cannot third party serve on their own. Must always be site-served unless it is animated which is built by the Design team.)</a></li><li><a href='http://advertising.pandora.com/product/auto-play-video/' target='_blank'>Auto-Play Video (via customized VAST Tags)</a></li></ul>",
+
+                "<p><b>Tablet Platform</b></p><ul><li><a href='http://advertising.pandora.com/product/banner-2/' target='_blank'>300x250 Tablet Banner</a></li><li><a href='http://advertising.pandora.com/product/auto-play-video/' target='_blank'>Auto-Play Video (via customized VAST Tags)</a></li></ul>"
+            ]
+        },
+        {
+            "id": "3",
+            "title": "Third Party No Dice",
+            "header": "What Pandora ad products cannot be third party served?",
+            "body": [
+                "<p>Audio spots and audio tiles are native to Pandora and cannot be third party served. These ad products are unique to Pandora, and we will always require these products to be loaded to Pandora’s internal server or into our own ad server, which is DoubleClick for Publishers, also known as DFP.</p>",
+                "<p>For example, Cost Per Engagement products, such as Promoted Listing, is a native product to Pandora. Because of this, this product cannot be third party served or served via DFP. Instead, this product can only be served using our internal ad server.</p>",
+                "<p>Besides the audio spot and the audio tile, be sure to check out the “What Pandora ad products can be third party served” Pandoogle search results to see what can be third party served.</p>"
+            ]
+        },
+        {
+            "id": "4",
+            "title": "Pieces of Me (3rd Party Edition)",
+            "header": "What elements are necessary for third party ad serving?",
+            "body": [
+                "<p>The elements used to serve ads using a third party depends on two factors:</p><ol><li>What type of ad element is being third party served?</li><li>Does the ad element require tracking?</li></ol>",
+                "<p>Depending on the creative, such as a 300x250 display banner, an enriched media banner, or a video, you will need to upload a specific type of tag to your Slingshot order to have DFP retrieve the creative from a third party ad server. A tag is simply code that performs an action, such as retrieving creative from a specific location or even tracking how often creative was retrieved.</p>",
+                "<p>Certain types of creatives require very specific types of tags. For a simple display creative, an HTML URL is all they’d need. However, video ads can only be third party served using VAST tags or VPAID tags. Other ad elements may be able to be served using iFrame tags, JavaScript tags.</p> ",
+                "<p>Your client may also require some or all components of their ad product to track impressions using a third party ad server. Luckily, many of the tags that we just mentioned, such as JavaScript, VAST or VPAID tags can retrieve creative as well as track impressions as well. </p>",
+                "<p>In certain cases, HTML URLs and iFrame tags are not able to be utilized. Clients can provide you another piece of code called a <b>1x1 tracking pixel</b> to add impression-tracking functionality. A 1x1 tracking pixel is a piece of code that can be inserted into Slingshot and associated with your creative. This code will typically look like a URL. Every time the associated creative is shown on Pandora, this code calls the third party server to return a transparent, 1x1 pixel image on top of that creative. This allows the third party server to track how many times this creative has been launched on a publisher’s site, even if it’s just an HTML or iFrame image.</p>",
+                "<p>And lucky for us, 1x1 tracking pixels also work for creative that we directly serve, also known as <b>site-served</b>, or <b>native</b> creative!</p>",
+                "<p>For more information about creative specifications as well as third party ad vendors, check out the following resources:</p>",
+                "<ul><li><a href='https://wiki.savagebeast.com/display/SALESOPS/Creative+Specs' target='_blank'>Creative Specs Wiki Page</a></li><li><a href='https://wiki.savagebeast.com/display/CS/Creative+Asset+Specs' target='_blank'>Creative Asset Specifications</a></li><li><a href='https://wiki.savagebeast.com/display/SALESOPS/3rd+Party+Vendor+Acceptance+Matrix' target='_blank'>Third Party Vendor Acceptance Matrix</a></li><li><a href='https://pandora.my.salesforce.com/sfc/#search?searchPageNum=0&searchTerm=product%20guide&shepherdToken=VmpFPSxNakF4TlMwd055MHlPVlF4T0RveU5Ub3lPUzR4TVRkYSxwRFFOLE9XUmlPREl4&searchExtensions=%5B%5D&searchWorkspaceIds=%5B%5D&searchLanguageFilters=%5B%5D&searchCreatorIds=%5B%5D&searchTags=%5B%5D&resultsListType=s&searchRefreshFacets=false' target='_blank'>Product Guides</a></li></ul>"
+            ]
+        },
+        {
+            "id": "5",
+            "title": "The Third Party Issue",
+            "header": "What are potential reporting issues that I need to know about?",
+            "body": [
+                "<p>Remember that not all creative can be third party served. The general rule is that audio and audio tiles can only be site served.</p>",
+                "<p>Also, not all third party tags are created equal. Some tags either don’t work on all of our platforms, or some just have such a high level of discrepancy, that we won’t accept them. </p>",
+                "<p>A common issue across digital advertising is third party impression discrepancy. This might be because of several reasons:</p>",
+                "<ul><li><a href='http://www.adopsinsider.com/online-ad-measurement-tracking/resolving-3rd-party-discrepancies/' target='_blank'>Our ad server and the client’s ad server may count an impression at a different point in the process</a></li><li><a href='http://www.exactdrive.com/news/8-ways-to-investigate-impression-discrepancies' target='_blank'>Different counting methodologies</a></li></ul>",
+                "<p>We expect a certain amount discrepancy with any campaign we run with third party tags. We want to make sure we are delivering in full, which is why we schedule buffer impressions beyond the booked amount. These extra impressions are used to account for an expected amount of discrepancy between our delivery reports and the third party server’s delivery reports. The rule of thumb is typically a five percent buffer for these discrepancies. The buffer amount will vary depending on the vendor. Some third party ad servers are way outside of this buffer, so we do not support them. Our AdTech team approves which third party vendor’s tags we can use and sets the default buffered amount for each line item. You’ll learn more about buffering in a later Trafficking course.</p>"
+            ]
+        }
+    ]
 }
