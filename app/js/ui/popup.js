@@ -26,7 +26,7 @@ define( ["marionette", "text!templates/ui/popup.html"], function (Marionette, te
         body: '',
         buttons: [],
         containerClass: 'generic-popup',
-        showTitle: false,
+        showTitle: true,
         multipleScreens: false,
 
         initialize: function (options) {
@@ -79,6 +79,7 @@ define( ["marionette", "text!templates/ui/popup.html"], function (Marionette, te
                 }
 
             }
+
 
             this.ui.container.addClass(this.containerClass);
 

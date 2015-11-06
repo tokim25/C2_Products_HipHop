@@ -34,7 +34,7 @@
         {"id": "pedals", "src": "assets/images/menu/pedals.png"}
     ],
 
-    "backgroundColor": "#1183c3",
+    "colors": {"backgroundColor": "#1183c3"},
 
     "elements": [
         {

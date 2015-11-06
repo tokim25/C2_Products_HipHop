@@ -19,7 +19,7 @@ define(["marionette", "ui/popup", "text!templates/interactions/module1/mainview.
             'click @ui.myButton': 'onButtonClicked'
         },
 
-        initialize: function () {
+        initialize: function (options) {
             trace('mainview: initialize()');
 
             this.model = options.model;
@@ -41,13 +41,15 @@ define(["marionette", "ui/popup", "text!templates/interactions/module1/mainview.
 
             var splashModel = {
                     backgroundColor: this.model.get('backgroundColor'),
+                    colors: this.model.get('colors'),
+                    name: this.model.get('name'),
                     modulename: this.model.get('menuModel').get('moduleName').toLowerCase()
                 },
                 body = this.model.get('text').splash.body,
                 multiScreen = $.isArray(body) && body.length > 1,
                 splashObj = {
                     'template': splashtext,
-                    'title': this.model.get('text').splash.title,
+                    'title': this.model.get('text').splash.header,
                     'body': this.model.get('text').splash.body,
                     'model': new Backbone.Model(splashModel),
                     'buttons': [
@@ -63,7 +65,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/module1/mainview.
             var conclModel = this.model.get('text').conclusion,
                 conclObj;
 
-            conclModel.backgroundColor = this.model.get('backgroundColor');
+
+            conclModel.colors = this.model.get('colors');
             conclModel.badge = this.model.get('menuModel').get('badge');
             conclObj = {
                 'template': conclusiontext,

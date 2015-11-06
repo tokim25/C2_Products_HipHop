@@ -7,7 +7,7 @@
 
     "modulename": "intro",
 
-    "backgroundColor": "#336699",
+    "colors": {"backgroundColor": "#336699"},
 
     "text": {
         "roleChooser": {

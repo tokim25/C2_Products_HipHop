@@ -5,12 +5,20 @@
 
     ],
 
-    "backgroundColor": "#336699",
+    "colors": {
+        "backgroundColor": "#bb27dd",
+        "highlightColor": "#FFFF66",
+        "accentColor": "#ff58ee"
+    },
 
     "text": {
         "splash": {
             "header": "Directions",
-            "body": ["<p></p>"]
+            "body": ["<p>Body text...</p>"]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Body text..</p>"]
         }
     },
 

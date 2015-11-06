@@ -6,7 +6,7 @@
             "modules": [
                 {
                     "title": "Cassette",
-                    "moduleName": "Cassette",
+                    "moduleName": "Cassette103",
                     "path": "interactions/cassette/module",
                     "url": "data/interactions/cassette.json",
                     "status": 0,

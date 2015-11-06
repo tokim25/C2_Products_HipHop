@@ -15,18 +15,42 @@
 .splash-image-container {
   @include horizontal-align();
   position: relative;
-  background-repeat: no-repeat;
-  background-position: top center;
-  width: 564px;
-  height: 369px;
-  & .splash-banner-container {
-    display: block;
-    width: 564px;
-    height: 138px;
-    position: relative;
-    top: 50%;
+
+  width: 500px;
+  height: 400px;
+
+  &::before {
+    position: absolute;
+    background: url(../assets/images/ui/title-splatter-bg.png) no-repeat center center;
+    background-size: contain;
+    width: 500px;
+    height: 400px;
+    content: '';
   }
 
+  &.color-cassette103::before  {
+    -webkit-filter: hue-rotate(306deg) brightness(127%);
+    filter: hue-rotate(306deg) brightness(127%);
+
+  }
+
+  & .splash-title {
+    @include horizontal-align;
+    bottom: 0px;
+    width: 600px;
+    color: white;
+    font-family: $font-h1;
+    font-weight: 400;
+    font-size: 5.0em;
+    margin: 20px 0px 10px 0px;
+    text-align: center;
+  }
+
+  & .splash-image {
+    @include center-align;
+    width: 400px;
+    height: 400px;
+  }
 }
 
 .conclusion-image-container {
@@ -56,8 +80,8 @@
     top: 50px;
     color: white;
     font-family: $font-h1;
-    font-weight: 400;
-    font-size: 32px;
+    //font-weight: 400;
+    font-size: 36px;
     margin: 20px 0px 10px 0px;
     text-align: center;
   }
@@ -65,11 +89,11 @@
 
 
 .splash-hr {
-  background: url(../assets/images/splashpages/splash-hr.png);
   width: 550px;
   height: 3px;
   margin: 20px 0px;
   @include horizontal-align();
+  border: none;
   position: relative;
 }
 
@@ -80,26 +104,29 @@
 
   & .popup-title {
     position: relative;
-    color: white;
-    font-family: $font-h1;
+    color: attr(data-attr);
+    font-family: $font-work;
     font-weight: 400;
-    font-size: 32px;
+    font-size: 22px;
     margin: 20px 0px 10px 0px;
     //width: 400px;
   }
   & .popup-body {
+    p, ul, li, b, a {
+      color: inherit;
+    }
     p {
       position: relative;
-      color: white;
       font-family: $font-body;
       line-height: 130%;
       font-size: 16px;
       font-weight: 400;
       margin-bottom: 10px;
+      color: inherit;
     }
     a {
-      color: white;
       font-weight: bold;
+
     }
     b {
       font-weight: bold;
