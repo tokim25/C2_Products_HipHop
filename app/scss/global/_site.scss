@@ -73,32 +73,3 @@ body {
   }
 }
 
-.scrim-background {
-  position: absolute;
-  top: 0px;
-  left: 0px;
-  width: 100vw;
-  height: 100vh;
-  max-width: $max-width;
-  background: rgba(0,0,0,0.3);
-}
-
-
-.bg-texture {
-  background: url(../assets/images/textures/bg-texture.jpg) repeat-y;
-  @include horizontal-align();
-  position: absolute;
-  width: 100vw;
-  max-width: $max-width;
-  top: 0px;
-  bottom: 0px;
-  mix-blend-mode: multiply;
-}
-
-.unselectable {
-  -moz-user-select: -moz-none;
-  -khtml-user-select: none;
-  -webkit-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-}

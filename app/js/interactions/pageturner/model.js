@@ -25,6 +25,7 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
         },
 
         onDataReady: function () {
+            this.set('modulename', this.menuModel.get('moduleName').toLowerCase());
 
             this.reinitialize();
             this.trigger('model:init-complete');

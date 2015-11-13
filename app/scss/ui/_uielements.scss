@@ -1,0 +1,73 @@
+.scrim-background {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100vw;
+  height: 100vh;
+  max-width: $max-width;
+  background: rgba(0,0,0,0.3);
+}
+
+
+.bg-texture {
+  background: url(../assets/images/textures/bg-texture.jpg) repeat-y;
+  @include horizontal-align();
+  position: absolute;
+  width: 100vw;
+  max-width: $max-width;
+  top: 0px;
+  bottom: 0px;
+  mix-blend-mode: multiply;
+}
+
+.module-title {
+  @include horizontal-align();
+
+  width: 402px;
+  height: 253px;
+  top: 2%;
+  @extend %unselectable;
+  & h1 {
+    text-align: center;
+    //font-family: $font-diet;
+    font-size: 2.3em;
+    text-shadow: 1px 1px 0px rgba(0,0,0,0.3);
+  }
+  &::before {
+    position: absolute;
+    background: url(../assets/images/ui/title-splatter-bg.png) no-repeat center center;
+    background-size: contain;
+    width: 402px;
+    height: 253px;
+    top: -125px;
+    left: -15px;
+    z-index: -1;
+    content: '';
+  }
+
+
+}
+
+.color-cassette103::before  {
+  -webkit-filter: hue-rotate(306deg) brightness(127%);
+  filter: hue-rotate(306deg) brightness(127%);
+
+}
+
+.color-objectivesmatrix::before  {
+  -webkit-filter: brightness(102%) hue-rotate(325deg);
+  filter: brightness(102%) hue-rotate(325deg);
+
+}
+
+.color-amplifiedmatrix::before  {
+  -webkit-filter: saturate(126%) brightness(63%) hue-rotate(220deg);
+  filter: saturate(126%) brightness(63%) hue-rotate(220deg);
+
+}
+
+
+
+.unselectable {
+  @extend %unselectable;
+}

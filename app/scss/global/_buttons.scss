@@ -1,8 +1,8 @@
 
 
-@mixin standard-button ($textcolor:#333, $fontsize:2.0em) {
+@mixin standard-button ($textcolor:#613d79, $fontsize:2.0em, $bgcolor: '#ffff66', $bgimage: 'ffff66') {
   box-sizing: border-box;
-  min-width: 80px;
+  min-width: 120px;
   height: 36px;
   padding: 8px 15px;
   color: $textcolor;
@@ -10,7 +10,7 @@
   font-weight: 700;
   font-family: $font-work;
 
-  background: #ffff66;
+  background: #{$bgcolor};
 
   text-align: center;
 
@@ -37,7 +37,7 @@
     position: absolute;
     width: 141px;
     height: 98px;
-    background: url(../assets/images/ui/buttons/button-ffff66.png) no-repeat;
+    background: url(../assets/images/ui/buttons/button-#{$bgimage}.png) no-repeat;
     content: '';
     left: -23px;
     top: -25px;

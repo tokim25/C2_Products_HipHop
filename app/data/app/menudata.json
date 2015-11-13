@@ -11,6 +11,40 @@
                     "url": "data/interactions/cassette.json",
                     "status": 0,
                     "points": 10
+                },
+                {
+                    "title": "Objectives Matrix",
+                    "moduleName": "ObjectivesMatrix",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/ratecard_objectivesmatrix.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Amplified Matrix",
+                    "moduleName": "AmplifiedMatrix",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/ratecard_amplifiedmatrix.json",
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
+        }
+
+    ],
+    "menu_inside": [
+        {
+            "name": "Main Module 1",
+            "id": "welcome",
+            "modules": [
+                {
+                    "title": "Cassette",
+                    "moduleName": "Cassette103",
+                    "path": "interactions/cassette/module",
+                    "url": "data/interactions/cassette.json",
+                    "status": 0,
+                    "points": 10
                 }
             ]
 

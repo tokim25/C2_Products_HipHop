@@ -7,8 +7,12 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
     var Model = Backbone.Model.extend({
 
         defaults: {
-            name: "Module Model"
+            name: "Cassette Model"
         },
+
+        descriptions: {},
+        numCompleted: 0,
+        numTotal: 0,
 
         initialize: function(options){
             trace("moduleModel: init()");
@@ -25,14 +29,25 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
         },
 
         onDataReady: function () {
-
+            this.set('modulename', this.menuModel.get('moduleName').toLowerCase());
             this.reinitialize();
             this.trigger('model:init-complete');
         },
 
         reinitialize: function() {
             // set initial values here
+            this.elements = new Backbone.Collection(this.get('elements'))
+            this.numTotal = this.get('elements').length;
         },
+
+        setID: function (dragID) {
+            if(this.descriptions[dragID] == undefined) {
+                this.numCompleted = this.numCompleted + 1;
+            }
+            this.descriptions[dragID] = true;
+
+            this.trigger('model:update', this.numCompleted == this.numTotal)
+        }
 
 
     });

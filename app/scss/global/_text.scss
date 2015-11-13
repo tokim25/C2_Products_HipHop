@@ -1,4 +1,18 @@
 @import url(https://fonts.googleapis.com/css?family=Work+Sans:400,900,700);
+
+@font-face {
+  font-family: 'bebas_neuebold';
+  src: url('../assets/fonts/bebasneue_bold-webfont.eot');
+  src: url('../assets/fonts/bebasneue_bold-webfont.eot?#iefix') format('embedded-opentype'),
+  url('../assets/fonts/bebasneue_bold-webfont.woff2') format('woff2'),
+  url('../assets/fonts/bebasneue_bold-webfont.woff') format('woff'),
+  url('../assets/fonts/bebasneue_bold-webfont.ttf') format('truetype'),
+  url('../assets/fonts/bebasneue_bold-webfont.svg#bebas_neuebold') format('svg');
+  font-weight: normal;
+  font-style: normal;
+
+}
+
 @font-face {
   font-family: 'sprite_graffitiregular';
   src: url('../assets/fonts/sprite_graffiti-webfont.eot');
@@ -69,6 +83,10 @@ p {
   color: white;
 }
 
+ul, ol {
+  margin-left: 15px;
+}
+
 li {
   list-style: disc outside;
 
@@ -81,18 +99,6 @@ b {
   font-weight: bold;
 }
 
-.module-title {
-  @include horizontal-align();
-  background: url(../assets/images/ui/title-left.png) no-repeat center left, url(../assets/images/ui/title-right.png) no-repeat center right;
-  box-sizing: border-box;
-  padding: 0 20px;
-  top: 2%;
-  -moz-user-select: -moz-none;
-  -khtml-user-select: none;
-  -webkit-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-}
 
 
 

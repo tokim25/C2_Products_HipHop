@@ -2,7 +2,14 @@
     "name": "Third Party Served",
 
     "assetManifest": [
-
+        {"id": "bg-element1", "src": "assets/images/cassette/bg-element1.png"},
+        {"id": "door", "src": "assets/images/cassette/door.png"},
+        {"id": "eject-button", "src": "assets/images/cassette/eject-button.png"},
+        {"id": "cassettes", "src": "assets/images/cassette/cassettes.png"},
+        {"id": "cassette-spines", "src": "assets/images/cassette/cassette-spines.png"},
+        {"id": "cassette103-bg-bl", "src": "assets/images/splashpages/cassette103-bg-bl.png"},
+        {"id": "cassette103-bg-tr", "src": "assets/images/splashpages/cassette103-bg-tr.png"},
+        {"id": "cassette103", "src": "assets/images/splashpages/cassette103.png"}
     ],
 
     "colors": {
@@ -24,9 +31,9 @@
 
     "elements": [
         {
-            "id": "1",
-            "title": "Third Party Creativity",
-            "header": "Why serve creative through a third party ad server?",
+            "id": "case1",
+            "header": "Third Party Creativity",
+            "subheader": "Why serve creative through a third party ad server?",
             "body": [
                 "<p>The Interactive Advertising Bureau — or IAB — established standard ad specifications for digital advertising. The benefit for advertisers is that these standards make it easier to create the same creative to run on multiple publishers’ platforms.</p>",
                 "<p>Pandora is an advertising publisher, and we use Google’s DoubleClick For Publishers — in order to serve and to host ad creative and track ad delivery. This gives us the benefit of having a central place to manage ad impression inventory and monitor campaign performance.</p>",
@@ -37,9 +44,9 @@
 
         },
         {
-            "id": "2",
-            "title": "You got (3rd party) served",
-            "header": "What Pandora ad products can be third party served?",
+            "id": "case2",
+            "header": "You got (3rd party) served",
+            "subheader": "What Pandora ad products can be third party served?",
             "body": [
                 "<p>Only three out of the five Pandora platforms support ad products that can be third party served. Click on each ad product to see an example from our advertising.pandora.com site.</p>",
 
@@ -51,9 +58,9 @@
             ]
         },
         {
-            "id": "3",
-            "title": "Third Party No Dice",
-            "header": "What Pandora ad products cannot be third party served?",
+            "id": "case3",
+            "header": "Third Party No Dice",
+            "subheader": "What Pandora ad products cannot be third party served?",
             "body": [
                 "<p>Audio spots and audio tiles are native to Pandora and cannot be third party served. These ad products are unique to Pandora, and we will always require these products to be loaded to Pandora’s internal server or into our own ad server, which is DoubleClick for Publishers, also known as DFP.</p>",
                 "<p>For example, Cost Per Engagement products, such as Promoted Listing, is a native product to Pandora. Because of this, this product cannot be third party served or served via DFP. Instead, this product can only be served using our internal ad server.</p>",
@@ -61,9 +68,9 @@
             ]
         },
         {
-            "id": "4",
-            "title": "Pieces of Me (3rd Party Edition)",
-            "header": "What elements are necessary for third party ad serving?",
+            "id": "case4",
+            "header": "Pieces of Me (3rd Party Edition)",
+            "subheader": "What elements are necessary for third party ad serving?",
             "body": [
                 "<p>The elements used to serve ads using a third party depends on two factors:</p><ol><li>What type of ad element is being third party served?</li><li>Does the ad element require tracking?</li></ol>",
                 "<p>Depending on the creative, such as a 300x250 display banner, an enriched media banner, or a video, you will need to upload a specific type of tag to your Slingshot order to have DFP retrieve the creative from a third party ad server. A tag is simply code that performs an action, such as retrieving creative from a specific location or even tracking how often creative was retrieved.</p>",
@@ -76,9 +83,9 @@
             ]
         },
         {
-            "id": "5",
-            "title": "The Third Party Issue",
-            "header": "What are potential reporting issues that I need to know about?",
+            "id": "case5",
+            "header": "The Third Party Issue",
+            "subheader": "What are potential reporting issues that I need to know about?",
             "body": [
                 "<p>Remember that not all creative can be third party served. The general rule is that audio and audio tiles can only be site served.</p>",
                 "<p>Also, not all third party tags are created equal. Some tags either don’t work on all of our platforms, or some just have such a high level of discrepancy, that we won’t accept them. </p>",

@@ -1,3 +1,8 @@
+.splash-container {
+  position: absolute;
+  top: 0px;
+}
+
 .splash-view {
   @extend %view;
 
@@ -9,7 +14,30 @@
     &:hover {
       @include scale(1.3, 1.3)
     }
+
+    &:active {
+      @include scale(1.2, 1.2);
+    }
   }
+}
+
+.splash-bg-elements {
+  @extend %view;
+  &.bg-cassette103 {
+    background: url(../assets/images/splashpages/cassette103-bg-bl.png) no-repeat, url(../assets/images/splashpages/cassette103-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+  &.bg-objectivesmatrix {
+    background: url(../assets/images/splashpages/objectivesmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/objectivesmatrix-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+  &.bg-amplifiedmatrix {
+    background: url(../assets/images/splashpages/amplifiedmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/amplifiedmatrix-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+  position: absolute;
+  top: 0px;
+
 }
 
 .splash-image-container {
@@ -26,12 +54,6 @@
     width: 500px;
     height: 400px;
     content: '';
-  }
-
-  &.color-cassette103::before  {
-    -webkit-filter: hue-rotate(306deg) brightness(127%);
-    filter: hue-rotate(306deg) brightness(127%);
-
   }
 
   & .splash-title {

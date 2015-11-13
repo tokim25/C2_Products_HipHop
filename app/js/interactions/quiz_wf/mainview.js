@@ -92,6 +92,7 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
 
                 conclModel.colors = this.model.get('colors');
                 conclModel.badge = this.model.get('menuModel').get('badge');
+                conclModel.modulename = this.model.get('menuModel').get('moduleName').toLowerCase();
                 conclObj = {
                     'template': conclusiontext,
                     'model': new Backbone.Model(conclModel),

@@ -1,16 +1,22 @@
 {
-    "name": "Intro to Client Services",
+    "name": "Intro to Products",
 
     "assetManifest": [
-
+        {"id": "intropodcast-bg-bl", "src": "assets/images/splashpages/intropodcast-bg-bl.png"},
+        {"id": "intropodcast3-bg-tr", "src": "assets/images/splashpages/intropodcast-bg-tr.png"},
+        {"id": "intropodcast", "src": "assets/images/splashpages/intropodcast.png"}
     ],
 
-    "colors": {"backgroundColor": "#336699"},
+    "colors": {
+        "backgroundColor": "#600f51",
+        "highlightColor": "#ffff66",
+        "accentColor": "#d97cd2"
+    },
 
     "text": {
         "splash": {
             "header": "Directions",
-            "body": ["<p>In the following podcast you'll learn about what Revenue Operations and Client Services are, the role evolution and resources and pod meetings.</p>"]
+            "body": ["<p>In this podcast we'll dive into the Products section of your Freshman year curriculum and get the down and dirty about the products we sell here.</p>"]
         }
     },
 

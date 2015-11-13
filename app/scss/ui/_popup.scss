@@ -47,8 +47,12 @@
   max-width: 600px;
   min-height: 100px;
   box-sizing: border-box;
-  padding: 20px;
+
   background: #061666;
+  & .content {
+    padding: 20px;
+    overflow-y: auto;
+  }
   &::before {
     width: 303px;
     height: 320px;
@@ -67,6 +71,55 @@
     content: "";
     background-image: url(../assets/images/ui/popup/splatter_box/splatter-bottom.png);
   }
+}
+
+.blob1-popup {
+  position: absolute;
+  right: -35px;
+  bottom: -125px;
+  //top: 200px;
+  width: 855px;
+  height: 804px;
+  box-sizing: border-box;
+  background-image: url(../assets/images/ui/popup/blob_box/blob-bg-black.png);
+  & .content {
+    position: absolute;
+    top: 250px;
+    left: 280px;
+    width: 400px;
+    //height: 250px;
+    padding: 0px;
+  }
+
+  & .popup-button {
+    @include standard-button(white, 2.0em, #663366, '663366');
+    position: absolute;
+    right: 250px;
+    bottom: 300px;
+  }
+
+  & h1 {
+    color: #663366;
+    //text-align: center;
+    font-size: 3.2em;
+  }
+
+  & p, li {
+    color: black;
+    font-size: 1.8em;
+  }
+
+  &.correct {
+    & h1 {
+      color: #ff61bd;
+    }
+    & {
+      .popup-button {
+        @include standard-button(white, 2.0em, #ff61bd, 'ff61bd');
+      }
+    }
+  }
+
 }
 
 

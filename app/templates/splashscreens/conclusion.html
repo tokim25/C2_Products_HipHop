@@ -3,6 +3,8 @@
     <div class="popup-view splash-view" style="background-color:<%= colors.backgroundColor %>;">
         <div class="bg-texture"></div>
 
+        <div class="splash-bg-elements bg-<%= modulename %>"></div>
+
         <div class="conclusion-image-container">
             <% if (badge != null) { %>
             <h1 class="conclusion-title">eArned bAdge</h1>
@@ -12,12 +14,12 @@
         </div>
 
 
-        <div class="splash-hr"></div>
+        <hr class="splash-hr"  style="background-color:<%= colors.accentColor %>;" />
         <div class="splash-text-container">
-            <h1 class="popup-title"><%= header %></h1>
-            <div class="popup-body"><%= body %></div>
+            <h1 class="popup-title" style="color:<%= colors.highlightColor %>;"><%= header %></h1>
+            <div class="popup-body" style="color:<%= colors.highlightColor %>;"><%= body %></div>
         </div>
-        <div class="splash-hr"></div>
+        <hr class="splash-hr"  style="background-color:<%= colors.accentColor %>;" />
 
     </div>
 
