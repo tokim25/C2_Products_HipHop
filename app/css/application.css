@@ -1997,7 +1997,7 @@ body {
   position: absolute;
   bottom: 115px;
   color: #ff6;
-  left: 220px;
+  left: 215px;
   font-family: 'Codystar';
   font-size: 30px;
   width: 320px;
@@ -2047,8 +2047,16 @@ body {
       margin-left: 0px; }
     .creative-buttons .creative-cta-button:hover {
       background-position: 0 -34px; }
+      .creative-buttons .creative-cta-button:hover p {
+        color: #ffc; }
     .creative-buttons .creative-cta-button.selected {
       background-position: 0 -68px; }
+      .creative-buttons .creative-cta-button.selected p {
+        color: #ff76d6; }
+    .creative-buttons .creative-cta-button p {
+      text-align: center;
+      padding: 3px;
+      color: rgba(255, 255, 255, 0.6); }
 
 .creative-question-container {
   color: white;

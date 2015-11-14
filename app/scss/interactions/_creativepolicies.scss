@@ -13,7 +13,7 @@
   position: absolute;
   bottom: 115px;
   color: #ff6;
-  left: 220px;
+  left: 215px;
   font-family: 'Codystar';
   font-size: 30px;
   width: 320px;
@@ -61,11 +61,23 @@
     }
     &:hover {
       background-position: 0 -34px;
+      & p {
+        color: #ffc;
+      }
     }
     &.selected {
       background-position: 0 -68px;
+      & p {
+        color: #ff76d6;
+      }
+    }
+    & p {
+      text-align: center;
+      padding: 3px;
+      color: rgba(255,255,255,0.6);
     }
   }
+
 }
 
 .creative-question-container {

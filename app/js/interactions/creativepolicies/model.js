@@ -32,7 +32,10 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
 
         reinitialize: function() {
             // set initial values here
-            this.ctas = new Backbone.Collection(_.shuffle(this.get('callstoaction')));
+            var ctas = this.get('callstoaction');
+            ctas = _.shuffle(ctas);
+            this.set('callstoaction', ctas);
+            this.ctas = new Backbone.Collection(ctas);
         },
 
         updateChoice: function (dataID) {

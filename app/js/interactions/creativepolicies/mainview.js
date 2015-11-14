@@ -2,7 +2,7 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/mainview.html", "text!templates/ui/popup.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], function (Marionette, Popup, text, popuptext, splashtext, conclusiontext) {
+define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/mainview.html", "text!templates/ui/popup_feedback.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], function (Marionette, Popup, text, popuptext, splashtext, conclusiontext) {
     return Marionette.ItemView.extend({
 
         template : text,
@@ -121,8 +121,6 @@ define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/
 
             this.feedback.$el.show();
 
-            this.model.reinitialize();
-
             this.trigger('mainview:activity-start');
         },
 
@@ -148,7 +146,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/
         onCTAButtonClicked: function (e) {
             var $button = $(e.currentTarget),
                 dataID = $button.attr('data-id'),
-                cta = this.model.ctas.get(dataID);
+                cta = this.model.ctas.get(dataID),
+                audioID = cta.get('audioID');
 
             this.ui.ctaButton.removeClass('selected');
             $button.addClass('selected');
@@ -157,13 +156,15 @@ define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/
 
             this.$selectedButton = $button;
 
-            this.soundPlayer.playSound(dataID);
+            this.soundPlayer.playSound(audioID);
         },
 
         onSubmitButtonClicked: function () {
             var dataID = this.$selectedButton.attr('data-id'),
                 cta = this.model.ctas.get(dataID),
                 feedbackObj = cta.get('feedback');
+
+            feedbackObj.body = '<p>' + feedbackObj.body + '</p>';
 
             this.model.updateChoice(dataID);
 
@@ -217,7 +218,18 @@ define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/
         },
 
         constructInteraction: function () {
-            //TweenMax.set(this.$('.creative-radio-container'), {scale:1.2});
+            var $ctaButton,
+                $buttonContainer = this.$('.creative-buttons');
+
+            this.model.ctas.each(function (cta, index) {
+                $ctaButton = $('<div class="creative-cta-button" data-id="' + cta.get('id') + '"></div>');
+                $ctaButton.html('<p>CTA ' + (index + 1) + '</p>');
+                $buttonContainer.append($ctaButton);
+            }.bind(this));
+
+            this.ui.ctaButton = this.$('.creative-cta-button');
+
+
         },
 
         showConclusion: function () {
