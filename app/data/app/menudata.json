@@ -5,6 +5,14 @@
             "id": "welcome",
             "modules": [
                 {
+                    "title": "Intro to Products",
+                    "moduleName": "IntroPodcast",
+                    "path": "interactions/video/module",
+                    "url": "data/interactions/intro_podcast.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
                     "title": "Cassette",
                     "moduleName": "Cassette103",
                     "path": "interactions/cassette/module",
@@ -25,6 +33,14 @@
                     "moduleName": "AmplifiedMatrix",
                     "path": "interactions/ratecard/module",
                     "url": "data/interactions/ratecard_amplifiedmatrix.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Audio 2.0 and Creative Policies",
+                    "moduleName": "CreativePolicies",
+                    "path": "interactions/creativepolicies/module",
+                    "url": "data/interactions/creativepolicies.json",
                     "status": 0,
                     "points": 10
                 }

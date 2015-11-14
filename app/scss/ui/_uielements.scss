@@ -39,12 +39,23 @@
     background-size: contain;
     width: 402px;
     height: 253px;
-    top: -125px;
+    top: -110px;
     left: -15px;
     z-index: -1;
     content: '';
   }
 
+
+}
+
+.color-intropodcast::before  {
+  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);;
+  filter: saturate(58%) brightness(98%) hue-rotate(304deg);;
+
+}
+.color-creativepolicies::before  {
+  -webkit-filter: saturate(100%) brightness(98%) hue-rotate(316deg);;
+  filter: saturate(58%) brightness(74%) hue-rotate(304deg);;
 
 }
 

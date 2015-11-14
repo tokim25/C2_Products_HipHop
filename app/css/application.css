@@ -6,6 +6,7 @@
       - Compass utilities
       - BikeStore stylings */
 @import url(https://fonts.googleapis.com/css?family=Work+Sans:400,900,700);
+@import url(https://fonts.googleapis.com/css?family=Nova+Square|Codystar);
 html, body, div, span, applet, object, iframe,
 h1, h2, h3, h4, h5, h6, p, blockquote, pre,
 a, abbr, acronym, address, big, cite, code,
@@ -177,7 +178,7 @@ body {
   -ms-transform: translateX(-50%);
   transform: translateX(-50%); }
 
-#intro-view, .intro-container, .splash-view, .splash-bg-elements, #video-view, #cassette-view, #ratecard-view {
+#intro-view, .intro-container, .splash-view, .splash-bg-elements, #video-view, #cassette-view, #ratecard-view, #creative-view {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -1075,6 +1076,12 @@ body {
 .splash-bg-elements {
   position: absolute;
   top: 0px; }
+  .splash-bg-elements.bg-intropodcast {
+    background: url(../assets/images/splashpages/intropodcast-bg-bl.png) no-repeat, url(../assets/images/splashpages/intropodcast-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
+  .splash-bg-elements.bg-creativepolicies {
+    background: url(../assets/images/splashpages/creativepolicies-bg-bl.png) no-repeat, url(../assets/images/splashpages/creativepolicies-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
   .splash-bg-elements.bg-cassette103 {
     background: url(../assets/images/splashpages/cassette103-bg-bl.png) no-repeat, url(../assets/images/splashpages/cassette103-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
@@ -1096,7 +1103,7 @@ body {
   height: 400px; }
   .splash-image-container::before {
     position: absolute;
-    background: url(../assets/images/ui/title-splatter-bg.png) no-repeat center center;
+    background: url(../assets/images/ui/splashtitle-splatter-bg.png) no-repeat center center;
     background-size: contain;
     width: 500px;
     height: 400px;
@@ -1246,10 +1253,18 @@ body {
     background-size: contain;
     width: 402px;
     height: 253px;
-    top: -125px;
+    top: -110px;
     left: -15px;
     z-index: -1;
     content: ''; }
+
+.color-intropodcast::before {
+  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+  filter: saturate(58%) brightness(98%) hue-rotate(304deg); }
+
+.color-creativepolicies::before {
+  -webkit-filter: saturate(100%) brightness(98%) hue-rotate(316deg);
+  filter: saturate(58%) brightness(74%) hue-rotate(304deg); }
 
 .color-cassette103::before {
   -webkit-filter: hue-rotate(306deg) brightness(127%);
@@ -1568,21 +1583,37 @@ body {
   width: 75%; }
   .video-container video {
     width: 100%;
-    height: auto; }
-  .video-container .video-holder {
-    position: relative;
-    margin: 4px;
-    top: 0px;
-    right: 0px;
-    bottom: 0px;
-    left: 0px; }
-  .video-container .sketch-box-line-lg {
+    height: auto;
+    box-sizing: border-box;
+    border: 4px solid #d97cd2; }
+  .video-container .top {
     position: absolute;
-    top: 0px;
-    right: 0px;
-    bottom: -4px;
+    height: 38px;
+    top: -38px;
     left: 0px;
-    pointer-events: none; }
+    right: 0px;
+    background: url(../assets/images/video/video-bg-t.png); }
+  .video-container .bottom {
+    position: absolute;
+    height: 142px;
+    bottom: -140px;
+    left: 0px;
+    right: 0px;
+    background: url(../assets/images/video/video-bg-b.png); }
+  .video-container .left {
+    position: absolute;
+    width: 103px;
+    bottom: 0px;
+    top: 0px;
+    left: -103px;
+    background: url(../assets/images/video/video-bg-l.png); }
+  .video-container .right {
+    position: absolute;
+    width: 118px;
+    bottom: 0px;
+    top: 0px;
+    right: -118px;
+    background: url(../assets/images/video/video-bg-r.png); }
 
 .info-container .popup-view {
   position: absolute;
@@ -1951,6 +1982,83 @@ body {
     font-size: 1.8em;
     line-height: 110%;
     margin-left: 25px; }
+
+.creative-radio-container {
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  position: absolute;
+  width: 850px;
+  height: 607px;
+  background: url(../assets/images/creativepolicies/cta-bg.png) no-repeat; }
+
+.creative-radio-station-label {
+  position: absolute;
+  bottom: 115px;
+  color: #ff6;
+  left: 220px;
+  font-family: 'Codystar';
+  font-size: 30px;
+  width: 320px;
+  text-align: center; }
+
+.creative-submit-button {
+  position: absolute;
+  width: 66px;
+  height: 66px;
+  right: 212px;
+  bottom: 103px;
+  background: url(../assets/images/creativepolicies/cta-submit-button.png) no-repeat;
+  cursor: pointer; }
+  .creative-submit-button:hover {
+    background-position: 0 -66px; }
+  .creative-submit-button::after {
+    content: 'SUBMIT';
+    font-family: "Avenir", sans-serif;
+    font-size: 1.4em;
+    letter-spacing: 2px;
+    color: white;
+    position: absolute;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
+    bottom: -16px; }
+
+.creative-buttons {
+  position: absolute;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%);
+  bottom: 25px;
+  height: 32px;
+  width: 518px; }
+  .creative-buttons .creative-cta-button {
+    position: relative;
+    width: 70px;
+    height: 34px;
+    background: url(../assets/images/creativepolicies/cta-button.png) no-repeat;
+    margin-right: 4px;
+    float: left;
+    cursor: pointer; }
+    .creative-buttons .creative-cta-button:last-of-type {
+      margin-left: 0px; }
+    .creative-buttons .creative-cta-button:hover {
+      background-position: 0 -34px; }
+    .creative-buttons .creative-cta-button.selected {
+      background-position: 0 -68px; }
+
+.creative-question-container {
+  color: white;
+  width: 500px;
+  position: absolute;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%);
+  bottom: 220px; }
 
 #cr-workflows-text-box {
   width: 600px;

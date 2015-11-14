@@ -11,27 +11,48 @@
   @include center-align();
   width: 75%;
 
+
+
   & video {
     width: 100%;
     height: auto;
+    box-sizing: border-box;
+    border: 4px solid #d97cd2;
   }
 
-  & .video-holder {
-    position: relative;
-    margin: 4px;
-    top: 0px;
-    right: 0px;
-    bottom: 0px;
-    left: 0px;
-  }
-
-  & .sketch-box-line-lg {
+  & .top {
     position: absolute;
-    top: 0px;
-    right: 0px;
-    bottom: -4px;
+    height: 38px;
+    top: -38px;
     left: 0px;
-    pointer-events: none;
+    right: 0px;
+    background: url(../assets/images/video/video-bg-t.png);
+  }
+
+  & .bottom {
+    position: absolute;
+    height: 142px;
+    bottom: -140px;
+    left: 0px;
+    right: 0px;
+    background: url(../assets/images/video/video-bg-b.png);
+  }
+
+  & .left {
+    position: absolute;
+    width: 103px;
+    bottom: 0px;
+    top: 0px;
+    left: -103px;
+    background: url(../assets/images/video/video-bg-l.png);
+  }
+  & .right {
+    position: absolute;
+    width: 118px;
+    bottom: 0px;
+    top: 0px;
+    right: -118px;
+    background: url(../assets/images/video/video-bg-r.png);
   }
 
 

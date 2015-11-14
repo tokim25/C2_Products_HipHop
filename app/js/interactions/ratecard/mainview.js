@@ -351,19 +351,12 @@ define(["marionette", "ui/popup", "text!templates/interactions/ratecard/mainview
                 var correct = this.model.isCorrect(),
                     $popup = this.feedback.$el.find('.popup-view');
 
-                if(this.model.isCorrect()) {
+                if(correct) {
                     $popup.addClass('correct');
                 }
 
                 TweenMax.set($popup, {scale: 0.7})
                 TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 1.0, scale: 1.0, ease: Back.easeOut});
-
-                if (correct) {
-                    $popup.removeClass('incorrect');
-                } else {
-                    $popup.addClass('incorrect');
-                }
-
 
                 //TODO: size the scrim to $win dimensions, or include onresize method
                 this.ui.scrim.fadeIn(300);

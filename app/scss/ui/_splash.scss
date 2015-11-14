@@ -23,6 +23,14 @@
 
 .splash-bg-elements {
   @extend %view;
+  &.bg-intropodcast {
+    background: url(../assets/images/splashpages/intropodcast-bg-bl.png) no-repeat, url(../assets/images/splashpages/intropodcast-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+  &.bg-creativepolicies {
+    background: url(../assets/images/splashpages/creativepolicies-bg-bl.png) no-repeat, url(../assets/images/splashpages/creativepolicies-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
   &.bg-cassette103 {
     background: url(../assets/images/splashpages/cassette103-bg-bl.png) no-repeat, url(../assets/images/splashpages/cassette103-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
@@ -49,7 +57,7 @@
 
   &::before {
     position: absolute;
-    background: url(../assets/images/ui/title-splatter-bg.png) no-repeat center center;
+    background: url(../assets/images/ui/splashtitle-splatter-bg.png) no-repeat center center;
     background-size: contain;
     width: 500px;
     height: 400px;
