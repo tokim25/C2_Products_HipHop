@@ -178,7 +178,7 @@ body {
   -ms-transform: translateX(-50%);
   transform: translateX(-50%); }
 
-#intro-view, .intro-container, .splash-view, .splash-bg-elements, #video-view, #cassette-view, #ratecard-view, #creative-view {
+#intro-view, .intro-container, .splash-view, .splash-bg-elements, #video-view, #cassette-view, #ratecard-view, #creative-view, #gofish-view {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -1091,6 +1091,9 @@ body {
   .splash-bg-elements.bg-amplifiedmatrix {
     background: url(../assets/images/splashpages/amplifiedmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/amplifiedmatrix-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
+  .splash-bg-elements.bg-gofish {
+    background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
 
 .splash-image-container {
   position: absolute;
@@ -1275,8 +1278,12 @@ body {
   filter: brightness(102%) hue-rotate(325deg); }
 
 .color-amplifiedmatrix::before {
-  -webkit-filter: saturate(126%) brightness(63%) hue-rotate(220deg);
-  filter: saturate(126%) brightness(63%) hue-rotate(220deg); }
+  -webkit-filter: saturate(126%) brightness(63%) hue-rotate(277deg);
+  filter: saturate(126%) brightness(63%) hue-rotate(277deg); }
+
+.color-gofish::before {
+  -webkit-filter: saturate(94%) brightness(170%) hue-rotate(198deg);
+  filter: saturate(94%) brightness(170%) hue-rotate(198deg); }
 
 #pt-container {
   width: 100vw;
@@ -2067,6 +2074,112 @@ body {
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
   bottom: 220px; }
+
+.gofish-game-bg {
+  position: absolute;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%);
+  content: '';
+  top: -30px;
+  width: 1600px;
+  height: 800px;
+  background: url(../assets/images/quiz_gofish/gofish-bg.png) no-repeat;
+  mix-blend-mode: overlay; }
+
+.gofish-game-container {
+  position: absolute;
+  width: 1800px;
+  height: 100vh;
+  position: absolute;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%); }
+  .gofish-game-container .gofish-wave {
+    position: absolute;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
+    width: 1800px;
+    height: 200px; }
+    .gofish-game-container .gofish-wave:nth-of-type(1) {
+      bottom: 125px;
+      background: url(../assets/images/quiz_gofish/wave-1.png) no-repeat; }
+    .gofish-game-container .gofish-wave:nth-of-type(2) {
+      bottom: 75px;
+      background: url(../assets/images/quiz_gofish/wave-2.png) no-repeat; }
+    .gofish-game-container .gofish-wave:nth-of-type(3) {
+      bottom: 25px;
+      background: url(../assets/images/quiz_gofish/wave-3.png) no-repeat; }
+    .gofish-game-container .gofish-wave:nth-of-type(4) {
+      bottom: -25px;
+      background: url(../assets/images/quiz_gofish/wave-4.png) no-repeat; }
+
+.gofish-qa-container {
+  position: absolute;
+  left: 50%;
+  width: 600px;
+  margin-left: -450px;
+  top: 150px; }
+  .gofish-qa-container .gofish-question-box {
+    position: absolute;
+    width: 800px; }
+    .gofish-qa-container .gofish-question-box .gofish-q {
+      margin-left: -15px;
+      color: #ffa;
+      font-family: "sprite_graffitiregular", sans-serif;
+      font-size: 3.8em; }
+    .gofish-qa-container .gofish-question-box .content {
+      position: absolute;
+      top: 2px;
+      margin-left: 15px;
+      color: #ffa;
+      font-family: "Work+Sans", sans-serif;
+      font-size: 1.8em;
+      font-weight: 400; }
+
+.gofish-answer-box {
+  position: absolute;
+  left: 25px; }
+  .gofish-answer-box .content {
+    width: 500px;
+    position: absolute; }
+  .gofish-answer-box .gofish-answer-letter {
+    color: #ffa;
+    font-family: "sprite_graffitiregular", sans-serif;
+    font-size: 2.8em;
+    position: absolute; }
+  .gofish-answer-box .gofish-answer-choice {
+    box-sizing: border-box;
+    position: relative;
+    float: left;
+    width: 230px;
+    margin: 0 15px 8px 0;
+    cursor: pointer; }
+    .gofish-answer-box .gofish-answer-choice .content {
+      padding: 20px; }
+    .gofish-answer-box .gofish-answer-choice.selected p, .gofish-answer-box .gofish-answer-choice:hover.enabled p {
+      color: #56e7f5;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+      font-weight: 700; }
+    .gofish-answer-box .gofish-answer-choice.selected .gofish-answer-letter, .gofish-answer-box .gofish-answer-choice:hover.enabled .gofish-answer-letter {
+      color: #56e7f5;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2); }
+    .gofish-answer-box .gofish-answer-choice.disabled {
+      opacity: 0.4 !important;
+      cursor: default; }
+  .gofish-answer-box .ans-content {
+    padding: 15px; }
+  .gofish-answer-box p {
+    color: #ffa;
+    font-family: "Avenir", sans-serif;
+    font-weight: 400;
+    font-size: 1.8em;
+    line-height: 110%;
+    margin-left: 25px; }
 
 #cr-workflows-text-box {
   width: 600px;

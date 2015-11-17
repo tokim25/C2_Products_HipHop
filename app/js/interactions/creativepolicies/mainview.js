@@ -242,7 +242,6 @@ define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/
         },
 
         onDestroy: function () {
-            this.stopVU();
         }
     });
 

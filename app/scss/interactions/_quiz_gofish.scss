@@ -1,0 +1,135 @@
+#gofish-view {
+  @extend %view;
+}
+
+.gofish-game-bg {
+  @include horizontal-align;
+  content: '';
+  top: -30px;
+  width: 1600px;
+  height: 800px;
+  background: url(../assets/images/quiz_gofish/gofish-bg.png) no-repeat;
+  mix-blend-mode: overlay;
+}
+
+.gofish-game-container {
+  position: absolute;
+  width: 1800px;
+  height: 100vh;
+  @include horizontal-align;
+  & .gofish-wave {
+    @include horizontal-align;
+    width: 1800px;
+    height: 200px;
+    &:nth-of-type(1) {
+      bottom: 125px;
+      background: url(../assets/images/quiz_gofish/wave-1.png) no-repeat;
+    }
+    &:nth-of-type(2) {
+      bottom: 75px;
+      background: url(../assets/images/quiz_gofish/wave-2.png) no-repeat;
+    }
+    &:nth-of-type(3) {
+      bottom: 25px;
+      background: url(../assets/images/quiz_gofish/wave-3.png) no-repeat;
+    }
+    &:nth-of-type(4){
+      bottom: -25px;
+      background: url(../assets/images/quiz_gofish/wave-4.png) no-repeat;
+    }
+  }
+}
+
+.gofish-qa-container {
+  position: absolute;
+  left: 50%;
+  width: 600px;
+  margin-left: -450px;
+  top: 150px;
+
+  & .gofish-question-box{
+    position: absolute;
+    width: 800px;
+
+    & .gofish-q {
+      margin-left: -15px;
+      color: #ffa;
+      font-family: $font-h1;
+      font-size: 3.8em;
+    }
+    & .content {
+      position: absolute;
+      top: 2px;
+      margin-left: 15px;
+      color: #ffa;
+      font-family: $font-work;
+      //font-weight: bold;
+      font-size: 1.8em;
+      font-weight: 400;
+    }
+  }
+
+}
+
+.gofish-answer-box {
+  position: absolute;
+  left: 25px;
+  & .content {
+    width: 500px;
+    position: absolute;
+  }
+  & .gofish-answer-letter {
+    color: #ffa;
+    font-family: $font-h1;
+    font-size: 2.8em;
+    position: absolute;
+  }
+
+  & .gofish-answer-choice {
+    box-sizing: border-box;
+    position: relative;
+    float: left;
+    width: 230px;
+    margin: 0 15px 8px 0;
+
+    cursor: pointer;
+
+    & .content {
+      padding: 20px;
+    }
+
+    &.selected, &:hover.enabled {
+      & p {
+        color: #56e7f5;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+
+        font-weight: 700
+      }
+      & .gofish-answer-letter {
+        color: #56e7f5;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+
+      }
+    }
+
+    &.disabled {
+      opacity: 0.4 !important;
+
+      cursor: default;
+    }
+
+  }
+
+  & .ans-content {
+    padding: 15px;
+  }
+
+  & p {
+    color: #ffa;
+    font-family: $font-body;
+    font-weight: 400;
+    font-size: 1.8em;
+    line-height: 110%;
+    margin-left: 25px;
+  }
+}

@@ -72,8 +72,15 @@
 }
 
 .color-amplifiedmatrix::before  {
-  -webkit-filter: saturate(126%) brightness(63%) hue-rotate(220deg);
-  filter: saturate(126%) brightness(63%) hue-rotate(220deg);
+  -webkit-filter: saturate(126%) brightness(63%) hue-rotate(277deg);
+  filter: saturate(126%) brightness(63%) hue-rotate(277deg);
+
+}
+
+
+.color-gofish::before  {
+  -webkit-filter: saturate(94%) brightness(170%) hue-rotate(198deg);
+  filter: saturate(94%) brightness(170%) hue-rotate(198deg);
 
 }
 

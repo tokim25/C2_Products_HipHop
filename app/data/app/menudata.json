@@ -12,14 +12,7 @@
                     "status": 0,
                     "points": 10
                 },
-                {
-                    "title": "Cassette",
-                    "moduleName": "Cassette103",
-                    "path": "interactions/cassette/module",
-                    "url": "data/interactions/cassette.json",
-                    "status": 0,
-                    "points": 10
-                },
+
                 {
                     "title": "Objectives Matrix",
                     "moduleName": "ObjectivesMatrix",
@@ -33,6 +26,22 @@
                     "moduleName": "AmplifiedMatrix",
                     "path": "interactions/ratecard/module",
                     "url": "data/interactions/ratecard_amplifiedmatrix.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Quiz - Go Fish",
+                    "moduleName": "GoFish",
+                    "path": "interactions/quiz_gofish/module",
+                    "url": "data/interactions/qz_gofish.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Cassette",
+                    "moduleName": "Cassette103",
+                    "path": "interactions/cassette/module",
+                    "url": "data/interactions/cassette.json",
                     "status": 0,
                     "points": 10
                 },

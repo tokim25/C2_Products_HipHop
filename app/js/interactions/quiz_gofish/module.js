@@ -2,7 +2,7 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(['backbone', 'marionette', 'app/vent', 'app/app', 'interactions/quiz_wf/model', 'interactions/quiz_wf/mainview'],
+define(['backbone', 'marionette', 'app/vent', 'app/app', 'interactions/quiz_gofish/model', 'interactions/quiz_gofish/mainview'],
     function(Backbone, Marionette, vent, app, Model, MainView){
 
     var Module = Marionette.Object.extend({

@@ -1,0 +1,317 @@
+{
+    "name": "Go Fish",
+
+    "assetManifest": [
+        {"id": "gofish-bg-bl", "src": "assets/images/splashpages/gofish-bg-bl.png"},
+        {"id": "gofish3-bg-tr", "src": "assets/images/splashpages/gofish-bg-tr.png"},
+        {"id": "gofish", "src": "assets/images/splashpages/gofish.png"},
+        {"id": "gofish-bg", "src": "assets/images/quiz_gofish/gofish-bg.png"},
+        {"id": "wave1", "src": "assets/images/quiz_gofish/wave-1.png"},
+        {"id": "wave2", "src": "assets/images/quiz_gofish/wave-2.png"},
+        {"id": "wave3", "src": "assets/images/quiz_gofish/wave-3.png"},
+        {"id": "wave4", "src": "assets/images/quiz_gofish/wave-4.png"},
+        {"id": "distractors", "src": "assets/images/quiz_gofish/gofish-distractors.png"}
+
+    ],
+
+    "colors": {
+        "backgroundColor": "#846899",
+        "highlightColor": "#ffffaa",
+        "accentColor": "#56e7f5"
+    },
+
+    "randomize": true,
+    "randomizeChoices": true,
+    "maxAttempts": 3,
+    "pauseBeforeNextQuestion": 4000,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p></p>",
+                "<span class='instrux'><p></p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "",
+            "body": "<p></p>"
+        }
+    },
+
+    "questions": [
+        {
+            "type": "choice",
+            "text": "How many core ad product categories do we have at Pandora?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "4",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Great job!",
+                        "body": "This is correct feedback..."
+                    }
+                },
+                {
+                    "text": "5",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "250",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "10",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "text": "A Genome Station would most clearly fall into the ___________ ad category.",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "Brand Station",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Great job!",
+                        "body": "This is correct feedback..."
+                    }
+                },
+                {
+                    "text": "Display",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "Video",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "Connected Car",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "text": "Which of the following is not one of the core ad product platforms at Pandora?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "Web",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Great job!",
+                        "body": "This is correct feedback..."
+                    }
+                },
+                {
+                    "text": "Display",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "Video",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "Brand Station",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "text": "How many ad product platforms do we have at Pandora?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "5",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Great job!",
+                        "body": "This is correct feedback..."
+                    }
+                },
+                {
+                    "text": "4",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "250",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "10",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "text": "Which of the following is <i>not</i> an example of a Pandora ad product category?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "Sponsored Listening",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Great job!",
+                        "body": "This is correct feedback..."
+                    }
+                },
+                {
+                    "text": "Brand Station",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "Video",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "Audio",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "text": "Which of the following ad products is compatible with the Connected Car platform?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "Audio Everywhere",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Great job!",
+                        "body": "This is correct feedback..."
+                    }
+                },
+                {
+                    "text": "Display Everywhere",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "Platform-Specific Video",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "Animated Overlay",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "text": "Which user interaction may <i>not</i> trigger an ad to serve?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "Thumbs Up",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Great job!",
+                        "body": "This is correct feedback..."
+                    }
+                },
+                {
+                    "text": "Skip",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "Thumbs Down",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                },
+                {
+                    "text": "Changing Stations",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "This is incorrect feedback..."
+                    }
+                }
+            ]
+        }
+    ]
+}

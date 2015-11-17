@@ -2,7 +2,7 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.html", "text!templates/ui/popup_sketchbox.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"],
+define(["marionette", "ui/popup", "text!templates/interactions/quiz_gofish/mainview.html", "text!templates/ui/popup_feedback.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"],
     function (Marionette, Popup, text, popuptext, splashtext, conclusiontext) {
         return Marionette.ItemView.extend({
 
@@ -12,13 +12,10 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
                 //
                 splashContainer: '.splash-container',
                 conclusionContainer: '.conclusion-container',
-                feedbackContainer: '.quizwf-feedback-box',
-                questionBox: '.quizwf-question-box',
-                rolesBox: '.quizwf-roles-box',
-                answerBox: '.quizwf-answer-box',
-                answerChoice: '.quizwf-answer-choice.enabled',
-                lines: '.quizwf-line',
-                pedals: '.quizwf-pedal',
+                feedbackContainer: '.gofish-feedback-box',
+                questionBox: '.gofish-question-box',
+                answerBox: '.gofish-answer-box',
+                answerChoice: '.gofish-answer-choice.enabled',
                 scrim: '.scrim-background'
             },
 
@@ -42,7 +39,7 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
                     'title': '',
                     'body': '',
                     'buttons': [{'id': 'continue', 'label': 'Got it!'}],
-                    'containerClass': 'marquee-hang-popup'
+                    'containerClass': 'blob1-popup'
                 }
                 this.feedback = new Popup(textObj);
                 this.listenTo(this.feedback, 'continue:clicked', this.checkAnswer);
@@ -112,13 +109,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
                 this.$win = $(document);
 
                 TweenMax.set(this.ui.questionBox, {autoAlpha: 0.0});
-                TweenMax.set('.quizwf-answer-choice', {autoAlpha: 0.0});
-                TweenMax.set(this.finalFeedback.$el.find('.popup-view'), {autoAlpha: 0.0, top: '0%'});
-                TweenMax.set(this.feedback.$el.find('.popup-view'), {top: -850});
-
-                TweenMax.set(this.ui.lines, {autoAlpha: 0});
-                TweenMax.set(this.ui.lines.find('path'), {drawSVG: 0});
-                TweenMax.set(this.ui.pedals, {autoAlpha: 0.0});
+                TweenMax.set('.gofish-answer-choice', {autoAlpha: 0.0});
+                TweenMax.set(this.feedback.$el.find('.popup-view'), {autoAlpha: 0.0});
 
                 this.splash.$el.show();
             },
@@ -146,6 +138,11 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
                 this.model.reinitialize();
 
                 this.model.nextQuestion(1);
+
+                this.timerInterval = setInterval(function () {
+                    this.updateTime();
+                }.bind(this), 10);
+
                 this.trigger('mainview:activity-start');
 
             },
@@ -153,10 +150,9 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
             onModelUpdate: function () {
                 var curQuestion = this.model.curQuestion,
                     $questionDiv = this.ui.questionBox.find('.content'),
-                    $rolesDiv = this.ui.rolesBox.find('.content'),
                     $answerDiv = this.ui.answerBox.find('.content'),
                     $proto = this.$('.proto'),
-                    $choice;
+                    $choice, letters = ["A:", "B:", "C:", "D:"];;
 
                 //TODO: Animate answer and question onto screen
 
@@ -165,18 +161,15 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
                 _.each(curQuestion.choices, function (choice, index) {
                     $choice = $proto.clone();
                     $choice.removeClass('proto');
-                    $choice.find('.content').html('<li>' + choice.text + '</li>')
+                    $choice.html('<span class="gofish-answer-letter">' + letters[index] +'</span><p>' + choice.text + '</p>')
                     $choice.data('choice', choice);
                     $choice.data('index', index);
                     $answerDiv.append($choice);
-                    TweenMax.set($choice, {autoAlpha: 0.0})
+                    TweenMax.set($choice, {autoAlpha: 0.0});
                 }.bind(this));
 
                 $questionDiv.html(curQuestion.text);
 
-                $rolesDiv.html(curQuestion.roles);
-                TweenMax.set($rolesDiv.find('li'), {autoAlpha: 0.0});
-                TweenMax.to(this.ui.rolesBox, 0.5, {autoAlpha: 1.0});
 
                 setTimeout(function () {
                     TweenMax.set(this.ui.questionBox, {autoAlpha: 1.0});
@@ -185,19 +178,13 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
 
                     //TweenMax.set(this.ui.answerChoice, {autoAlpha: 0.0});
 
-                    trace('heightOffset: ' + this.ui.questionBox.find('.content').height(), 4)
 
-                    this.ui.rolesBox.css('top', heightOffset + 30 + 'px');
-
-                    heightOffset += $rolesDiv.height();
-
-                    this.ui.answerBox.css('top', heightOffset + 50 + 'px');
+                    this.ui.answerBox.css('top', heightOffset + 25 + 'px');
                     TweenMax.set(this.ui.questionBox, {rotationX: '-=180deg'});
 
                     var tl = new TimelineMax();
                     tl.add(TweenMax.to(this.ui.questionBox, 0.5, {rotationX: '+=180deg', autoAlpha: 1.0}))
-                        .add(TweenMax.staggerTo(this.ui.rolesBox.find('li'), 0.5, {delay: 0.5, autoAlpha: 1.0}, 0.4))
-                        .add(TweenMax.staggerTo('.quizwf-answer-choice', 1.0, {delay: 0.3, autoAlpha: 1.0}, 0.4));
+                        .add(TweenMax.staggerTo('.gofish-answer', 1.0, {delay: 0.3, autoAlpha: 1.0}, 0.4));
                 }.bind(this), 100);
 
 
@@ -212,9 +199,13 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
                 var $choice = $(e.currentTarget),
                     choice = $choice.data('choice'),
                     index = $choice.data('index'),
-                    feedbackObj = {
+                    /*feedbackObj = {
                         header: this.model.get('text').feedbackTitle[choice.result],
                         body: '<p>' + choice.feedback + '</p>'
+                    };*/
+                    feedbackObj = {
+                        header: choice.feedback.title,
+                        body: '<p>' + choice.feedback.body + '</p>'
                     };
 
                 $choice.addClass('selected').removeClass('enabled');
@@ -242,35 +233,15 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
                 this.hideFeedback(0);
 
                 if(this.model.isCorrect()) {
-                    this.doPedal();
+                    TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 0.0});
+                    TweenMax.staggerTo('.ratecard-answer', 0.5, {autoAlpha: 0.0}, 0.2);
+                    setTimeout(function () {
+                        this.nextQuestion();
+                    }.bind(this), 1500);;
 
                 } else {
                     this.$selectedChoice.addClass('disabled').removeClass('enabled selected');
                 }
-            },
-
-            doPedal: function () {
-                var index = this.model.curIndex,
-                    $pedal = this.$('#quizwf-pedal' + index),
-                    $line = this.$('#quizwf-line' + index),
-                    $path = $line.find('path'),
-                    tl = new TimelineMax({onComplete: this.pedalComplete, onCompleteScope: this});
-
-                tl.add(TweenMax.set($line, {autoAlpha: 1.0}))
-                    .add(TweenMax.to($path, 1.5, {drawSVG: '0 100%', ease: Power3.easeOut}))
-                    .add(TweenMax.set($pedal, {scale: 0.3}))
-                    .add(TweenMax.to($pedal, 0.5, {autoAlpha: 1.0, scale: 1.0, ease:Back.easeOut}), 1.3);
-
-            },
-
-            pedalComplete: function () {
-                TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 0.0});
-                TweenMax.to(this.ui.rolesBox, 0.5, {autoAlpha: 0.0});
-                TweenMax.staggerTo('.quizwf-answer-choice', 0.5, {autoAlpha: 0.0}, 0.2);
-
-                setTimeout(function () {
-                    this.model.nextQuestion(1);
-                }.bind(this), 2000);
             },
 
             showFeedback: function (content, delay) {
@@ -279,19 +250,14 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
                 this.feedback.setText(content);
 
                 var correct = this.model.isCorrect(),
-                    $popup = this.feedback.$el.find('.popup-view'),
-                    offset = this.$selectedChoice.offset(),
-                    leftPos = offset.left + this.$selectedChoice.width()-70,
-                    yPos = offset.top - 600;
-                TweenMax.set($popup, {left: leftPos})
-                TweenMax.to($popup, 0.5, {delay:delay, top: yPos + 'px', ease: Back.easeOut});
+                    $popup = this.feedback.$el.find('.popup-view');
 
-                if (correct) {
-                    $popup.removeClass('incorrect');
-                } else {
-                    $popup.addClass('incorrect');
+                if(correct) {
+                    $popup.addClass('correct');
                 }
 
+                TweenMax.set($popup, {scale: 0.7})
+                TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 1.0, scale: 1.0, ease: Back.easeOut});
 
                 //TODO: size the scrim to $win dimensions, or include onresize method
                 this.ui.scrim.fadeIn(300);
@@ -301,8 +267,10 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
 
                 delay = delay || 0;
 
-                //this.feedback.$el.delay(delay).fadeOut();
-                TweenMax.to(this.feedback.$el.find('.popup-view'), 0.5, {delay:delay, top: -850, ease: Power3.easeOut})
+                var $popup = this.feedback.$el.find('.popup-view');
+
+                $popup.removeClass('correct');
+                TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 0.0, ease: Power3.easeOut})
 
                 this.ui.scrim.fadeOut(300);
             },
@@ -336,17 +304,34 @@ define(["marionette", "ui/popup", "text!templates/interactions/quiz_wf/mainview.
 
             onInteractionComplete: function () {
                 //this.showFinalFeedback(this.showFinalFeedback(this.model.get('text').finalFeedback));
-                var $line = this.ui.lines.last(),
-                    $path = $line.find('path'),
-                    tl = new TimelineMax({onComplete: this.showConclusion, onCompleteScope: this});
-
-                tl.add(TweenMax.set($line, {autoAlpha: 1.0}))
-                    .add(TweenMax.to($path, 1.5, {drawSVG: '0 100%', ease: Power3.easeOut}));
-                //this.showConclusion();
+                
+                this.showConclusion();
             },
 
             constructInteraction: function () {
+                setTimeout(function () {
+                    this.timerInterval = null;
+                    this.waveObj1 = {angle: 0, startY: this.$('#gofish-wave1').offset().top , addOn: 1.5, deltaAngle: 0.1};
+                    this.waveObj2 = {angle: 0.5, startY: this.$('#gofish-wave2').offset().top, addOn: 1, deltaAngle: 0.08};
+                    this.waveObj3 = {angle: 0.75, startY: this.$('#gofish-wave3').offset().top, addOn: 0.8, deltaAngle: 0.05};
+                    this.waveObj4 = {angle: 1.0, startY: this.$('#gofish-wave4').offset().top, addOn: 1.2, deltaAngle: 0.07};
+                }.bind(this), 500);
 
+
+            },
+
+            updateTime: function () {
+                this.animate();
+            },
+
+            animate: function () {
+                for(var i = 1; i<=4; i++) {
+                    var $wave = this.$('#gofish-wave' + i),
+                        obj = this['waveObj' + i],
+                        yPos = obj.startY + obj.addOn * Math.cos(obj.angle += obj.deltaAngle);
+
+                    $wave.css({top: yPos});
+                }
             },
 
             onFinalFeedbackDismissed: function () {
