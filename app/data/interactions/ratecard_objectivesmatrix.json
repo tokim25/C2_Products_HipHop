@@ -2,7 +2,6 @@
     "name": "Advertiser Objectives Matrix",
 
     "assetManifest": [
-        {"id": "bg-element1", "src": "assets/images/cassette/bg-element1.png"},
         {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/objectivesmatrix-bg-fixed.png"},
         {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/objectivesmatrix-bg-scrolling.png"},
         {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
