@@ -1,5 +1,11 @@
 #gofish-view {
   @extend %view;
+
+  & .blob1-popup {
+    left: -125px;
+    bottom: -200px;
+    right: auto;
+  }
 }
 
 .gofish-game-bg {
@@ -40,16 +46,54 @@
   }
 }
 
+.gofish-distractor {
+  position: absolute;
+  width: 215px;
+  height: 200px;
+  top: -50px;
+  background: url(../assets/images/quiz_gofish/gofish-distractors.png) no-repeat;
+}
+
+#gofish-cassette {
+  position: absolute;
+  width: 400px;
+  height: 300px;
+  top: -80px;
+  left: 1100px;
+  background: url(../assets/images/quiz_gofish/gofish-cassette.png) no-repeat;
+}
+
+#gofish-shoelace {
+  position: absolute;
+  left: 1000px;
+  top: -700px;
+
+  & #shoelace {
+    position: absolute;
+    width: 325px;
+    height: 1050px;
+    left: 0px;
+    top: 0px;
+    background: url(../assets/images/quiz_gofish/gofish-shoelace.png) no-repeat;
+
+    &.completed {
+      background-position: -325px 0px;
+    }
+  }
+
+
+}
+
 .gofish-qa-container {
   position: absolute;
   left: 50%;
   width: 600px;
-  margin-left: -450px;
-  top: 150px;
+  margin-left: -350px;
+  top: 230px;
 
   & .gofish-question-box{
     position: absolute;
-    width: 800px;
+    width: 500px;
 
     & .gofish-q {
       margin-left: -15px;

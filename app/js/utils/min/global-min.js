@@ -1,1 +1,1 @@
-function trace(e,l){if(l=l||0,!(logLevel>l))try{console.log(e)}catch(o){}}var logLevel=3;
+function trace(e,n){if(n=n||0,!(logLevel>n))try{console.log(e)}catch(i){}}var logLevel=3;window.requestAnimationFrame||(window.requestAnimationFrame=function(){return window.webkitRequestAnimationFrame||window.mozRequestAnimationFrame||window.oRequestAnimationFrame||window.msRequestAnimationFrame||function(e,n){window.setTimeout(e,1e3/60)}}());
