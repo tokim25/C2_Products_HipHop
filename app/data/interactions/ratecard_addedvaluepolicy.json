@@ -2,17 +2,17 @@
     "name": "Added Value Polcies",
 
     "assetManifest": [
-        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/addedvaluepolicies-bg-fixed.png"},
-        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/addedvaluepolicies-bg-scrolling.png"},
-        {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
-        {"id": "objectivesmatrix3-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
-        {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
+        {"id": "addedvaluepolicies-bg-fixed", "src": "assets/images/ratecard/addedvaluepolicies-bg-fixed.png"},
+        {"id": "addedvaluepolicies-bg-scrolling", "src": "assets/images/ratecard/addedvaluepolicies-bg-scrolling.png"},
+        {"id": "addedvaluepolicies-bg-bl", "src": "assets/images/splashpages/addedvaluepolicy-bg-bl.png"},
+        {"id": "addedvaluepolicies3-bg-tr", "src": "assets/images/splashpages/addedvaluepolicy-bg-tr.png"},
+        {"id": "addedvaluepolicies", "src": "assets/images/splashpages/addedvaluepolicy.png"}
     ],
 
     "colors": {
         "backgroundColor": "#35cfb0",
-        "highlightColor": "#6324bc",
-        "accentColor": "#ff61bd"
+        "highlightColor": "#ff6",
+        "accentColor": "#1c549a"
     },
 
     "randomize": true,

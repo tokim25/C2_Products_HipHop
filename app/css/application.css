@@ -1091,8 +1091,11 @@ body {
   .splash-bg-elements.bg-amplifiedmatrix {
     background: url(../assets/images/splashpages/amplifiedmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/amplifiedmatrix-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
-  .splash-bg-elements.bg-gofish {
-    background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
+  .splash-bg-elements.bg-addedvaluepolicy {
+    background: url(../assets/images/splashpages/addedvaluepolicy-bg-bl.png) no-repeat, url(../assets/images/splashpages/addedvaluepolicy-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
+  .splash-bg-elements.bg-audio2 {
+    background: url(../assets/images/splashpages/audio2-bg-bl.png) no-repeat, url(../assets/images/splashpages/audio2-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
 
 .splash-image-container {
@@ -1278,12 +1281,20 @@ body {
   filter: brightness(102%) hue-rotate(325deg); }
 
 .color-amplifiedmatrix::before {
-  -webkit-filter: saturate(126%) brightness(63%) hue-rotate(277deg);
-  filter: saturate(126%) brightness(63%) hue-rotate(277deg); }
+  -webkit-filter: saturate(119%) brightness(63%) hue-rotate(277deg);
+  filter: saturate(119%) brightness(63%) hue-rotate(277deg); }
+
+.color-addedvaluepolicy::before {
+  -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
 
 .color-gofish::before {
   -webkit-filter: saturate(94%) brightness(170%) hue-rotate(198deg);
   filter: saturate(94%) brightness(170%) hue-rotate(198deg); }
+
+.color-audio2::before {
+  -webkit-filter: saturate(5%) hue-rotate(-40deg);
+  filter: saturate(5%) hue-rotate(-40deg); }
 
 #pt-container {
   width: 100vw;
@@ -1918,11 +1929,14 @@ body {
   .ratecard-qa-container.bg-amplifiedmatrix::before {
     -webkit-filter: saturate(126%) brightness(63%) hue-rotate(220deg);
     filter: saturate(126%) brightness(63%) hue-rotate(220deg); }
+  .ratecard-qa-container.bg-addedvaluepolicy::before {
+    -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+    filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
   .ratecard-qa-container .ratecard-question-box {
     position: absolute;
     width: 700px;
     left: 125px;
-    top: 65px; }
+    top: 60px; }
     .ratecard-qa-container .ratecard-question-box .ratecard-q {
       margin-left: -15px;
       color: white;
@@ -1934,7 +1948,8 @@ body {
       margin-left: 15px;
       color: white;
       font-family: "Work+Sans", sans-serif;
-      font-size: 1.8em;
+      font-size: 1.7em;
+      line-height: 120%;
       font-weight: 400; }
 
 .ratecard-answer-box {
