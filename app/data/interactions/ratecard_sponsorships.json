@@ -2,8 +2,8 @@
     "name": "Sponsorships",
 
     "assetManifest": [
-        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/objectivesmatrix-bg-fixed.png"},
-        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/objectivesmatrix-bg-scrolling.png"},
+        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-fixed.png"},
+        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-scrolling.png"},
         {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
         {"id": "objectivesmatrix3-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
         {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
@@ -38,8 +38,8 @@
     "questions": [
         {
             "image": {
-                "fixed": "amplifiedmatrix-bg-fixed",
-                "scrolling": "amplifiedmatrix-bg-scrolling"
+                "fixed": "sponsorshipstakeovers-bg-fixed",
+                "scrolling": "sponsorshipstakeovers-bg-scrolling"
             },
             "type": "fill-in",
             "text": "This feature provides advertisers an opportunity to sponsor a popular cross-platform workout genre station for two weeks.",
@@ -63,8 +63,8 @@
         },
         {
             "image": {
-                "fixed": "amplifiedmatrix-bg-fixed",
-                "scrolling": "amplifiedmatrix-bg-scrolling"
+                "fixed": "sponsorshipstakeovers-bg-fixed",
+                "scrolling": "sponsorshipstakeovers-bg-scrolling"
             },
             "type": "fill-in",
             "text": "This is a cross-platform takeover that includes 100% open demographic share of voice of the Web + mobile front door units for a single day. This also includes mobile first impression banners as an added value.",
