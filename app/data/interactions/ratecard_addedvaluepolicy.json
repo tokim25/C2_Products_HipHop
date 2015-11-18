@@ -2,17 +2,17 @@
     "name": "Added Value Polcies",
 
     "assetManifest": [
-        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/addedvaluepolicies-bg-fixed.png"},
-        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/addedvaluepolicies-bg-scrolling.png"},
-        {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
-        {"id": "objectivesmatrix3-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
-        {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
+        {"id": "addedvaluepolicies-bg-fixed", "src": "assets/images/ratecard/addedvaluepolicies-bg-fixed.png"},
+        {"id": "addedvaluepolicies-bg-scrolling", "src": "assets/images/ratecard/addedvaluepolicies-bg-scrolling.png"},
+        {"id": "addedvaluepolicies-bg-bl", "src": "assets/images/splashpages/addedvaluepolicy-bg-bl.png"},
+        {"id": "addedvaluepolicies3-bg-tr", "src": "assets/images/splashpages/addedvaluepolicy-bg-tr.png"},
+        {"id": "addedvaluepolicies", "src": "assets/images/splashpages/addedvaluepolicy.png"}
     ],
 
     "colors": {
         "backgroundColor": "#35cfb0",
-        "highlightColor": "#6324bc",
-        "accentColor": "#ff61bd"
+        "highlightColor": "#ff6",
+        "accentColor": "#1c549a"
     },
 
     "randomize": true,
@@ -82,8 +82,8 @@
         },
         {
             "image": {
-                "fixed": "objectivesmatrix-bg-fixed",
-                "scrolling": "objectivesmatrix-bg-scrolling"
+                "fixed": "addedvaluepolicies-bg-fixed",
+                "scrolling": "addedvaluepolicies-bg-scrolling"
             },
             "type": "choice",
             "text": "Your client is a hotel who wants to connect with Pandora listeners that are promoters of their experiences. These promoters are likely to pass on positive word-of-mouth that - in turn - spurs awareness, lead generation, and conversions. Which advertiser objective matches this client’s goal?",
@@ -129,8 +129,8 @@
         },
         {
             "image": {
-                "fixed": "objectivesmatrix-bg-fixed",
-                "scrolling": "objectivesmatrix-bg-scrolling"
+                "fixed": "addedvaluepolicies-bg-fixed",
+                "scrolling": "addedvaluepolicies-bg-scrolling"
             },
             "type": "choice",
             "text": "Your client believes that they can disrupt the hair comb industry with their new product, the Comb Alone. Since the product is just about to launch, they are looking to build an email reservation list for people who want to know when the comb releases. Which advertiser objective matches this client’s goal?",
@@ -176,8 +176,8 @@
         },
         {
             "image": {
-                "fixed": "objectivesmatrix-bg-fixed",
-                "scrolling": "objectivesmatrix-bg-scrolling"
+                "fixed": "addedvaluepolicies-bg-fixed",
+                "scrolling": "addedvaluepolicies-bg-scrolling"
             },
             "type": "choice",
             "text": "It’s a holiday weekend and it’s time for hot dogs, beers and barbecue! A grocery store chain is looking to drive coupon downloads for the weekend and want our help targeting the right Pandora listeners with the right products. Which advertiser objective matches this client’s goal?",

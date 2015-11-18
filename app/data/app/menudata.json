@@ -14,9 +14,9 @@
                 },
                 {
                     "title": "Added Value Policies",
-                    "moduleName": "AddedValuePolicies",
+                    "moduleName": "AddedValuePolicy",
                     "path": "interactions/ratecard/module",
-                    "url": "data/interactions/ratecard_addedvaluepolicies.json",
+                    "url": "data/interactions/ratecard_addedvaluepolicy.json",
                     "status": 0,
                     "points": 10
                 },
@@ -57,6 +57,14 @@
                     "moduleName": "CreativePolicies",
                     "path": "interactions/creativepolicies/module",
                     "url": "data/interactions/creativepolicies.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Audio 2.0",
+                    "moduleName": "Audio2",
+                    "path": "interactions/audio2/module",
+                    "url": "data/interactions/audio2.json",
                     "status": 0,
                     "points": 10
                 }
