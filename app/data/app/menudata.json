@@ -12,7 +12,14 @@
                     "status": 0,
                     "points": 10
                 },
-
+                {
+                    "title": "Added Value Policies",
+                    "moduleName": "AddedValuePolicies",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/ratecard_addedvaluepolicies.json",
+                    "status": 0,
+                    "points": 10
+                },
                 {
                     "title": "Objectives Matrix",
                     "moduleName": "ObjectivesMatrix",
