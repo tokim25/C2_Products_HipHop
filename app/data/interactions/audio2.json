@@ -1,0 +1,30 @@
+{
+    "name": "Audio 2.0",
+
+    "assetManifest": [
+        {"id": "audio2-bg-bl", "src": "assets/images/splashpages/audio2-bg-bl.png"},
+        {"id": "audio2-bg-tr", "src": "assets/images/splashpages/audio2-bg-tr.png"},
+        {"id": "audio2", "src": "assets/images/splashpages/audio2.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#3d8c95",
+        "highlightColor": "#FFFF66",
+        "accentColor": "#ff58ee"
+    },
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": ["<p>Body text...</p>"]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Body text..</p>"]
+        }
+    },
+
+    "rounds": [
+
+    ]
+}

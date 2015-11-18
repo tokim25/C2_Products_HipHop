@@ -309,7 +309,7 @@ define(["marionette",
                     this.distObj6 = {$el:this.$('#gofish-distractor6'), angle: 0.75, startY: this.$('#gofish-distractor6').position().top, startX: 1300, speed: .18, addOn: 1, deltaAngle: 0.05};
 
                     this.distObj7 = {$el:this.$('#gofish-cassette'), angle: 0.75, startY: this.$('#gofish-cassette').position().top, startX: 950, speed: 0, addOn: 3, deltaAngle: 0.05};
-                    this.distObj8 = {$el:this.$('#shoelace'), angle: 0.75, startY: this.$('#shoelace').position().top, startX: 0, speed: 0, addOn:2, deltaAngle: 0.05};
+                    this.distObj8 = {$el:this.$('#shoelace'), angle: 0.0, startY: this.$('#shoelace').position().top, startX: 0, speed: 0, addOn:2, deltaAngle: 0.09};
 
                     var i = 1, obj;
 

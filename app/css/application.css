@@ -1091,8 +1091,8 @@ body {
   .splash-bg-elements.bg-amplifiedmatrix {
     background: url(../assets/images/splashpages/amplifiedmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/amplifiedmatrix-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
-  .splash-bg-elements.bg-gofish {
-    background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
+  .splash-bg-elements.bg-audio2 {
+    background: url(../assets/images/splashpages/audio2-bg-bl.png) no-repeat, url(../assets/images/splashpages/audio2-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
 
 .splash-image-container {
@@ -1284,6 +1284,10 @@ body {
 .color-gofish::before {
   -webkit-filter: saturate(94%) brightness(170%) hue-rotate(198deg);
   filter: saturate(94%) brightness(170%) hue-rotate(198deg); }
+
+.color-audio2::before {
+  -webkit-filter: saturate(5%) hue-rotate(-40deg);
+  filter: saturate(5%) hue-rotate(-40deg); }
 
 #pt-container {
   width: 100vw;

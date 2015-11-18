@@ -84,6 +84,12 @@
 
 }
 
+.color-audio2::before  {
+  -webkit-filter: saturate(5%) hue-rotate(-40deg);
+  filter: saturate(5%) hue-rotate(-40deg);
+
+}
+
 
 
 .unselectable {
