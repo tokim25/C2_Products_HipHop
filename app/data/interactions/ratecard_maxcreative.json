@@ -1,0 +1,112 @@
+{
+    "name": "Max Creative Policy",
+
+    "assetManifest": [
+        {"id": "amplifiedmatrix-bg-fixed", "src": "assets/images/ratecard/amplifiedmatrix-bg-fixed.png"},
+        {"id": "amplifiedmatrix-bg-scrolling", "src": "assets/images/ratecard/amplifiedmatrix-bg-scrolling.png"},
+        {"id": "amplifiedmatrix-bg-bl", "src": "assets/images/splashpages/amplifiedmatrix-bg-bl.png"},
+        {"id": "amplifiedmatrix3-bg-tr", "src": "assets/images/splashpages/amplifiedmatrix-bg-tr.png"},
+        {"id": "amplifiedmatrix", "src": "assets/images/splashpages/amplifiedmatrix.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#35cfb0",
+        "highlightColor": "#ffff66",
+        "accentColor": "#2a54b3"
+    },
+
+    "randomize": true,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p>The Max Creative Policy helps to streamline the design, audio, trafficking, and campaign management process for orders with multiple creative. Sales and Client Services can use this document to position the appropriate amount of creative per line item.</p>",
+                "<p>This document identifies:<br><li><ul>Number of creatives per ad placement</ul><ul>Number of revisions in addition to the original</ul><ul>Number of voices per spot</ul><ul>Trafficking policies per line item</ul></p>",
+                "<span class='instrux'><p>Navigate through the Max Creative Policy document shown below and type inthe correct answer to each question.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Congrats, you've finished exploring the Max Creative Policy document!</p>"]
+        }
+    },
+
+    "questions": [
+        {
+            "image": {
+                "fixed": "amplifiedmatrix-bg-fixed",
+                "scrolling": "amplifiedmatrix-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "What is the maximum amount of original audio spots that we’ll record for an entertainment campaign that is less than $50,000?",
+            "pattern": "1",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Not quite.",
+                    "body": "Try again!"
+                },
+                "correct": {
+                    "title": "Good job!",
+                    "body": "You are about to witness the strength of max creative policy knowledge."
+                }
+                
+            }
+        },
+        {
+            "image": {
+                "fixed": "amplifiedmatrix-bg-fixed",
+                "scrolling": "amplifiedmatrix-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "What is the maximum amount of revisions that we’ll provide for a broadcast display ad product, in addition to the original?",
+            "pattern": "2",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Not quite.",
+                    "body": "Try again!"
+                },
+                "correct": {
+                    "title": "Yes!",
+                    "body": "Now-a-days everybody wanna talk like they got something to say, but nothing beats you knowing the maximum revision amount for these products!"
+                }
+
+            }
+        },
+        {
+            "image": {
+                "fixed": "amplifiedmatrix-bg-fixed",
+                "scrolling": "amplifiedmatrix-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "What is the maximum amount of creative refreshes that we will traffic per month?",
+            "pattern": "1",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Not quite.",
+                    "body": "Try again!"
+                },
+                "correct": {
+                    "title": "Great!",
+                    "body": "You keep it rockin’ with all these right answers! Good job!"
+                }
+
+            }
+        }
+    ]
+}

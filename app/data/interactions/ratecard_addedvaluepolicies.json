@@ -21,14 +21,16 @@
         "splash": {
             "header": "Directions",
             "body": [
-                "<p>In this lesson, you’ll explore the Rate Card and learn to read it effectively for your job. This is one of the most important documents for Account Executives, Account Strategists and Campaign Specialists when planning your orders. Since each sales channel works with different ad products, budgets and clientele, the PYM team creates a rate card Excel spreadsheet specifically for each sales channel. However, since Performance works in an price-based priority in DFP, they use a reference called a YieldMax Pricing Guidance document instead.</p><p>Note: The Rate Card featured here is not the most updated version, so make sure you download the latest and greatest version from Salesforce!</p>",
-                "<p>The Objectives Matrix section of the Rate Card assists the Client Services and Sales to tie the best product solutions that match the client’s business objectives.</p><p>With more than 250 ad products, our Sales and Client Services teams partner together to match the client’s advertising objectives with the features of our ad products.</p>",
-                "<span class='instrux'><p>Study Advertiser Objectives Matrix that follows, then answer each question by clicking on the correct response.</p></span>"
+                "<p>Sometimes, Sales and Client Services need to work together to sweeten the deal for the client. The Added Value Policy sheet identifies the thresholds for added value impressions that can be added to a Pandora media buy.</p>",
+                "<p>An example of when added value is used for an order might be when a campaign is already discounted as much as possible using the Rate Card’s discount threshold, and the client is requesting additional value. Added Value won’t be able to discount the price further, but it can provide the client additional guaranteed display banners on top of what they are purchasing as a bonus.</p>",
+                "<span class='instrux'><p>This document identifies:<br><li><ul>Acceptable added value impression percentages</ul><ul>What products are acceptable for added value impressions</ul><ul>What targeting is acceptable for added value impressions</ul></li><br><br>Use the information on this sample Added Value page to answer the following multiple choice questions:</p></span>"
             ]
         },
         "conclusion": {
             "header": "Conclusion",
-            "body": ["<p>In order to learn more about how to use Advertiser Objectives Matrix and the marketing funnel, click <a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000026kLr' target='_blank'>here</a> to view training from the Sales Training team. If you haven’t done so already, shadow your Account Executive in order to see how they use the marketing funnel in action.</p>"]
+            "body": ["<p>When using this document, Sales and Client Services should work in their pods to figure out what added value strategy makes sense for their buy.<br>Questions to keep in mind include:<li><ul>What is client’s current budget?</ul><ul>What targeting is the order already using?</ul><ul>Which products match the client’s business objectives?</ul><ul>Is this product cross-platform or platform-specific? How does that impact the guaranteed orders?</ul></li></p>",
+            "<span class='conclusion'><p>Nice work. Here are some next steps for you:<br><li><ul>Subscribe to the rate card in Salesforce</ul><ul>Ask your TA how they use the rate card in building media plans during your next check-in.</ul><ul>Chat with PYM and the Ad Product Strategy team for more in-depth details on how the rate card is made.</ul><ul>Practice figuring out the added value for different types of products that we offer at Pandora.</ul></li></p></span>"
+            ]
         }
     },
 
@@ -39,7 +41,7 @@
                 "scrolling": "addedvaluepolicies-bg-scrolling"
             },
             "type": "choice",
-            "text": "Your entertainment client is advertising their new TV show. They are thinking about using a Mixtape ad product to create specific playlists that matches the personalities of each of their three main characters. Their KPI is to build a big social media hype before the series premiere. Which advertiser objective best fits the client’s KPI?",
+            "text": "What is the maximum percentage of added value that can be provided to a client without PYM approval?",
             "pattern": 0,
             "highlights": {
                 "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
@@ -47,46 +49,46 @@
             },
             "choices": [
                 {
-                    "text": "Advocacy",
+                    "text": "10 percent",
                     "result": "correct",
                     "feedback": {
-                        "title": "Great choice!",
-                        "body": "You know what they say: Word-of-mouth is the most valuable form of advertising! This client’s KPI might best be met with a mixtape, which is native and unique to Pandora. And another key benefit is that we can create a vanity URL for their station, so that it can easily be shared through social media."
+                        "title": "You got it!",
+                        "body": "My, my, my, my you're like pelican fly!"
                     }
                 },
                 {
-                    "text": "Brand Engagement",
+                    "text": "15 percent",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try Again!",
+                        "body": "Close but no cigar."
+                    }
+                },
+                {
+                    "text": "5 percent",
                     "result": "wrong",
                     "feedback": {
                         "title": "Nope!",
-                        "body": "Ad products like Audio Everywhere are great to build an emotional attachment between the listener and the brand, but this client specifically wants to create social media hype through tweets, posts, likes and shares of their mixtape."
+                        "body": "Try doubling it!"
                     }
                 },
                 {
-                    "text": "Brand Awareness",
+                    "text": "20 percent",
                     "result": "wrong",
                     "feedback": {
-                        "title": "Nah, try again.",
-                        "body": "A Mobile Video to show the show’s trailer might be a great way to build awareness, but it doesn’t meet the client’s KPI."
-                    }
-                },
-                {
-                    "text": "Lead Generation",
-                    "result": "wrong",
-                    "feedback": {
-                        "title": "Ouch, ot quite.",
-                        "body": "An animated overlay is a great ad product to build lead generation, but it doesn’t generate the social media buzz this client is looking for."
+                        "title": "So close!",
+                        "body": "I “half” expect you to get it right the next time."
                     }
                 }
             ]
         },
         {
             "image": {
-                "fixed": "objectivesmatrix-bg-fixed",
-                "scrolling": "objectivesmatrix-bg-scrolling"
+                "fixed": "addedvaluepolicies-bg-fixed",
+                "scrolling": "addedvaluepolicies-bg-scrolling"
             },
             "type": "choice",
-            "text": "Your client is a hotel who wants to connect with Pandora listeners that are promoters of their experiences. These promoters are likely to pass on positive word-of-mouth that - in turn - spurs awareness, lead generation, and conversions. Which advertiser objective matches this client’s goal?",
+            "text": "What type of ad placements are acceptable to provide as added value?",
             "pattern": 0,
             "highlights": {
                 "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
@@ -94,46 +96,46 @@
             },
             "choices": [
                 {
-                    "text": "Advocacy",
+                    "text": "Display Ads",
                     "result": "correct",
                     "feedback": {
-                        "title": "Boom shaka laka!",
-                        "body": "This is the smallest part of the marketing funnel that requires the most engagement and action out of your target audience. An example KPI for this objective might be an increase in referrals or social media posts."
+                        "title": "Boom!",
+                        "body": "You got that boom, badoom, boom boom bass you got that superbass! The only acceptable added value placements are standard display everywhere banners, and mobile display banners."
                     }
                 },
                 {
-                    "text": "Conversion",
+                    "text": "Audio Ads",
                     "result": "wrong",
                     "feedback": {
-                        "title": "Ehhh… almost!",
-                        "body": "Remember that your client’s objective is to create positive word-of-mouth that leads to conversions. The objective must be more fine-tuned than conversions."
+                        "title": "Nope!",
+                        "body": "I wish I could “see” you to help guide you to the right answer."
                     }
                 },
                 {
-                    "text": "Brand Engagement",
+                    "text": "Video Ads",
                     "result": "wrong",
                     "feedback": {
-                        "title": "Try again, homeslice.",
-                        "body": "The listeners that this client reach will already have an emotional attachment to the brand. If the client is looking for these listeners to actively promote their brand, the objective must be something beyond passive engagement."
+                        "title": "Try again!",
+                        "body": "No, and this is one answer that you can’t YouTube."
                     }
                 },
                 {
-                    "text": "Brand Awareness",
+                    "text": "Sponsorships",
                     "result": "wrong",
                     "feedback": {
-                        "title": "Nah, try again.",
-                        "body": "This objective is meant to establish consumer recognition, or build awareness. This client wants to reach listeners who already know their about their hotel and is willing to speak favorably about their experience."
+                        "title": "Ouch, not quite!",
+                        "body": "I’d like to “sponsor” you to try again."
                     }
                 }
             ]
         },
         {
             "image": {
-                "fixed": "objectivesmatrix-bg-fixed",
-                "scrolling": "objectivesmatrix-bg-scrolling"
+                "fixed": "addedvaluepolicies-bg-fixed",
+                "scrolling": "addedvaluepolicies-bg-scrolling"
             },
             "type": "choice",
-            "text": "Your client believes that they can disrupt the hair comb industry with their new product, the Comb Alone. Since the product is just about to launch, they are looking to build an email reservation list for people who want to know when the comb releases. Which advertiser objective matches this client’s goal?",
+            "text": "Which of the following types of targeting are not acceptable for added value line items?",
             "pattern": 0,
             "highlights": {
                 "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
@@ -141,43 +143,43 @@
             },
             "choices": [
                 {
-                    "text": "Lead Generation",
+                    "text": "Dayparting",
                     "result": "correct",
                     "feedback": {
-                        "title": "You’re heating up!",
-                        "body": "This client’s KPI might be to track the number of new signups to their reservation list, which is a part of the Lead Generation advertiser objective."
+                        "title": "Fly on!",
+                        "body": "Starships were meant to fly! You got it right, so touch the sky! The only acceptable targeting for added value lines are age, gender, geo and genre!"
                     }
                 },
                 {
-                    "text": "Brand Engagement",
+                    "text": "Genre",
                     "result": "wrong",
                     "feedback": {
-                        "title": "Nah, homey.",
-                        "body": "This client wants more than an emotional attachment from this campaign. Remember, they are looking to build consumer interest in a product that is about to drop."
+                        "title": "Not quite!",
+                        "body": "Do you like hip-hop? Because you hip-hopped over the right answer! Try again. Genre is acceptable targeting for an added value line item!"
                     }
                 },
                 {
-                    "text": "Advocacy",
+                    "text": "Gender",
                     "result": "wrong",
                     "feedback": {
-                        "title": "What, no way!",
-                        "body": "They can’t have comb hypebeasts for their product if it hasn’t been released yet. Especially with a name like Comb Alone! Try again."
+                        "title": "Try again!",
+                        "body": "Male, female or both — it’s all good because gender targeting is acceptable for an added value line item."
                     }
                 },
                 {
-                    "text": "Conversion",
+                    "text": "DMA",
                     "result": "wrong",
                     "feedback": {
-                        "title": "Ehhhhh. No.",
-                        "body": "After the comb releases, they can start tracking purchases. Until then, all they can do is build hype… and a reservation list!"
+                        "title": "Try again!",
+                        "body": "Are you lost? DMAs can help you find where you are. They are also acceptable ways to target an added value line."
                     }
                 }
             ]
         },
         {
             "image": {
-                "fixed": "objectivesmatrix-bg-fixed",
-                "scrolling": "objectivesmatrix-bg-scrolling"
+                "fixed": "addedvaluepolicies-bg-fixed",
+                "scrolling": "addedvaluepolicies-bg-scrolling"
             },
             "type": "choice",
             "text": "It’s a holiday weekend and it’s time for hot dogs, beers and barbecue! A grocery store chain is looking to drive coupon downloads for the weekend and want our help targeting the right Pandora listeners with the right products. Which advertiser objective matches this client’s goal?",

@@ -1,0 +1,90 @@
+{
+    "name": "Sponsorships",
+
+    "assetManifest": [
+        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/objectivesmatrix-bg-fixed.png"},
+        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/objectivesmatrix-bg-scrolling.png"},
+        {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
+        {"id": "objectivesmatrix3-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
+        {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#35cfb0",
+        "highlightColor": "#6324bc",
+        "accentColor": "#ff61bd"
+    },
+
+    "randomize": true,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p>At Pandora, the term Sponsorship has two definitions:<li><ol>Sponsorship as an ad server priority: Campaigns with this priority have start and end dates but no specific impression goals. Sponsorships have the highest priority in our ad server, DFP, so they can take a specified share of inventory, which is typically 100 percent.</ol><ol>Sponsorship as an amplified solution: Pandora offers premium engagement-based solutions that enable advertisers to offer exclusive content and experiences, such as Genre Stations or Pandora One Sponsorships.</ol></li></p>",
+                "<p>In terms of the rate card, we’re referring to Sponsorship as an amplified solution.</p>",
+                "<p>This table identifies:<br><li><ul>Supported platforms</ul><ul>Sponsorship ad elements</ul><ul>Price</ul><ul>Sponsorship reservation procedure</ul></li></p>",
+                "<p>Because sponsorships are lower in supply than our core ad products, these amplified solutions will require the Pricing & Yield Management team, or PYM, to reserve the impressions for the order’s flight.</p>",
+                "<p>You can request a reservation using a system called Matterhorn. Matterhorn is an internal tool to reserve sponsorships. This tool is integrated with Pandora’s inventory management tool and streamlined to give visibility on available inventory and sponsorships booking. You’ll have a course specifically to learn how to use this tool in the Media Plans course.</p>",
+                "<span class='instrux'><p>Navigate through the Sponsorships-Takeovers document shown below to uncover the right answer.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Great job, now you've seen how to use the Sponsorships-Takeovers document!</p>"]
+        }
+    },
+
+    "questions": [
+        {
+            "image": {
+                "fixed": "amplifiedmatrix-bg-fixed",
+                "scrolling": "amplifiedmatrix-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "This feature provides advertisers an opportunity to sponsor a popular cross-platform workout genre station for two weeks.",
+            "pattern": "Workout Genre Station",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Nope!",
+                    "body": "Tick-tock I’m watching the clock. I can’t wait til I get my workout on! Try again."
+                },
+                "correct": {
+                    "title": "You’re right!",
+                    "body": "You’re like a fire the world can’t tame!"
+                }
+                
+            }
+        },
+        {
+            "image": {
+                "fixed": "amplifiedmatrix-bg-fixed",
+                "scrolling": "amplifiedmatrix-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "This is a cross-platform takeover that includes 100% open demographic share of voice of the Web + mobile front door units for a single day. This also includes mobile first impression banners as an added value.",
+            "pattern": "Front Door Takeover",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Nah!",
+                    "body": "Try again! You’re tipping on that tightrope!"
+                },
+                "correct": {
+                    "title": "You got it!",
+                    "body": "Keep getting funky on the scene!"
+                }
+
+            }
+        }
+    ]
+}
