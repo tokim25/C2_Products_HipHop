@@ -2,8 +2,8 @@
     "name": "Sponsorships",
 
     "assetManifest": [
-        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/objectivesmatrix-bg-fixed.png"},
-        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/objectivesmatrix-bg-scrolling.png"},
+        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-fixed.png"},
+        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-scrolling.png"},
         {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
         {"id": "objectivesmatrix3-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
         {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
@@ -21,9 +21,9 @@
         "splash": {
             "header": "Directions",
             "body": [
-                "<p>At Pandora, the term Sponsorship has two definitions:<li><ol>Sponsorship as an ad server priority: Campaigns with this priority have start and end dates but no specific impression goals. Sponsorships have the highest priority in our ad server, DFP, so they can take a specified share of inventory, which is typically 100 percent.</ol><ol>Sponsorship as an amplified solution: Pandora offers premium engagement-based solutions that enable advertisers to offer exclusive content and experiences, such as Genre Stations or Pandora One Sponsorships.</ol></li></p>",
+                "<p>At Pandora, the term Sponsorship has two definitions:<ol><li>Sponsorship as an ad server priority: Campaigns with this priority have start and end dates but no specific impression goals. Sponsorships have the highest priority in our ad server, DFP, so they can take a specified share of inventory, which is typically 100 percent.</li><li>Sponsorship as an amplified solution: Pandora offers premium engagement-based solutions that enable advertisers to offer exclusive content and experiences, such as Genre Stations or Pandora One Sponsorships.</li></ol></p>",
                 "<p>In terms of the rate card, we’re referring to Sponsorship as an amplified solution.</p>",
-                "<p>This table identifies:<br><li><ul>Supported platforms</ul><ul>Sponsorship ad elements</ul><ul>Price</ul><ul>Sponsorship reservation procedure</ul></li></p>",
+                "<p>This table identifies:<br><ul><li>Supported platforms</li><li>Sponsorship ad elements</li><li>Price</li><li>Sponsorship reservation procedure</li></ul></p>",
                 "<p>Because sponsorships are lower in supply than our core ad products, these amplified solutions will require the Pricing & Yield Management team, or PYM, to reserve the impressions for the order’s flight.</p>",
                 "<p>You can request a reservation using a system called Matterhorn. Matterhorn is an internal tool to reserve sponsorships. This tool is integrated with Pandora’s inventory management tool and streamlined to give visibility on available inventory and sponsorships booking. You’ll have a course specifically to learn how to use this tool in the Media Plans course.</p>",
                 "<span class='instrux'><p>Navigate through the Sponsorships-Takeovers document shown below to uncover the right answer.</p></span>"
@@ -38,8 +38,8 @@
     "questions": [
         {
             "image": {
-                "fixed": "amplifiedmatrix-bg-fixed",
-                "scrolling": "amplifiedmatrix-bg-scrolling"
+                "fixed": "sponsorshipstakeovers-bg-fixed",
+                "scrolling": "sponsorshipstakeovers-bg-scrolling"
             },
             "type": "fill-in",
             "text": "This feature provides advertisers an opportunity to sponsor a popular cross-platform workout genre station for two weeks.",
@@ -63,8 +63,8 @@
         },
         {
             "image": {
-                "fixed": "amplifiedmatrix-bg-fixed",
-                "scrolling": "amplifiedmatrix-bg-scrolling"
+                "fixed": "sponsorshipstakeovers-bg-fixed",
+                "scrolling": "sponsorshipstakeovers-bg-scrolling"
             },
             "type": "fill-in",
             "text": "This is a cross-platform takeover that includes 100% open demographic share of voice of the Web + mobile front door units for a single day. This also includes mobile first impression banners as an added value.",
