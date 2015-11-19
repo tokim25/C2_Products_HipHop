@@ -22,7 +22,7 @@
             "header": "Directions",
             "body": [
                 "<p>This section of the rate card zooms into the audience segment section of the targeting matrix. Audience segments are created by the Ad Product Strategy team. Sales and Client Services can use this section to identify which audience segments best fit the client’s business objectives.</p>",
-                "<p>This section identifies:<br><li><ul>Audience segments</ul><ul>Audience segment descriptions</ul><ul>Advertising vertical fits</ul></li></p>",
+                "<p>This section identifies:<br><ul><li>Audience segments</li><li>Audience segment descriptions</li><li>Advertising vertical fits</li></ul></p>",
                 "<span class='instrux'><p>Type in the appropriate Audience Segment that best fits the description listed.</p></span>"
             ]
         },
