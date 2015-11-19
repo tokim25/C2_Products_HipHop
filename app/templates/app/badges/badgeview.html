@@ -4,8 +4,9 @@
     <div id="badge-view">
         <% _.each(badges, function (module, index) { %>
             <div class="badge-holder" id="<%= module.get('badge') %>">
+                <div class="badge-ghost"></div>
                 <img class="badge" src="assets/images/badges/<%= module.get('badge') %>.png" />
-                <img class="badge-banner" src="assets/images/badges/<%= module.get('badge') %>-banner.png" />
+                <div class="badge-banner"><%= module.get(' %></div>
             </div>
         <% }); %>
     </div>

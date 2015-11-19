@@ -40,7 +40,7 @@
     width: 402px;
     height: 253px;
     top: -110px;
-    left: -15px;
+    //left: -15px;
     z-index: -1;
     content: '';
   }
@@ -72,8 +72,8 @@
 }
 
 .color-amplifiedmatrix::before  {
-  -webkit-filter: saturate(119%) brightness(63%) hue-rotate(277deg);
-  filter: saturate(119%) brightness(63%) hue-rotate(277deg);
+  -webkit-filter: saturate(126%) brightness(63%) hue-rotate(220deg);
+  filter: saturate(126%) brightness(63%) hue-rotate(220deg);
 
 }
 

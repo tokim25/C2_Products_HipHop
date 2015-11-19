@@ -227,13 +227,13 @@
 
     &.selected, &:hover.enabled {
       & p {
-        color: #873d9b;
+        color: #ff6;
         text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
 
         font-weight: 700
       }
       & .ratecard-answer-letter {
-        color: #873d9b;
+        color: #ff6;
         text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
 
       }

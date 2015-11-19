@@ -119,6 +119,9 @@ p {
 ul, ol {
   margin-left: 15px; }
 
+ol li {
+  list-style-type: decimal; }
+
 li {
   list-style: disc outside;
   font-family: inherit;
@@ -829,10 +832,10 @@ body {
         border: 1px solid #ccc; }
 
 #badge-view {
-  width: 885px;
+  width: 1200px;
   height: 540px;
   background: url(../assets/images/badges/badges-banner.png) no-repeat top center;
-  padding-top: 130px;
+  padding-top: 80px;
   top: 50%;
   left: 50%;
   -webkit-transform: translate(-50%, -50%);
@@ -840,25 +843,48 @@ body {
   position: absolute; }
   #badge-view .badge-holder {
     position: relative;
-    width: 275px;
-    height: 215px;
+    width: 400px;
+    height: 260px;
     float: left;
-    margin: 30px 10px 0px 10px;
-    background: url(../assets/images/badges/ghost-badge.png) no-repeat; }
+    margin: -10px 0px 0px 0px;
+    -webkit-transform: scale(0.7, 0.7);
+    transform: scale(0.7, 0.7); }
+    #badge-view .badge-holder .badge-ghost {
+      position: absolute;
+      display: block;
+      width: 400px;
+      height: 280px;
+      top: 0px;
+      left: 50%;
+      margin-left: -200px;
+      background: url(../assets/images/badges/badge-ghost.png) no-repeat; }
     #badge-view .badge-holder .badge {
       position: absolute;
       display: block;
-      width: 150px;
-      height: 159px;
+      width: 400px;
+      height: 280px;
       top: 0px;
       left: 50%;
-      margin-left: -75px; }
+      margin-left: -200px; }
     #badge-view .badge-holder .badge-banner {
+      background: url(../assets/images/badges/badge-bg.png) no-repeat top center;
       position: absolute;
       display: block;
-      bottom: 0px;
+      bottom: -100px;
       left: 50%;
-      margin-left: -145px; }
+      margin-left: -200px;
+      width: 400px;
+      height: 85px; }
+    #badge-view .badge-holder:nth-of-type(2) .badge-banner {
+      background-position: 0 -85px; }
+    #badge-view .badge-holder:nth-of-type(3) .badge-banner {
+      background-position: 0 -170px; }
+    #badge-view .badge-holder:nth-of-type(4) .badge-banner {
+      background-position: 0 -255px; }
+    #badge-view .badge-holder:nth-of-type(5) .badge-banner {
+      background-position: 0 -340px; }
+    #badge-view .badge-holder:nth-of-type(6) .badge-banner {
+      background-position: 0 -425px; }
 
 #customJiraTrigger {
   position: fixed;
@@ -1094,6 +1120,9 @@ body {
   .splash-bg-elements.bg-addedvaluepolicy {
     background: url(../assets/images/splashpages/addedvaluepolicy-bg-bl.png) no-repeat, url(../assets/images/splashpages/addedvaluepolicy-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
+  .splash-bg-elements.bg-gofish {
+    background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
   .splash-bg-elements.bg-audio2 {
     background: url(../assets/images/splashpages/audio2-bg-bl.png) no-repeat, url(../assets/images/splashpages/audio2-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
@@ -1260,7 +1289,6 @@ body {
     width: 402px;
     height: 253px;
     top: -110px;
-    left: -15px;
     z-index: -1;
     content: ''; }
 
@@ -1281,8 +1309,8 @@ body {
   filter: brightness(102%) hue-rotate(325deg); }
 
 .color-amplifiedmatrix::before {
-  -webkit-filter: saturate(119%) brightness(63%) hue-rotate(277deg);
-  filter: saturate(119%) brightness(63%) hue-rotate(277deg); }
+  -webkit-filter: saturate(126%) brightness(63%) hue-rotate(220deg);
+  filter: saturate(126%) brightness(63%) hue-rotate(220deg); }
 
 .color-addedvaluepolicy::before {
   -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
@@ -1656,8 +1684,6 @@ body {
     font-weight: 700; }
   .info-container .popup-view ul, .info-container .popup-view ol {
     margin-left: 15px; }
-  .info-container .popup-view ol li {
-    list-style-type: decimal; }
   .info-container .popup-view li {
     margin-bottom: 5px;
     line-height: 130%; }
@@ -1973,11 +1999,11 @@ body {
     .ratecard-answer-box .ratecard-answer-choice .content {
       padding: 20px; }
     .ratecard-answer-box .ratecard-answer-choice.selected p, .ratecard-answer-box .ratecard-answer-choice:hover.enabled p {
-      color: #873d9b;
+      color: #ff6;
       text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
       font-weight: 700; }
     .ratecard-answer-box .ratecard-answer-choice.selected .ratecard-answer-letter, .ratecard-answer-box .ratecard-answer-choice:hover.enabled .ratecard-answer-letter {
-      color: #873d9b;
+      color: #ff6;
       text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2); }
     .ratecard-answer-box .ratecard-answer-choice.disabled {
       opacity: 0.4 !important;

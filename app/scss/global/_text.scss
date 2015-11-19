@@ -88,6 +88,10 @@ ul, ol {
   margin-left: 15px;
 }
 
+ol li {
+  list-style-type: decimal;
+}
+
 li {
   list-style: disc outside;
 

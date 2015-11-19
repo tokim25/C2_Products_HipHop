@@ -9,6 +9,7 @@
                     "moduleName": "IntroPodcast",
                     "path": "interactions/video/module",
                     "url": "data/interactions/intro_podcast.json",
+                    "badge": "badge1",
                     "status": 0,
                     "points": 10
                 },
@@ -17,6 +18,7 @@
                     "moduleName": "AddedValuePolicy",
                     "path": "interactions/ratecard/module",
                     "url": "data/interactions/ratecard_addedvaluepolicy.json",
+                    "badge": "badge2",
                     "status": 0,
                     "points": 10
                 },
@@ -25,6 +27,7 @@
                     "moduleName": "ObjectivesMatrix",
                     "path": "interactions/ratecard/module",
                     "url": "data/interactions/ratecard_objectivesmatrix.json",
+                    "badge": "badge3",
                     "status": 0,
                     "points": 10
                 },
@@ -33,6 +36,7 @@
                     "moduleName": "AmplifiedMatrix",
                     "path": "interactions/ratecard/module",
                     "url": "data/interactions/ratecard_amplifiedmatrix.json",
+                    "badge": "badge4",
                     "status": 0,
                     "points": 10
                 },
@@ -41,6 +45,7 @@
                     "moduleName": "GoFish",
                     "path": "interactions/quiz_gofish/module",
                     "url": "data/interactions/qz_gofish.json",
+                    "badge": "badge5",
                     "status": 0,
                     "points": 10
                 },
@@ -49,6 +54,7 @@
                     "moduleName": "Cassette103",
                     "path": "interactions/cassette/module",
                     "url": "data/interactions/cassette.json",
+                    "badge": "badge6",
                     "status": 0,
                     "points": 10
                 },

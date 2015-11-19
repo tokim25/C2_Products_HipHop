@@ -36,7 +36,7 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
 
         reinitialize: function() {
             // set initial values here
-            this.elements = new Backbone.Collection(this.get('elements'))
+            this.rounds = new Backbone.Collection(this.get('rounds'))
             this.numTotal = this.get('elements').length;
         },
 
