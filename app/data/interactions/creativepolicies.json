@@ -23,13 +23,22 @@
     "text": {
         "splash": {
             "header": "Directions",
-            "body": ["<p>In this podcast we'll dive into the Products section of your Freshman year curriculum and get the down and dirty about the products we sell here.</p>"]
+            "body": [
+                "<p>Confused about what the shift to Audio 2.0 and its new creative policies for calls to action actually mean in the real world? Let’s imagine what it may be like for a listener as they are driving in a car.</p>",
+                "<p>In the next screen you’ll be stylin’ in your low riding, tricked out car. As you’re cruising along, you flip through a few stations on the radio, just trying to keep it local.</p>",
+                "<p>Listen to each audio ad and find the one that is not a great Connected Car call to action.</p>"
+            ]
         },
         "conclusion": {
             "header": "Conclusion",
-            "body": ["<p></p>"]
+            "body": [
+                "<p>The Audio 2.0 creative policy helps you and your client determine what are the most appropriate calls of action for this type of audio ad product.</p>",
+                "<p>For instance, an appropriate Audio Everywhere call to action would be “call this number to learn more” or “visit this Website to learn more.”</p>",
+                "<p>Remember, audio is the lifeblood of Pandora. The responsibility for properly positioning our audio products rest on both Client Services and Sales. >/p>",
+                "<p>Make sure to spend time in your pod to understand the client’s business objectives. And use the tools that you’ve been provided, such as our product guides to communicate how Audio 2.0 and our various ad products can help the client meet their goals on Pandora.</p>"
+            ]
         },
-        "question": "Question: Imagine you are driving in a car, listening to Pandora on your car’s dashboard. Which of the following audio calls to actions may <b><i>not</b></i> be appropriate for the <b>Connected Car</b> platform?"
+        "question": "Question: Drive on! Listen to all the audio calls to action below and find the one that may <b><i>not</b></i> be appropriate for the <b>Connected Car</b> platform?"
     },
 
     "callstoaction": [
