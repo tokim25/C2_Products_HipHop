@@ -31,7 +31,12 @@
         },
         "conclusion": {
             "header": "Conclusion",
-            "body": ["<p>Great job, now you've seen how to use the Sponsorships-Takeovers document!</p>"]
+            "body": [
+                "<p>Great job! With your knowledge of this sheet, you’ll now be able to reference Sponsorships to:<br><ul>
+                    <li>Define Sponsorship as a Pandora amplified solution</li>
+                    <li>Define Sponsorship as an ad server priority</li>
+                    <li>Recognize that PYM reservation and approval is required before selling sponsorship products</li></ul>
+                </p>"]
         }
     },
 
