@@ -3,12 +3,13 @@
   height: 540px;
   background: url(../assets/images/badges/badges-banner.png) no-repeat top center;
   padding-top: 80px;
-  @include center-align();
+  top: 5%;
+  @include horizontal-align();
 
   .badge-holder {
     position: relative;
     width: 400px;
-    height: 260px;
+    height: 280px;
     float: left;
     margin: -10px 0px 0px 0px;
     @include scale(0.7, 0.7);
@@ -27,6 +28,7 @@
       margin-left: -200px;
       background: url(../assets/images/badges/badge-ghost.png) no-repeat;
     }
+
     & .badge {
       position: absolute;
       display: block;
@@ -46,6 +48,13 @@
       margin-left: -200px;
       width: 400px;
       height: 85px;
+
+      & h1 {
+        font-size: 3.6em;
+        text-align: center;
+        margin-top: 30px;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+      }
 
     }
 
