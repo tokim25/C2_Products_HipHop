@@ -29,13 +29,16 @@
         "splash": {
             "header": "Directions",
             "body": [
-                "<p></p>",
-                "<span class='instrux'><p></p></span>"
+                "<p>Oh no! You’re on your way to your next School of Hip Hop class when you dropped your homework down a drain - your homework being the dopest mixtape of all time!</p>",
+                "<p>How are you supposed to prove you know your stuff now? Guess you’ll have to go get it! Let’s see, what do you have on you… your shoelaces and a piece of gum…?</p>",
+                "<span class='instrux'><p>In the next screen, answer each question correctly to get closer to the mixtape.</p><p>Answer a question incorrectly and you’ll get even further away.</p></span>"
             ]
         },
         "conclusion": {
-            "header": "",
-            "body": "<p></p>"
+            "header": "Conclusion",
+            "body": 
+                "<p>You got your mixtape back! Nice, now you have proof that you’ve mastered the key concepts so far.</p>",
+                "<p>Now hurry up and get to class - you’ve gotta share this mixtape with everyone!</p>"
         }
     },
 
