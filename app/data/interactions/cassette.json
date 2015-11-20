@@ -21,14 +21,18 @@
     "text": {
         "splash": {
             "header": "Directions",
-            "body": ["<p>Now you'll learn about which of our ad products can be served by a third party ad server!</p>",
-            "<p>On the next screen you'll see a stack of cassette tapes. Listen to the tapes to answer some common questions about our products. Specifically, it will help you figure out which Pandora ad products can be served via a third party server and which ones cannot.</p>"]
+            "body": [
+                "<p>Now you'll learn about which of our ad products can be served by a third party ad server!</p>",
+                "<p>On the next screen you'll see a stack of cassette tapes. Listen to the tapes to answer some common questions about our products. Specifically, it will help you figure out which Pandora ad products can be served via a third party server and which ones cannot.</p>"
+            ]
         },
         "conclusion": {
             "header": "Conclusion",
-            "body": ["<p>Great job, you listened to all the cassette tapes!</p>",
-            "<p>These jams should have answered your top questions about which ad products can be third-party served.</p>",
-            "<p>All of the resources that you found while playing the cassette tapes can be found in the ‘Resources’ section of this course.</p>"]
+            "body": [
+                "<p>Great job, you listened to all the cassette tapes!</p>",
+                "<p>These jams should have answered your top questions about which ad products can be third-party served.</p>",
+                "<p>All of the resources that you found while playing the cassette tapes can be found in the ‘Resources’ section of this course.</p>"
+            ]
         }
     },
 
