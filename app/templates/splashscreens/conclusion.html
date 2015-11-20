@@ -5,12 +5,16 @@
 
         <div class="splash-bg-elements bg-<%= modulename %>"></div>
 
-        <div class="conclusion-image-container">
+
+        <div class="conclusion-image-container color-<%= modulename %>">
             <% if (badge != null) { %>
-            <h1 class="conclusion-title">eArned bAdge</h1>
-            <img class="conclusion-badge" src="assets/images/badges/<%= badge %>.png"/>
-            <img class="conclusion-banner-container" src="assets/images/badges/<%= badge %>-banner.png"/>
-            <% }; %>
+            <h1 class="conclusion-title" style="color:<%= colors.highlightColor %>;">Earned Badge</h1>
+            <img class="conclusion-badge" src="assets/images/badges/<%= badge.id %>.png"/>
+            <div class="conclusion-badge-title" ><h1 style="color:<%= colors.highlightColor %>;"><%= badge.name %></h1></div>
+            <% } else { %>
+            <div class="splash-image "  style="background-image: url(assets/images/splashpages/<%= modulename %>.png);"></div>
+            <div class="splash-title" style="color:<%= colors.highlightColor %>;"><%= name %></div>
+            <% } %>
         </div>
 
 

@@ -2,9 +2,10 @@
     <div id="menu-view">
         <div id="menu-content" style="background-color:<%= colors.backgroundColor %>;">
             <div class="bg-texture"></div>
-
+            <img id="menu-dev-bg" src="assets/images/menu/menu-mock.jpg"/>
 
             <div class="menu-dev-container">
+
                 <% _.each(app.model.get('menu'), function(item) { %>
                     <% _.each(item.modules, function(module) { %>
                         <% var statusClass = module.status == 0 ? 'not-started' : module.status == 1 ? 'started' : 'completed';  %>

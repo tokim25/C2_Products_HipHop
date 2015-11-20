@@ -171,16 +171,6 @@ body {
   position: fixed;
   overflow: hidden; }
 
-.menu-dev-container {
-  width: 400px;
-  top: 100px;
-  background: rgba(255, 255, 255, 0.2);
-  position: absolute;
-  left: 50%;
-  -webkit-transform: translateX(-50%);
-  -ms-transform: translateX(-50%);
-  transform: translateX(-50%); }
-
 #intro-view, .intro-container, .splash-view, .splash-bg-elements, #video-view, #cassette-view, #ratecard-view, #creative-view, #gofish-view {
   height: 100vh;
   width: 100vw;
@@ -603,17 +593,39 @@ body {
   position: absolute;
   width: 100vw;
   max-width: 1500px;
-  height: 5400px; }
+  height: 4900px; }
+
+#menu-dev-bg {
+  position: absolute;
+  position: absolute;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%);
+  top: 0px; }
+
+.menu-dev-container {
+  position: absolute;
+  width: 350px;
+  top: 2050px;
+  left: 50%;
+  margin-left: 210px; }
 
 .menu-button {
   padding-left: 30px;
   position: relative;
-  cursor: pointer; }
+  cursor: pointer;
+  margin-bottom: 15px; }
   .menu-button p:hover {
     margin-left: 5px;
     text-decoration: underline; }
   .menu-button p {
-    transition: margin .2s; }
+    transition: margin .2s;
+    color: #333;
+    font-family: "Avenir", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase; }
   .menu-button .status-icon {
     position: absolute;
     left: 8px;
@@ -836,15 +848,16 @@ body {
   height: 540px;
   background: url(../assets/images/badges/badges-banner.png) no-repeat top center;
   padding-top: 80px;
-  top: 50%;
+  top: 5%;
+  position: absolute;
   left: 50%;
-  -webkit-transform: translate(-50%, -50%);
-  transform: translate(-50%, -50%);
-  position: absolute; }
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%); }
   #badge-view .badge-holder {
     position: relative;
     width: 400px;
-    height: 260px;
+    height: 280px;
     float: left;
     margin: -10px 0px 0px 0px;
     -webkit-transform: scale(0.7, 0.7);
@@ -875,6 +888,11 @@ body {
       margin-left: -200px;
       width: 400px;
       height: 85px; }
+      #badge-view .badge-holder .badge-banner h1 {
+        font-size: 3.6em;
+        text-align: center;
+        margin-top: 30px;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); }
     #badge-view .badge-holder:nth-of-type(2) .badge-banner {
       background-position: 0 -85px; }
     #badge-view .badge-holder:nth-of-type(3) .badge-banner {
@@ -1173,24 +1191,32 @@ body {
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
   position: relative;
-  width: 291px;
-  height: 369px; }
+  width: 500px;
+  height: 400px; }
   .conclusion-image-container .conclusion-badge {
-    width: 150px;
-    height: 159px;
+    width: 400px;
+    height: 280px;
     display: block;
     top: 50%;
     left: 50%;
     -webkit-transform: translate(-50%, -50%);
     transform: translate(-50%, -50%);
     position: absolute;
-    top: 55%; }
-  .conclusion-image-container .conclusion-banner-container {
-    display: block;
-    width: 291px;
-    height: 69px;
+    top: 45%; }
+  .conclusion-image-container .conclusion-badge-title {
+    background: url(../assets/images/badges/badge-bg.png) no-repeat top center;
     position: absolute;
-    top: 270px; }
+    display: block;
+    bottom: 0px;
+    left: 50%;
+    margin-left: -200px;
+    width: 400px;
+    height: 85px; }
+    .conclusion-image-container .conclusion-badge-title h1 {
+      font-size: 3.6em;
+      text-align: center;
+      margin-top: 30px;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); }
   .conclusion-image-container .conclusion-title {
     position: relative;
     top: 50px;

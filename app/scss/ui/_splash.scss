@@ -99,22 +99,32 @@
   @include horizontal-align();
   position: relative;
 
-  width: 291px;
-  height: 369px;
+  width: 500px;
+  height: 400px;
 
   & .conclusion-badge {
-    width: 150px;
-    height: 159px;
+    width: 400px;
+    height: 280px;
     display: block;
     @include center-align();
-    top: 55%;
+    top: 45%;
   }
-  & .conclusion-banner-container {
-    display: block;
-    width: 291px;
-    height: 69px;
+  & .conclusion-badge-title {
+    background: url(../assets/images/badges/badge-bg.png) no-repeat top center;
     position: absolute;
-    top: 270px;
+    display: block;
+    bottom: 0px;
+    left: 50%;
+    margin-left: -200px;
+    width: 400px;
+    height: 85px;
+
+    & h1 {
+      font-size: 3.6em;
+      text-align: center;
+      margin-top: 30px;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    }
   }
 
   & .conclusion-title {
