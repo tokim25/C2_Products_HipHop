@@ -28,7 +28,12 @@
         },
         "conclusion": {
             "header": "Conclusion",
-            "body": ["<p>In order to learn more about how to use Advertiser Objectives Matrix and the marketing funnel, click <a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000026kLr' target='_blank'>here</a> to view training from the Sales Training team. If you haven’t done so already, shadow your Account Executive in order to see how they use the marketing funnel in action.</p>"]
+            "body": [
+                "<p>Great job! Now that you know how to use this table, you’ll be able to:<br><li>
+                    <ul>Identify which amplified products are supported on which platforms</ul>
+                    <ul>Calculate an ad product cost using an example</ul>
+                </p>"
+            ]
         }
     },
 
