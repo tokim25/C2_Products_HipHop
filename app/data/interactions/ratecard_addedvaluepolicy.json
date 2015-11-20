@@ -23,13 +23,33 @@
             "body": [
                 "<p>Sometimes, Sales and Client Services need to work together to sweeten the deal for the client. The Added Value Policy sheet identifies the thresholds for added value impressions that can be added to a Pandora media buy.</p>",
                 "<p>An example of when added value is used for an order might be when a campaign is already discounted as much as possible using the Rate Card’s discount threshold, and the client is requesting additional value. Added Value won’t be able to discount the price further, but it can provide the client additional guaranteed display banners on top of what they are purchasing as a bonus.</p>",
-                "<span class='instrux'><p>This document identifies:</p><ul><li>Acceptable added value impression percentages</li><li>What products are acceptable for added value impressions</li><li>What targeting is acceptable for added value impressions</li></ul><p>Use the information on this sample Added Value page to answer the following multiple choice questions:</p></span>"
+                "<span class='instrux'><p>This document identifies:</p>
+                    <ul>
+                        <li>Acceptable added value impression percentages</li>
+                        <li>What products are acceptable for added value impressions</li><li>What targeting is acceptable for added value impressions</li>
+                    </ul>
+                <p>Use the information on this sample Added Value page to answer the following multiple choice questions:</p></span>"
             ]
         },
         "conclusion": {
             "header": "Conclusion",
-            "body": ["<p>When using this document, Sales and Client Services should work in their pods to figure out what added value strategy makes sense for their buy. Questions to keep in mind include:</p><ul><li>What is client’s current budget?</li><li>What targeting is the order already using?</li><li>Which products match the client’s business objectives?</li><li>Is this product cross-platform or platform-specific? How does that impact the guaranteed orders?</li></ul>",
-                "<p>Nice work. Here are some next steps for you:</p><ol><li>Subscribe to the rate card in Salesforce</li><li>Ask your TA how they use the rate card in building media plans during your next check-in.</li><li>Chat with PYM and the Ad Product Strategy team for more in-depth details on how the rate card is made.</li><li>Practice figuring out the added value for different types of products that we offer at Pandora.</li></ol>"
+            "body": [
+                "<p>When using this document, Sales and Client Services should work in their pods to figure out what added value strategy makes sense for their buy. Questions to keep in mind include:<br>
+                    <ul>
+                        <li>What is client’s current budget?</li>
+                        <li>What targeting is the order already using?</li>
+                        <li>Which products match the client’s business objectives?</li>
+                        <li>Is this product cross-platform or platform-specific? How does that impact the guaranteed orders?</li>
+                    </ul>
+                </p>",
+                "<p>Nice work. Here are some next steps for you:
+                    <ol>
+                        <li>Subscribe to the rate card in Salesforce</li>
+                        <li>Ask your TA how they use the rate card in building media plans during your next check-in.</li>
+                        <li>Chat with PYM and the Ad Product Strategy team for more in-depth details on how the rate card is made.</li>
+                        <li>Practice figuring out the added value for different types of products that we offer at Pandora.</li>
+                    </ol>
+                </p>"
             ]
         }
     },
