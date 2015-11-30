@@ -2,8 +2,8 @@
     "name": "Max Creative Policy",
 
     "assetManifest": [
-        {"id": "amplifiedmatrix-bg-fixed", "src": "assets/images/ratecard/amplifiedmatrix-bg-fixed.png"},
-        {"id": "amplifiedmatrix-bg-scrolling", "src": "assets/images/ratecard/amplifiedmatrix-bg-scrolling.png"},
+        {"id": "amplifiedmatrix-bg-fixed", "src": "assets/images/ratecard/creativepolicies-bg-fixed.png"},
+        {"id": "amplifiedmatrix-bg-scrolling", "src": "assets/images/ratecard/creativepolicies-bg-scrolling.png"},
         {"id": "amplifiedmatrix-bg-bl", "src": "assets/images/splashpages/amplifiedmatrix-bg-bl.png"},
         {"id": "amplifiedmatrix3-bg-tr", "src": "assets/images/splashpages/amplifiedmatrix-bg-tr.png"},
         {"id": "amplifiedmatrix", "src": "assets/images/splashpages/amplifiedmatrix.png"}
@@ -35,8 +35,8 @@
     "questions": [
         {
             "image": {
-                "fixed": "amplifiedmatrix-bg-fixed",
-                "scrolling": "amplifiedmatrix-bg-scrolling"
+                "fixed": "creativepolicies-bg-fixed",
+                "scrolling": "creativepolicies-bg-scrolling"
             },
             "type": "fill-in",
             "text": "What is the maximum amount of original audio spots that we’ll record for an entertainment campaign that is less than $50,000?",
@@ -60,8 +60,8 @@
         },
         {
             "image": {
-                "fixed": "amplifiedmatrix-bg-fixed",
-                "scrolling": "amplifiedmatrix-bg-scrolling"
+                "fixed": "creativepolicies-bg-fixed",
+                "scrolling": "creativepolicies-bg-scrolling"
             },
             "type": "fill-in",
             "text": "What is the maximum amount of revisions that we’ll provide for a broadcast display ad product, in addition to the original?",
@@ -85,8 +85,8 @@
         },
         {
             "image": {
-                "fixed": "amplifiedmatrix-bg-fixed",
-                "scrolling": "amplifiedmatrix-bg-scrolling"
+                "fixed": "creativepolicies-bg-fixed",
+                "scrolling": "creativepolicies-bg-scrolling"
             },
             "type": "fill-in",
             "text": "What is the maximum amount of creative refreshes that we will traffic per month?",
