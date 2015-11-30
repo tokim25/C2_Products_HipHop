@@ -22,24 +22,14 @@
             "header": "Directions",
             "body": [
                 "<p>This handy-dandy reference will help you and your Account Executive determine the best amplified products to recommend to the client.</p><p>What differentiates Pandora’s amplified products from our core products is that amplified products have <b>rich</b> media features, such as the store locator, add to calendar, and animated overlay.</p><p>Additionally, our amplified products are not supported on all five of our platforms.</p>",
-                "<p>The amplified matrix lists out the following information for you:</p>
-                    <ul>
-                        <li>Descriptions of each amplified ad product</li>
-                        <li>Supported platforms for each amplified ad product</li><li>Lead times needed by Pandora’s Design and Trafficking teams for production</li>
-                        <li>Vendor lists that specify who produces the amplified ad product</li>
-                    </ul>",
+                "<p>The amplified matrix lists out the following information for you:</p><ul><li>Descriptions of each amplified ad product</li><li>Supported platforms for each amplified ad product</li><li>Lead times needed by Pandora’s Design and Trafficking teams for production</li><li>Vendor lists that specify who produces the amplified ad product</li></ul>",
                 "<span class='instrux'><p>Navigate through the Amplified Matrix document that follows, then type in the answer to each question.</p></span>"
             ]
         },
         "conclusion": {
             "header": "Conclusion",
             "body": [
-                "<p>Great job! Now that you know how to use this table, you’ll be able to:<br>
-                    <ul>
-                        <li>Identify which amplified products are supported on which platforms</li>
-                        <li>Calculate an ad product cost using an example</li>
-                    </ul>
-                </p>"
+                "<p>Great job! Now that you know how to use this table, you’ll be able to:</p><ul><li>Identify which amplified products are supported on which platforms</li><li>Calculate an ad product cost using an example</li></ul>"
             ]
         }
     },
