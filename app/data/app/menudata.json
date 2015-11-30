@@ -87,6 +87,15 @@
                     "points": 10
                 },
                 {
+                    "title": "Added Value Policies",
+                    "moduleName": "AddedValuePolicy",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/ratecard_addedvaluepolicy.json",
+                    "badge": {"id":"badge2", "name": "The Parachute Pants"},
+                    "status": 0,
+                    "points": 10
+                },
+                {
                     "title": "Quiz - Go Fish",
                     "moduleName": "GoFish",
                     "path": "interactions/quiz_gofish/module",
