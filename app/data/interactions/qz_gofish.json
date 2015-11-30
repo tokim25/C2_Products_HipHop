@@ -36,9 +36,10 @@
         },
         "conclusion": {
             "header": "Conclusion",
-            "body": 
+            "body": [
                 "<p>You got your mixtape back! Nice, now you have proof that you’ve mastered the key concepts so far.</p>",
                 "<p>Now hurry up and get to class - you’ve gotta share this mixtape with everyone!</p>"
+            ]
         }
     },
 

@@ -9,19 +9,19 @@ define(["marionette", "ui/popup", "text!templates/interactions/audio2/mainview.h
 
         ui: {
             //
-            textboxContainer: '.info-container',
             splashContainer: '.splash-container',
             conclusionContainer: '.conclusion-container',
-            continueButton: '.continue-button',
-            draggables: '.audio2-case',
-            door: '.audio2-door',
-            audio2Playing: '.audio2-playing',
-            ejectButton: '.audio2-eject-button'
+            feedbackContainer: '.feedback-container',
+            submitButton: '.submit-button',
+            questionContainer: '.audio2-question-container',
+            counterEverywhere: '#adholder-everywhere .ad-counter',
+            counterPlatform: '#adholder-platform .ad-counter',
+            droppables: '.audio2-ad-slot',
+            scrim: '.scrim-background'
         },
 
         events : {
-            'click @ui.continueButton': 'onButtonClicked',
-            'click @ui.ejectButton': 'doEject'
+            'click @ui.submitButton': 'onButtonClicked'
         },
 
         initialize: function (options) {
@@ -29,6 +29,7 @@ define(["marionette", "ui/popup", "text!templates/interactions/audio2/mainview.h
 
             this.model = options.model;
             this.listenTo(this.model, 'model:update', this.onModelUpdate);
+            this.listenTo(this.model, 'model:complete', this.onInteractionComplete);
 
         },
 
@@ -38,12 +39,13 @@ define(["marionette", "ui/popup", "text!templates/interactions/audio2/mainview.h
                 'showTitle': true,
                 'title': '',
                 'body': '',
-                'buttons': [],
-                'containerClass': 'splatter-popup'
+                'buttons': [{'id': 'continue', 'label': 'OK!'}],
+                'containerClass': 'blob1-popup'
             }
-            this.textbox = new Popup(textObj);
+            this.feedback = new Popup(textObj);
+            this.listenTo(this.feedback, 'continue:clicked', this.onFeedbackDismissed);
 
-            this.ui.textboxContainer.append(this.textbox.render().el);
+            this.ui.feedbackContainer.append(this.feedback.render().el);
 
             var splashModel = {
                     backgroundColor: this.model.get('backgroundColor'),
@@ -89,7 +91,10 @@ define(["marionette", "ui/popup", "text!templates/interactions/audio2/mainview.h
 
             this.constructInteraction();
 
-            this.buttonEnable(this.ui.continueButton, false);
+            TweenMax.set(this.feedback.$el.find('.popup-view'), {autoAlpha: 0.0});
+            this.ui.scrim.hide();
+
+            this.buttonEnable(this.ui.submitButton, false);
 
             this.splash.$el.show();
         },
@@ -110,6 +115,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/audio2/mainview.h
 
         startInteraction: function () {
             this.splash.$el.fadeOut();
+            this.feedback.$el.show();
+            this.model.nextQuestion(1);
             this.trigger('mainview:activity-start');
         },
 
@@ -118,7 +125,10 @@ define(["marionette", "ui/popup", "text!templates/interactions/audio2/mainview.h
                 id = $button.attr('id'),
                 dataID = $button.attr('data-id');
 
-            this.showConclusion();
+            switch (dataID) {
+                case 'submit':
+                    this.checkAnswers();
+            }
         },
 
         buttonEnable: function ($button, enable) {
@@ -133,21 +143,107 @@ define(["marionette", "ui/popup", "text!templates/interactions/audio2/mainview.h
         },
 
         onModelUpdate: function (complete) {
-            if (complete) {
-                //this.ui.continueButton.addClass('enabled').removeClass('disabled');
-                this.buttonEnable(this.ui.continueButton, true);
-            }
-        },
 
-        showText: function (textObj) {
-            this.textbox.$el.fadeOut(function () {
-                this.textbox.setText(textObj);
-                this.textbox.$el.fadeIn();
+            var curQuestion = this.model.curQuestion,
+                i, $draggable, $adholder,
+                self = this;
+
+            //destroy any existing draggables
+            this.$('audo2-ad').draggable('destroy');
+
+            //clear droppables of labels and dragged items
+            this.ui.droppables.each(function (index, drop) {
+                var $drop = $(drop),
+                    $drag = $drop.find('.audio2-ad');
+
+                if($drag.length) {
+                    $drag.remove();
+                }
+
+                $drop.find('.audio2-ad-slot-label').html('');
+                $drop.data('data-id', '');
             }.bind(this));
+
+            //fill question
+            this.ui.questionContainer.html(curQuestion.question);
+            this.ui.questionContainer.hide();
+            this.ui.questionContainer.fadeIn();
+
+            //do everywhere
+            for (i = 0; i<curQuestion.everywhere; i++) {
+                $adholder = this.$('#adholder-everywhere .ad-holder');
+                $draggable = $('<div class="audio2-ad ad-everywhere" data-id="everywhere"></div>');
+                $adholder.append($draggable);
+            }
+            this.ui.counterEverywhere.html('X ' + curQuestion.everywhere);
+
+            //do platform
+            for (i = 0; i<curQuestion.platform; i++) {
+                $adholder = this.$('#adholder-platform .ad-holder');
+                $draggable = $('<div class="audio2-ad ad-platform" data-id="platform"></div>');
+                $adholder.append($draggable);
+            }
+            this.ui.counterPlatform.html('X ' + curQuestion.platform);
+
+            this.$('.audio2-ad').draggable({
+                revert: function (isValid) {
+                    var $this = $(this),
+                        id = $this.attr('data-id');
+                    if (!isValid && $this.parent().hasClass('ui-droppable')) {
+
+                        //self.model.updateCount(id, 1);
+                        self.undoDrop($this);
+                        return true;
+                    }
+
+                    trace('drag.REVERT', 4);
+
+                    return !isValid;
+                },
+                revertDuration: 0.3,
+                zIndex: 100,
+                start: function (event, ui) {
+                    var $this = $(this);
+                    $this.addClass('dragging');
+                },
+                stop: function (event, ui) {
+                    var $this = $(this);
+                    $this.removeClass('dragging');
+                    self.updateInventory();
+                }
+            }).css('position', 'absolute')
+
         },
 
-        hideText: function () {
-            this.textbox.$el.fadeOut()
+        showFeedback: function (content, delay) {
+            delay = delay || 0;
+
+            this.feedback.setText(content);
+
+            var correct = this.isCorrect(),
+                $popup = this.feedback.$el.find('.popup-view');
+
+            if(correct) {
+                $popup.addClass('correct');
+            }
+
+            TweenMax.set($popup, {scale: 0.7})
+            TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 1.0, scale: 1.0, ease: Back.easeOut});
+
+            //TODO: size the scrim to $win dimensions, or include onresize method
+            this.ui.scrim.fadeIn(300);
+        },
+
+        hideFeedback: function (delay) {
+
+            delay = delay || 0;
+
+            var $popup = this.feedback.$el.find('.popup-view');
+
+            $popup.removeClass('correct');
+            TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 0.0, ease: Power3.easeOut})
+
+            this.ui.scrim.fadeOut(300);
         },
 
         showConclusion: function () {
@@ -155,71 +251,143 @@ define(["marionette", "ui/popup", "text!templates/interactions/audio2/mainview.h
             this.trigger('mainview:show-conclusion');
         },
 
-        doDrop: function ($drag) {
-            var dragID = $drag.attr('data-id'),
-                element = this.model.elements.get(dragID),
-                body = element.get('body').slice(0),
-                textObj;
+        doDrop: function ($drag, $drop) {
+            var id = $drag.attr('data-id'),
+                label = id === 'platform' ? 'Platform Specific' : 'Audio Everywhere',
+                $prevDrag = $drop.find('.audio2-ad');
 
-            body.unshift('<h2>' + element.get('subheader') + '</h2>');
-            textObj = {header: element.get('header'), body: body.join('')};
-            this.model.setID(dragID);
-            this.ui.audio2Playing.removeClass().addClass('audio2-playing ' + dragID);
-            this.ui.door.removeClass('open');
-
-            setTimeout(function () {$drag.css('opacity', 0.0);}, 10);
-
-            if (this.oldDrag != null) {
-                this.oldDrag.css('opacity', 1.0);
+            if ($prevDrag.length) {
+                this.undoDrop($prevDrag);
             }
 
-            this.oldDrag = $drag;
-            this.showText(textObj)
+            $drop.append($drag);
+            $drop.find('.audio2-ad-slot-label').html(label);
 
+            $drag.css(
+                {
+                    'top': 0,
+                    'left': 0,
+                    'position': 'relative'
+                }
+            );
         },
 
-        doEject: function () {
-            if (this.oldDrag != null) {
-                this.oldDrag.css('opacity', 1.0);
-                this.oldDrag = null;
+        undoDrop: function ($drag) {
+            var $drop = $drag.data('$drop'),
+                id = $drag.attr('data-id'),
+                $adholder = this.$('#adholder-' + id + ' .ad-holder');
+
+            $drag.css(
+                {
+                    'top': 0,
+                    'left': 0,
+                    'position': 'absolute'
+                }
+            );
+
+            $adholder.append($drag);
+        },
+
+        updateInventory: function () {
+            var curQuestion = this.model.curQuestion,
+                numplatform = curQuestion.platform,
+                numeverywhere = curQuestion.everywhere;
+
+            this.ui.droppables.each(function (index, drop) {
+                var id = '', $drop = $(drop), label = '';
+                if ($drop.find('.audio2-ad')) {
+                    id = $drop.find('.audio2-ad').attr('data-id'), label = '';
+                    if (id == 'platform') {
+                        numplatform --;
+                        label = 'Platform- Specific';
+
+                    }else if (id == 'everywhere') {
+                        numeverywhere --;
+                        label = 'Audio Everywhere'
+                    }
+                }
+                $drop.find('.audio2-ad-slot-label').html(label);
+                $drop.data('data-id', id);
+            }.bind(this));
+
+            this.buttonEnable(this.ui.submitButton, (numeverywhere == 0 && numplatform == 0) );
+
+            this.ui.counterEverywhere.html('X ' + numeverywhere);
+            this.ui.counterPlatform.html('X ' + numplatform);
+        },
+        
+        isCorrect: function () {
+            var slots = this.model.get('slots'), slot,
+                $slot, dataID,
+                allCorrect = true;
+            this.ui.droppables.each(function (index, el) {
+                $slot = $(el);
+                dataID = $slot.data('data-id');
+                slot = slots[index].accept;
+                
+                if (slot.indexOf(dataID) < 0) {
+                    allCorrect = false;
+                    return;
+                }
+                
+            }.bind(this));  
+            
+            return allCorrect;
+        },
+
+        resetIncorrectAnswers: function () {
+            var slots = this.model.get('slots'), slot,
+                $slot, dataID, $drag;
+            this.ui.droppables.each(function (index, el) {
+                $slot = $(el);
+                dataID = $slot.data('data-id');
+                slot = slots[index].accept;
+
+                if (slot.indexOf(dataID) < 0) {
+                    $drag = $slot.find('.audio2-ad');
+
+                    if ($drag.length) {
+                        this.undoDrop($drag);
+                    }
+                }
+
+            }.bind(this));
+
+            this.updateInventory();
+        },
+
+        checkAnswers: function () {
+            var allCorrect = this.isCorrect(),
+                feedback = this.model.get('text').feedback,
+                feedbackObj = allCorrect ? feedback.correct : feedback.wrong;
+
+            this.showFeedback(feedbackObj);
+        },
+        
+        onFeedbackDismissed: function () {
+            this.hideFeedback(0);
+
+            if (this.isCorrect()) {
+                this.model.nextQuestion(1);
+            } else {
+                this.resetIncorrectAnswers();
             }
 
-            this.hideText();
-
-            this.ui.audio2Playing.removeClass().addClass('audio2-playing');
-            this.ui.door.addClass('open');
         },
 
         constructInteraction: function () {
             var self = this;
 
-            this.ui.draggables.draggable({
-                revert: 'invalid',
-                revertDuration: 0.3,
-                helper: function (event, ui) {
-                    var id = $(this).attr('data-id'),
-                        selector = '<div class="audio2-drag-helper ' + id + '"></div>';
-
-                    return $(selector)
-
-                },
-                snap: true,
-                zIndex: 100,
-                start: function (event, ui) {$(this).css('opacity', 0.0);},
-                stop: function (event, ui) {$(this).css('opacity', 1.0);}
-            });
-
-
-            this.ui.door.droppable({
+            this.ui.droppables.droppable({
                 drop: function (e, ui) {
                     var $drag = ui.draggable
 
-                    self.doDrop($drag);
+                    self.doDrop($drag, $(this));
 
                 },
                 tolerance: 'intersect',
-                hoverClass: 'open',
-                accept: '.audio2-case'
+                hoverClass: 'over',
+                accept: '.audio2-ad'
             });
         },
 

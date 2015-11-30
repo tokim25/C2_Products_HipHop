@@ -7,18 +7,21 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
     var Model = Backbone.Model.extend({
 
         defaults: {
-            name: "Cassette Model"
+            name: "Workflows Model"
         },
 
-        descriptions: {},
-        numCompleted: 0,
-        numTotal: 0,
+        curIndex: -1,
+        curQuestion: null,
+        curChoice: null,
+        isWinner: false,
 
-        initialize: function(options){
+        initialize: function (options) {
             trace("moduleModel: init()");
 
             this.url = options.url;
             this.menuModel = options.menuModel;
+
+            this.numCompleted = 0;
 
             this.fetch({
                 success: function () {
@@ -29,26 +32,46 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
         },
 
         onDataReady: function () {
+
             this.set('modulename', this.menuModel.get('moduleName').toLowerCase());
             this.reinitialize();
             this.trigger('model:init-complete');
         },
 
-        reinitialize: function() {
+        reinitialize: function () {
             // set initial values here
-            this.rounds = new Backbone.Collection(this.get('rounds'))
-            this.numTotal = this.get('elements').length;
+            this.curIndex = -1;
         },
 
-        setID: function (dragID) {
-            if(this.descriptions[dragID] == undefined) {
-                this.numCompleted = this.numCompleted + 1;
+        nextQuestion: function (n) {
+
+            var questions = this.get('questions');
+
+            if(this.curIndex + n < questions.length) {
+                this.curIndex += n;
+
+                this.curQuestion = questions[this.curIndex];
+                this.trigger('model:update');
+
+            } else {
+
+                this.trigger('model:complete');
+
             }
-            this.descriptions[dragID] = true;
 
-            this.trigger('model:update', this.numCompleted == this.numTotal)
+        },
+
+        updateCount: function (id, n) {
+            this.curQuestion[id] += n;
+        },
+
+        checkReady: function () {
+            return this.curQuestion.platform == 0 && this.curQuestion.everywhere == 0;
+        },
+
+        isCorrect: function () {
+            return true
         }
-
 
     });
 

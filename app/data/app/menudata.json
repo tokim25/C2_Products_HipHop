@@ -13,15 +13,7 @@
                     "status": 0,
                     "points": 10
                 },
-                {
-                    "title": "Added Value Policies",
-                    "moduleName": "AddedValuePolicy",
-                    "path": "interactions/ratecard/module",
-                    "url": "data/interactions/ratecard_addedvaluepolicy.json",
-                    "badge": {"id":"badge2", "name": "The Parachute Pants"},
-                    "status": 0,
-                    "points": 10
-                },
+
                 {
                     "title": "Objectives Matrix",
                     "moduleName": "ObjectivesMatrix",
@@ -94,6 +86,23 @@
                 }
             ]
 
+        },
+        {
+            "title": "Added Value Policies",
+            "moduleName": "AddedValuePolicy",
+            "path": "interactions/ratecard/module",
+            "url": "data/interactions/ratecard_addedvaluepolicy.json",
+            "badge": {"id":"badge2", "name": "The Parachute Pants"},
+            "status": 0,
+            "points": 10
+        },
+        {
+            "title": "Audio 2.0",
+            "moduleName": "Audio2",
+            "path": "interactions/audio2/module",
+            "url": "data/interactions/audio2.json",
+            "status": 0,
+            "points": 10
         }
 
     ]
