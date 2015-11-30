@@ -2,8 +2,8 @@
     "name": "Targeting Matrix",
 
     "assetManifest": [
-        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/objectivesmatrix-bg-fixed.png"},
-        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/objectivesmatrix-bg-scrolling.png"},
+        {"id": "targetingmatrix-bg-fixed", "src": "assets/images/ratecard/targetingmatrix-bg-fixed.png"},
+        {"id": "targetingmatrix-bg-scrolling", "src": "assets/images/ratecard/targetingmatrix-bg-scrolling.png"},
         {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
         {"id": "objectivesmatrix3-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
         {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
@@ -39,8 +39,8 @@
     "questions": [
         {
             "image": {
-                "fixed": "objectivesmatrix-bg-fixed",
-                "scrolling": "objectivesmatrix-bg-scrolling"
+                "fixed": "targetingmatrix-bg-fixed",
+                "scrolling": "targetingmatrix-bg-scrolling"
             },
             "type": "choice",
             "text": "Which targeting type would you use to target only males?",
@@ -86,8 +86,8 @@
         },
         {
             "image": {
-                "fixed": "objectivesmatrix-bg-fixed",
-                "scrolling": "objectivesmatrix-bg-scrolling"
+                "fixed": "targetingmatrix-bg-fixed",
+                "scrolling": "targetingmatrix-bg-scrolling"
             },
             "type": "fill-in",
             "text": "Which targeting type would you assign for a campaign for an online dating service?",
@@ -111,8 +111,8 @@
         },
         {
             "image": {
-                "fixed": "objectivesmatrix-bg-fixed",
-                "scrolling": "objectivesmatrix-bg-scrolling"
+                "fixed": "targetingmatrix-bg-fixed",
+                "scrolling": "targetingmatrix-bg-scrolling"
             },
             "type": "choice",
             "text": "Which targeting type would you assign for a campaign that is targeting moderate Democrats?",
@@ -158,8 +158,8 @@
         },
         {
             "image": {
-                "fixed": "objectivesmatrix-bg-fixed",
-                "scrolling": "objectivesmatrix-bg-scrolling"
+                "fixed": "targetingmatrix-bg-fixed",
+                "scrolling": "targetingmatrix-bg-scrolling"
             },
             "type": "choice",
             "text": "Which targeting type would you assign for a campaign that is targeting country music?",
