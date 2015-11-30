@@ -2,11 +2,11 @@
     "name": "Sponsorships",
 
     "assetManifest": [
-        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-fixed.png"},
-        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-scrolling.png"},
-        {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
-        {"id": "objectivesmatrix3-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
-        {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
+        {"id": "sponsorships-bg-fixed", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-fixed.png"},
+        {"id": "sponsorships-bg-scrolling", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-scrolling.png"},
+        {"id": "sponsorships-bg-bl", "src": "assets/images/splashpages/sponsorships-bg-bl.png"},
+        {"id": "sponsorships-bg-tr", "src": "assets/images/splashpages/sponsorships-bg-tr.png"},
+        {"id": "sponsorships", "src": "assets/images/splashpages/sponsorships.png"}
     ],
 
     "colors": {
