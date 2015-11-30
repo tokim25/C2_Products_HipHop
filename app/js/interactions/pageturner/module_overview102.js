@@ -7,11 +7,9 @@ define(['backbone',
         'app/vent',
         'app/app',
         'interactions/pageturner/model',
-        'interactions/pageturner/mainview',
-        'interactions/pageturner/clickreveal/process',
-        'text!templates/interactions/pageturner/clickreveal/process.html'
+        'interactions/pageturner/mainview'
     ],
-    function(Backbone, Marionette, vent, app, Model, MainView, CRProcess, templateProcess){
+    function(Backbone, Marionette, vent, app, Model, MainView){
 
     var Module = Marionette.Object.extend({
 
@@ -38,13 +36,7 @@ define(['backbone',
 
         initView: function () {
             this.view = new MainView({
-                model:this.model,
-                interactions: {
-                    cr_process: {
-                        module: CRProcess,
-                        template: templateProcess
-                    }
-                }
+                model:this.model
             });
             this.listenTo(this.view, 'mainview:activity-complete', this.onActivityComplete);
         },

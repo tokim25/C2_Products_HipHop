@@ -52,6 +52,12 @@
 
 // RATE CARD
 
+.color-overview102::before  {
+  -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+
+}
+
 .color-objectivesmatrix::before  {
   -webkit-filter: brightness(102%) hue-rotate(325deg);
   filter: brightness(102%) hue-rotate(325deg);
