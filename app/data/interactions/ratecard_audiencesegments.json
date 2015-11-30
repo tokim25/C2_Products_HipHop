@@ -11,8 +11,8 @@
 
     "colors": {
         "backgroundColor": "#35cfb0",
-        "highlightColor": "#ffff66",
-        "accentColor": "#2a54b3"
+        "highlightColor": "#ff6",
+        "accentColor": "#1d539a"
     },
 
     "randomize": true,

@@ -1123,12 +1123,6 @@ body {
   .splash-bg-elements.bg-intropodcast {
     background: url(../assets/images/splashpages/intropodcast-bg-bl.png) no-repeat, url(../assets/images/splashpages/intropodcast-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
-  .splash-bg-elements.bg-creativepolicies {
-    background: url(../assets/images/splashpages/creativepolicies-bg-bl.png) no-repeat, url(../assets/images/splashpages/creativepolicies-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
-  .splash-bg-elements.bg-cassette103 {
-    background: url(../assets/images/splashpages/cassette103-bg-bl.png) no-repeat, url(../assets/images/splashpages/cassette103-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
   .splash-bg-elements.bg-objectivesmatrix {
     background: url(../assets/images/splashpages/objectivesmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/objectivesmatrix-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
@@ -1138,8 +1132,29 @@ body {
   .splash-bg-elements.bg-addedvaluepolicy {
     background: url(../assets/images/splashpages/addedvaluepolicy-bg-bl.png) no-repeat, url(../assets/images/splashpages/addedvaluepolicy-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
+  .splash-bg-elements.bg-audiencesegments {
+    background: url(../assets/images/splashpages/audiencesegments-bg-bl.png) no-repeat, url(../assets/images/splashpages/audiencesegments-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
+  .splash-bg-elements.bg-cpm {
+    background: url(../assets/images/splashpages/cpm-bg-bl.png) no-repeat, url(../assets/images/splashpages/cpm-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
+  .splash-bg-elements.bg-maxcreative {
+    background: url(../assets/images/splashpages/maxcreative-bg-bl.png) no-repeat, url(../assets/images/splashpages/maxcreative-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
+  .splash-bg-elements.bg-sponsorships {
+    background: url(../assets/images/splashpages/sponsorships-bg-bl.png) no-repeat, url(../assets/images/splashpages/sponsorships-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
+  .splash-bg-elements.bg-targetingmatrix {
+    background: url(../assets/images/splashpages/targetingmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/targetingmatrix-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
   .splash-bg-elements.bg-gofish {
     background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
+  .splash-bg-elements.bg-cassette103 {
+    background: url(../assets/images/splashpages/cassette103-bg-bl.png) no-repeat, url(../assets/images/splashpages/cassette103-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
+  .splash-bg-elements.bg-creativepolicies {
+    background: url(../assets/images/splashpages/creativepolicies-bg-bl.png) no-repeat, url(../assets/images/splashpages/creativepolicies-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
   .splash-bg-elements.bg-audio2 {
     background: url(../assets/images/splashpages/audio2-bg-bl.png) no-repeat, url(../assets/images/splashpages/audio2-bg-tr.png) no-repeat;
@@ -1318,18 +1333,6 @@ body {
     z-index: -1;
     content: ''; }
 
-.color-intropodcast::before {
-  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
-  filter: saturate(58%) brightness(98%) hue-rotate(304deg); }
-
-.color-creativepolicies::before {
-  -webkit-filter: saturate(100%) brightness(98%) hue-rotate(316deg);
-  filter: saturate(58%) brightness(74%) hue-rotate(304deg); }
-
-.color-cassette103::before {
-  -webkit-filter: hue-rotate(306deg) brightness(127%);
-  filter: hue-rotate(306deg) brightness(127%); }
-
 .color-objectivesmatrix::before {
   -webkit-filter: brightness(102%) hue-rotate(325deg);
   filter: brightness(102%) hue-rotate(325deg); }
@@ -1341,6 +1344,38 @@ body {
 .color-addedvaluepolicy::before {
   -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
   filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
+
+.color-audiencesegments::before {
+  -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
+
+.color-cpm::before {
+  -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
+
+.color-maxcreative::before {
+  -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
+
+.color-sponsorships::before {
+  -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
+  -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg); }
+
+.color-targetingmatrix::before {
+  -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
+  filter: saturate(97%) brightness(114%) hue-rotate(200deg); }
+
+.color-intropodcast::before {
+  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+  filter: saturate(58%) brightness(98%) hue-rotate(304deg); }
+
+.color-creativepolicies::before {
+  -webkit-filter: saturate(100%) brightness(98%) hue-rotate(316deg);
+  filter: saturate(58%) brightness(74%) hue-rotate(304deg); }
+
+.color-cassette103::before {
+  -webkit-filter: hue-rotate(306deg) brightness(127%);
+  filter: hue-rotate(306deg) brightness(127%); }
 
 .color-gofish::before {
   -webkit-filter: saturate(94%) brightness(170%) hue-rotate(198deg);
@@ -1984,6 +2019,21 @@ body {
   .ratecard-qa-container.bg-addedvaluepolicy::before {
     -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
     filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
+  .ratecard-qa-container.bg-audiencesegments::before {
+    -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+    filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
+  .ratecard-qa-container.bg-cpm::before {
+    -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+    filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
+  .ratecard-qa-container.bg-maxcreative::before {
+    -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+    filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
+  .ratecard-qa-container.bg-sponsorships::before {
+    -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+    filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
+  .ratecard-qa-container.bg-targetingmatrix::before {
+    -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
+    -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg); }
   .ratecard-qa-container .ratecard-question-box {
     position: absolute;
     width: 700px;

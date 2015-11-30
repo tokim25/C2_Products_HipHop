@@ -10,9 +10,9 @@
     ],
 
     "colors": {
-        "backgroundColor": "#35cfb0",
-        "highlightColor": "#6324bc",
-        "accentColor": "#ff61bd"
+        "backgroundColor": "#3daedb",
+        "highlightColor": "#ff6",
+        "accentColor": "#1d539a"
     },
 
     "randomize": true,

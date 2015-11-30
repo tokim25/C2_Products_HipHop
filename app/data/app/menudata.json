@@ -42,6 +42,46 @@
                     "points": 10
                 },
                 {
+                    "title": "Targeting Matrix",
+                    "moduleName": "TargetingMatrix",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/ratecard_targetingmatrix.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Sponsorships",
+                    "moduleName": "Sponsorships",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/ratecard_sponsorships.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Max Creative Policy",
+                    "moduleName": "MaxCreative",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/ratecard_maxcreative.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "The Rate Card",
+                    "moduleName": "CPM",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/ratecard_cpm.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Audience Segments",
+                    "moduleName": "AudienceSegments",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/ratecard_audiencesegments.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
                     "title": "Quiz - Go Fish",
                     "moduleName": "GoFish",
                     "path": "interactions/quiz_gofish/module",

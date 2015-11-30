@@ -23,18 +23,14 @@
 
 .splash-bg-elements {
   @extend %view;
+
+  // 101
   &.bg-intropodcast {
     background: url(../assets/images/splashpages/intropodcast-bg-bl.png) no-repeat, url(../assets/images/splashpages/intropodcast-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
   }
-  &.bg-creativepolicies {
-    background: url(../assets/images/splashpages/creativepolicies-bg-bl.png) no-repeat, url(../assets/images/splashpages/creativepolicies-bg-tr.png) no-repeat;
-    background-position: bottom left, top right;
-  }
-  &.bg-cassette103 {
-    background: url(../assets/images/splashpages/cassette103-bg-bl.png) no-repeat, url(../assets/images/splashpages/cassette103-bg-tr.png) no-repeat;
-    background-position: bottom left, top right;
-  }
+
+  // 102
   &.bg-objectivesmatrix {
     background: url(../assets/images/splashpages/objectivesmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/objectivesmatrix-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
@@ -47,14 +43,49 @@
     background: url(../assets/images/splashpages/addedvaluepolicy-bg-bl.png) no-repeat, url(../assets/images/splashpages/addedvaluepolicy-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
   }
+  &.bg-audiencesegments {
+    background: url(../assets/images/splashpages/audiencesegments-bg-bl.png) no-repeat, url(../assets/images/splashpages/audiencesegments-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+  &.bg-cpm {
+    background: url(../assets/images/splashpages/cpm-bg-bl.png) no-repeat, url(../assets/images/splashpages/cpm-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+  &.bg-maxcreative {
+    background: url(../assets/images/splashpages/maxcreative-bg-bl.png) no-repeat, url(../assets/images/splashpages/maxcreative-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+  &.bg-sponsorships {
+    background: url(../assets/images/splashpages/sponsorships-bg-bl.png) no-repeat, url(../assets/images/splashpages/sponsorships-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+  &.bg-targetingmatrix {
+    background: url(../assets/images/splashpages/targetingmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/targetingmatrix-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+
+
   &.bg-gofish {
     background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+  }
+
+  // 103
+  &.bg-cassette103 {
+    background: url(../assets/images/splashpages/cassette103-bg-bl.png) no-repeat, url(../assets/images/splashpages/cassette103-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+
+  // 104
+  &.bg-creativepolicies {
+     background: url(../assets/images/splashpages/creativepolicies-bg-bl.png) no-repeat, url(../assets/images/splashpages/creativepolicies-bg-tr.png) no-repeat;
+     background-position: bottom left, top right;
   }
   &.bg-audio2 {
     background: url(../assets/images/splashpages/audio2-bg-bl.png) no-repeat, url(../assets/images/splashpages/audio2-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
   }
+
   position: absolute;
   top: 0px;
 

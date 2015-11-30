@@ -168,9 +168,33 @@
     filter: saturate(126%) brightness(63%) hue-rotate(220deg);
   }
    &.bg-addedvaluepolicy::before {
-
     -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
     filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  }
+
+  &.bg-audiencesegments::before {
+    -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+    filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  }
+
+  &.bg-cpm::before {
+    -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+    filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  }
+
+  &.bg-maxcreative::before {
+    -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+    filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  }
+
+  &.bg-sponsorships::before {
+    -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+    filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  }
+
+  &.bg-targetingmatrix::before {
+    -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
+    -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
   }
 
   & .ratecard-question-box{

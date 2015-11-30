@@ -10,9 +10,9 @@
     ],
 
     "colors": {
-        "backgroundColor": "#35cfb0",
-        "highlightColor": "#6324bc",
-        "accentColor": "#ff61bd"
+        "backgroundColor": "#e1dd62",
+        "highlightColor": "#000000",
+        "accentColor": "#2aa2d0"
     },
 
     "randomize": true,
@@ -21,21 +21,9 @@
         "splash": {
             "header": "Directions",
             "body": [
-                "<p>At Pandora, the term Sponsorship has two definitions:
-                    <ol>
-                        <li>Sponsorship as an ad server priority: Campaigns with this priority have start and end dates but no specific impression goals. Sponsorships have the highest priority in our ad server, DFP, so they can take a specified share of inventory, which is typically 100 percent.</li>
-                        <li>Sponsorship as an amplified solution: Pandora offers premium engagement-based solutions that enable advertisers to offer exclusive content and experiences, such as Genre Stations or Pandora One Sponsorships.</li>
-                    </ol>
-                </p>",
+                "<p>At Pandora, the term Sponsorship has two definitions:</p><ol><li>Sponsorship as an ad server priority: Campaigns with this priority have start and end dates but no specific impression goals. Sponsorships have the highest priority in our ad server, DFP, so they can take a specified share of inventory, which is typically 100 percent.</li><li>Sponsorship as an amplified solution: Pandora offers premium engagement-based solutions that enable advertisers to offer exclusive content and experiences, such as Genre Stations or Pandora One Sponsorships.</li></ol>",
                 "<p>In terms of the rate card, we’re referring to Sponsorship as an amplified solution.</p>",
-                "<p>This table identifies:<br>
-                    <ul>
-                        <li>Supported platforms</li>
-                        <li>Sponsorship ad elements</li>
-                        <li>Price</li>
-                        <li>Sponsorship reservation procedure</li>
-                    </ul>
-                </p>",
+                "<p>This table identifies:</p><ul><li>Supported platforms</li><li>Sponsorship ad elements</li><li>Price</li><li>Sponsorship reservation procedure</li></ul>",
                 "<p>Because sponsorships are lower in supply than our core ad products, these amplified solutions will require the Pricing & Yield Management team, or PYM, to reserve the impressions for the order’s flight.</p>",
                 "<p>You can request a reservation using a system called Matterhorn. Matterhorn is an internal tool to reserve sponsorships. This tool is integrated with Pandora’s inventory management tool and streamlined to give visibility on available inventory and sponsorships booking. You’ll have a course specifically to learn how to use this tool in the Media Plans course.</p>",
                 "<span class='instrux'><p>Navigate through the Sponsorships-Takeovers document shown below to uncover the right answer.</p></span>"
@@ -44,13 +32,8 @@
         "conclusion": {
             "header": "Conclusion",
             "body": [
-                "<p>Great job! With your knowledge of this sheet, you’ll now be able to reference Sponsorships to:<br>
-                    <ul>
-                        <li>Define Sponsorship as a Pandora amplified solution</li>
-                        <li>Define Sponsorship as an ad server priority</li>
-                        <li>Recognize that PYM reservation and approval is required before selling sponsorship products</li>
-                    </ul>
-                </p>"]
+                "<p>Great job! With your knowledge of this sheet, you’ll now be able to reference Sponsorships to:</p><ul><li>Define Sponsorship as a Pandora amplified solution</li><li>Define Sponsorship as an ad server priority</li></ul>"
+            ]
         }
     },
 
