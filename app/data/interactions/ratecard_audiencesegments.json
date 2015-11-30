@@ -22,25 +22,14 @@
             "header": "Directions",
             "body": [
                 "<p>This section of the rate card zooms into the audience segment section of the targeting matrix. Audience segments are created by the Ad Product Strategy team. Sales and Client Services can use this section to identify which audience segments best fit the client’s business objectives.</p>",
-                "<p>This section identifies:<br>
-                    <ul>
-                        <li>Audience segments</li>
-                        <li>Audience segment descriptions</li>
-                        <li>Advertising vertical fits</li>
-                    </ul>
-                </p>",
+                "<p>This section identifies:</p><ul> <li>Audience segments</li><li>Audience segment descriptions</li><li>Advertising vertical fits</li></ul>",
                 "<span class='instrux'><p>Type in the appropriate Audience Segment that best fits the description listed.</p></span>"
             ]
         },
         "conclusion": {
             "header": "Conclusion",
             "body": [
-                "<p>Congrats, you've finished exploring the Audience Segments section of the targeting matrix! With this document, you’ll now be able to:<br>
-                    <ul>
-                        <li>Explain the benefits of the Targeting Matrix>/li>
-                        <li>Calculate an ad product uplift using an example</li>
-                    </ul>
-                </p>"
+                "<p>Congrats, you've finished exploring the Audience Segments section of the targeting matrix! With this document, you’ll now be able to:</p><ul><li>Explain the benefits of the Targeting Matrix>/li><li>Calculate an ad product uplift using an example</li> </ul>"
             ]
         }
     },
