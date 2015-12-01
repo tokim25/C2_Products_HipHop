@@ -2,17 +2,17 @@
     "name": "CPM",
 
     "assetManifest": [
-        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/cpm-bg-fixed.png"},
-        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/cpm-bg-scrolling.png"},
-        {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
-        {"id": "objectivesmatrix3-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
-        {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
+        {"id": "cpm-bg-fixed", "src": "assets/images/ratecard/cpm-bg-fixed.png"},
+        {"id": "cpm-bg-scrolling", "src": "assets/images/ratecard/cpm-bg-scrolling.png"},
+        {"id": "cpm-bg-bl", "src": "assets/images/splashpages/cpm-bg-bl.png"},
+        {"id": "cpm3-bg-tr", "src": "assets/images/splashpages/cpm-bg-tr.png"},
+        {"id": "cpm", "src": "assets/images/splashpages/cpm.png"}
     ],
 
     "colors": {
-        "backgroundColor": "#35cfb0",
-        "highlightColor": "#6324bc",
-        "accentColor": "#ff61bd"
+        "backgroundColor": "#3daedb",
+        "highlightColor": "#ff6",
+        "accentColor": "#1d539a"
     },
 
     "randomize": true,

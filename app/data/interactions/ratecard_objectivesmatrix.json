@@ -5,7 +5,7 @@
         {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/objectivesmatrix-bg-fixed.png"},
         {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/objectivesmatrix-bg-scrolling.png"},
         {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
-        {"id": "objectivesmatrix3-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
+        {"id": "objectivesmatrix-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
         {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
     ],
 

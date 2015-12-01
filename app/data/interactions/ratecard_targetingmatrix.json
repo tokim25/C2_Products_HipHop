@@ -4,15 +4,15 @@
     "assetManifest": [
         {"id": "targetingmatrix-bg-fixed", "src": "assets/images/ratecard/targetingmatrix-bg-fixed.png"},
         {"id": "targetingmatrix-bg-scrolling", "src": "assets/images/ratecard/targetingmatrix-bg-scrolling.png"},
-        {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
-        {"id": "objectivesmatrix3-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
-        {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
+        {"id": "targetingmatrix-bg-bl", "src": "assets/images/splashpages/targetingmatrix-bg-bl.png"},
+        {"id": "targetingmatrix3-bg-tr", "src": "assets/images/splashpages/targetingmatrix-bg-tr.png"},
+        {"id": "targetingmatrix", "src": "assets/images/splashpages/targetingmatrix.png"}
     ],
 
     "colors": {
-        "backgroundColor": "#35cfb0",
-        "highlightColor": "#6324bc",
-        "accentColor": "#ff61bd"
+        "backgroundColor": "#e1dd62",
+        "highlightColor": "#000000",
+        "accentColor": "#2aa2d0"
     },
 
     "randomize": true,

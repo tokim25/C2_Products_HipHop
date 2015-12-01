@@ -48,20 +48,13 @@
 
 }
 
-.color-intropodcast::before  {
-  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);;
-  filter: saturate(58%) brightness(98%) hue-rotate(304deg);;
 
-}
-.color-creativepolicies::before  {
-  -webkit-filter: saturate(100%) brightness(98%) hue-rotate(316deg);;
-  filter: saturate(58%) brightness(74%) hue-rotate(304deg);;
 
-}
+// RATE CARD
 
-.color-cassette103::before  {
-  -webkit-filter: hue-rotate(306deg) brightness(127%);
-  filter: hue-rotate(306deg) brightness(127%);
+.color-overview102::before  {
+  -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  filter: saturate(126%) brightness(64%) hue-rotate(223deg);
 
 }
 
@@ -83,6 +76,53 @@
 
 }
 
+.color-audiencesegments::before  {
+  -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+
+}
+
+.color-cpm::before  {
+  -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+
+}
+
+.color-maxcreative::before  {
+  -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+
+}
+
+.color-sponsorships::before  {
+  -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
+  -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
+
+}
+
+.color-targetingmatrix::before  {
+  -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
+  filter: saturate(97%) brightness(114%) hue-rotate(200deg);
+
+}
+// end RATE CARD
+
+.color-intropodcast::before  {
+  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);;
+  filter: saturate(58%) brightness(98%) hue-rotate(304deg);;
+
+}
+.color-creativepolicies::before  {
+  -webkit-filter: saturate(100%) brightness(98%) hue-rotate(316deg);;
+  filter: saturate(58%) brightness(74%) hue-rotate(304deg);;
+
+}
+
+.color-cassette103::before  {
+  -webkit-filter: hue-rotate(306deg) brightness(127%);
+  filter: hue-rotate(306deg) brightness(127%);
+
+}
 
 .color-gofish::before  {
   -webkit-filter: saturate(94%) brightness(170%) hue-rotate(198deg);

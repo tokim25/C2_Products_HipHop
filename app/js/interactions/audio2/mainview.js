@@ -246,6 +246,10 @@ define(["marionette", "ui/popup", "text!templates/interactions/audio2/mainview.h
             this.ui.scrim.fadeOut(300);
         },
 
+        onInteractionComplete: function () {
+            this.showConclusion();
+        },
+
         showConclusion: function () {
             this.conclusion.$el.fadeIn();
             this.trigger('mainview:show-conclusion');
