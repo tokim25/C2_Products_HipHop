@@ -1,9 +1,9 @@
-{
+    {
     "name": "Audience Segments",
 
     "assetManifest": [
-        {"id": "amplifiedmatrix-bg-fixed", "src": "assets/images/ratecard/amplifiedmatrix-bg-fixed.png"},
-        {"id": "amplifiedmatrix-bg-scrolling", "src": "assets/images/ratecard/amplifiedmatrix-bg-scrolling.png"},
+        {"id": "amplifiedmatrix-bg-fixed", "src": "assets/images/ratecard/audiencesegments-bg-fixed.png"},
+        {"id": "amplifiedmatrix-bg-scrolling", "src": "assets/images/ratecard/audiencesegments-bg-scrolling.png"},
         {"id": "amplifiedmatrix-bg-bl", "src": "assets/images/splashpages/amplifiedmatrix-bg-bl.png"},
         {"id": "amplifiedmatrix3-bg-tr", "src": "assets/images/splashpages/amplifiedmatrix-bg-tr.png"},
         {"id": "amplifiedmatrix", "src": "assets/images/splashpages/amplifiedmatrix.png"}
@@ -37,8 +37,8 @@
     "questions": [
         {
             "image": {
-                "fixed": "amplifiedmatrix-bg-fixed",
-                "scrolling": "amplifiedmatrix-bg-scrolling"
+                "fixed": "audiencesegments-bg-fixed",
+                "scrolling": "audiencesegments-bg-scrolling"
             },
             "type": "fill-in",
             "text": "Which audience segment would best reach the target audience for a campaign about a new Playstation game release?",
@@ -62,8 +62,8 @@
         },
         {
             "image": {
-                "fixed": "amplifiedmatrix-bg-fixed",
-                "scrolling": "amplifiedmatrix-bg-scrolling"
+                "fixed": "audiencesegments-bg-fixed",
+                "scrolling": "audiencesegments-bg-scrolling"
             },
             "type": "fill-in",
             "text": "Which audience segment would best reach the target audience for an advertisement about gluten-free cooking?",
@@ -87,8 +87,8 @@
         },
         {
             "image": {
-                "fixed": "amplifiedmatrix-bg-fixed",
-                "scrolling": "amplifiedmatrix-bg-scrolling"
+                "fixed": "audiencesegments-bg-fixed",
+                "scrolling": "audiencesegments-bg-scrolling"
             },
             "type": "fill-in",
             "text": "Which audience segment would best reach a Latino consumer base interested in the newest nail polish products?",
