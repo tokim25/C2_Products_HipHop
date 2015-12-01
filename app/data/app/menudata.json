@@ -119,6 +119,14 @@
                     "url": "data/interactions/audio2.json",
                     "status": 0,
                     "points": 10
+                },
+                {
+                    "title": "YieldMax Pricing Guidance",
+                    "moduleName": "YieldMaxPricingGuidance",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/ratecard_yieldmax.json",
+                    "status": 0,
+                    "points": 10
                 }
             ]
 
