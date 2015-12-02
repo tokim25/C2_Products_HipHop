@@ -214,7 +214,7 @@
   position: absolute;
   width: 400px;
   height: 29px;
-  background: url('../assets/images/pageturner_flat/pt_text_hr2.png') no-repeat -47px 0px;
+  background: url('../assets/images/pageturner/pt_text_hr.png') no-repeat -47px 0px;
 }
 
 
@@ -223,7 +223,7 @@
 .pt-txt-box {
   position: absolute;
   width: 500px;
-  top: 20%;
+  top: 25%;
   //overflow: hidden;
   &.align-left {
     right: 55%;
@@ -241,7 +241,7 @@
     right: auto;
   }
   &.align-center-wide {
-    top: 15%;
+    top: 25%;
     margin-left: -350px;
     width: 700px;
     left: 50%;
@@ -257,14 +257,16 @@
   //width: 400px;
 }
 .pt-txt-body {
-  p {
+  p, ul {
     position: relative;
     color: white;
     font-family: $font-body;
-    line-height: 140%;
-    font-size: 20px;
     font-weight: 400;
     margin-bottom: 10px;
+  }
+  p, ul, li {
+    line-height: 140%;
+    font-size: 20px;
   }
   a {
     color: white;
@@ -283,11 +285,11 @@
   margin: 8px 0;
   position: relative;
   overflow: hidden;
-  background: url('../assets/images/pageturner_flat/pt_text_hr2.png') no-repeat;
+  background: url('../assets/images/pageturner/pt_text_hr.png') no-repeat;
   background-position: 0px 0px;
 }
 .pt-txt-ornament {
-  background: url('../assets/images/pageturner_flat/hr-pick.png');
+  background: url('../assets/images/pageturner/hr-ornament.png');
   left: -100px;
   top: 30px;
   width: 23px;

@@ -15,7 +15,7 @@
                 {
                     "title": "Overview",
                     "moduleName": "Overview102",
-                    "path": "interactions/pageturner/module_overview102",
+                    "path": "interactions/pageturner/module",
                     "url": "data/interactions/pageturner_overview102.json",
                     "status": 0,
                     "points": 10
@@ -101,6 +101,14 @@
                     "path": "interactions/cassette/module",
                     "url": "data/interactions/cassette.json",
                     "badge": {"id":"badge6", "name": "The Swaggest"},
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Audio 2.0 - Overview",
+                    "moduleName": "Overview104",
+                    "path": "interactions/pageturner/module",
+                    "url": "data/interactions/pageturner_overview104.json",
                     "status": 0,
                     "points": 10
                 },

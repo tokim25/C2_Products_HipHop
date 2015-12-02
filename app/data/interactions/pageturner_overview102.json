@@ -12,7 +12,7 @@
         }
     ],
     "colors": {
-        "backgroundColor": "#44aade",
+        "backgroundColor": "#5bbcc8",
         "highlightColor": "#FFFF00",
         "accentColor": "#ff58ee"
     },
@@ -27,11 +27,10 @@
     "elements": [
         {
             "id": "img-bg",
-            "class": "vertical-center",
             "el": "<img src='assets/images/pt_overview102/bg1.png'/>",
             "props": {
-                "right": "0px",
-                "bottom": "0px"
+                "left": "0px",
+                "top": "5%"
             }
         },
         {
@@ -39,7 +38,7 @@
             "class": "vertical-center",
             "el": "<img src='assets/images/pt_overview102/rubicscube.png'/>",
             "props": {
-                "left": "60%"
+                "right": "60%"
             }
         }
     ],
@@ -50,7 +49,8 @@
             "bg_color": "#44aade",
             "text": {
                 "header": "The Rate Card",
-                "body": "<p>In this lesson, you’ll explore the Rate Card and learn to read it effectively for your job. This is one of the most important documents for Account Executives, Account Strategists and Campaign Specialists when planning your orders. Since each sales channel works with different ad products, budgets and clientele, the PYM team creates a rate card Excel spreadsheet specifically for each sales channel. However, since Performance works in an price-based priority in DFP, they use a reference called a YieldMax Pricing Guidance document instead.</p><p><b>Note:</b> The Rate Card featured here is not the most updated version, so make sure you download the latest and greatest version from Salesforce!</p>"
+                "body": "<p>In this lesson, you’ll explore the Rate Card and learn to read it effectively for your job. This is one of the most important documents for Account Executives, Account Strategists and Campaign Specialists when planning your orders. Since each sales channel works with different ad products, budgets and clientele, the PYM team creates a rate card Excel spreadsheet specifically for each sales channel. However, since Performance works in an price-based priority in DFP, they use a reference called a YieldMax Pricing Guidance document instead.</p><p><b>Note:</b> The Rate Card featured here is not the most updated version, so make sure you download the latest and greatest version from Salesforce!</p>",
+                "class": "align-right"
             },
             "enter": [
                 {
@@ -60,7 +60,7 @@
                     "startTime": 0.3,
                     "props": {
                         "autoAlpha": 0.0,
-                        "left": "80%",
+                        "right": "80%",
                         "ease": "Back.easeOut"
                     }
                 }

@@ -2,49 +2,58 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(['backbone', 'marionette', 'app/vent', 'app/app', 'interactions/pageturner_flat/model', 'interactions/pageturner_flat/mainview'], function(Backbone, Marionette, vent, app, Model, MainView){
+define(['backbone',
+        'marionette',
+        'app/vent',
+        'app/app',
+        'interactions/pageturner/model',
+        'interactions/pageturner/mainview'
+    ],
+    function(Backbone, Marionette, vent, app, Model, MainView){
 
-    var Module = Marionette.Object.extend({
+        var Module = Marionette.Object.extend({
 
 
-        initialize: function (options) {
-            this.url = options.url;
-            this.menuModel = options.menuModel;
-        },
+            initialize: function (options) {
+                this.url = options.url;
+                this.menuModel = options.menuModel;
+            },
 
-        start: function() {
-            trace('pageturner onStart', 1);
+            start: function() {
+                trace('pageturner onStart', 1);
 
-            // create model, passing in url and menu data
-            // model calls fetch(), then fires init-complete when data is loaded
-            this.model = new Model({url:this.url, menuModel:this.menuModel});
-            this.listenTo(this.model, 'model:init-complete', this.onModelLoaded);
-        },
+                // create model, passing in url and menu data
+                // model calls fetch(), then fires init-complete when data is loaded
+                this.model = new Model({url:this.url, menuModel:this.menuModel});
+                this.listenTo(this.model, 'model:init-complete', this.onModelLoaded);
+            },
 
-        onModelLoaded: function () {
-            trace('pageturner: onModelLoaded()');
-            this.initView();
-            vent.trigger('module:ready', this.model.get('assetManifest'));
-        },
+            onModelLoaded: function () {
+                trace('pageturner: onModelLoaded()');
+                this.initView();
+                vent.trigger('module:ready', this.model.get('assetManifest'));
+            },
 
-        initView: function () {
-            this.view = new MainView({model:this.model});
-            this.listenTo(this.view, 'mainview:activity-complete', this.onActivityComplete);
-        },
+            initView: function () {
+                this.view = new MainView({
+                    model:this.model
+                });
+                this.listenTo(this.view, 'mainview:activity-complete', this.onActivityComplete);
+            },
 
-        onActivityComplete: function () {
-            vent.trigger('module:complete', this.menuModel.get('points'));
-            vent.trigger('module:done');
-        },
+            onActivityComplete: function () {
+                vent.trigger('module:complete', this.menuModel);
+                vent.trigger('module:done');
+            },
 
-        onDestroy: function () {
-            this.model.destroy();
-            this.view.destroy();
-        }
+            onDestroy: function () {
+                this.model.destroy();
+                this.view.destroy();
+            }
+
+        });
+
+        return Module;
+
 
     });
-
-    return Module;
-
-
-});

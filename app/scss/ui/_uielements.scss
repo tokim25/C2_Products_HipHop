@@ -6,6 +6,8 @@
   height: 100vh;
   max-width: $max-width;
   background: rgba(0,0,0,0.3);
+
+
 }
 
 
@@ -127,6 +129,14 @@
 .color-gofish::before  {
   -webkit-filter: saturate(94%) brightness(170%) hue-rotate(198deg);
   filter: saturate(94%) brightness(170%) hue-rotate(198deg);
+
+}
+
+// 104
+
+.color-overview104::before  {
+  -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  filter: saturate(126%) brightness(64%) hue-rotate(223deg);
 
 }
 

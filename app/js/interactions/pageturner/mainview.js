@@ -215,6 +215,8 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
                 var sHt = winHt * (scenes.length + 1);
                 this.ui.scrollBox.height(sHt + winHt);
 
+                this.ui.contentContainer.append(this.ui.continueButton);
+
                 //this.goTo(0)
                 this.$el.fadeIn(200, function () {
                     this.startInteraction(0);
@@ -228,6 +230,10 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
             this.scrollDirection = 1;
             this.scrollEnabled = false;
             this.renderScene('enter');
+
+            if(this.scene_ar.length == 1) {
+                this.buttonEnable(this.ui.continueButton, true);
+            }
 
             this.lastScrollTop = 0;
             this.ui.prevButton.addClass('disabled');
@@ -523,6 +529,7 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
 
         buttonEnable: function ($button, enable) {
             if(enable) {
+                $button.show();
                 $button.addClass('enabled button-reveal').removeClass('disabled');
                 setTimeout(function () {
                     $button.removeClass('button-reveal');

@@ -1385,6 +1385,10 @@ body {
   -webkit-filter: saturate(94%) brightness(170%) hue-rotate(198deg);
   filter: saturate(94%) brightness(170%) hue-rotate(198deg); }
 
+.color-overview104::before {
+  -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
+  filter: saturate(126%) brightness(64%) hue-rotate(223deg); }
+
 .color-audio2::before {
   -webkit-filter: saturate(200%) brightness(134%) hue-rotate(318deg);
   filter: saturate(200%) brightness(134%) hue-rotate(318deg); }
@@ -1593,12 +1597,12 @@ body {
   position: absolute;
   width: 400px;
   height: 29px;
-  background: url("../assets/images/pageturner_flat/pt_text_hr2.png") no-repeat -47px 0px; }
+  background: url("../assets/images/pageturner/pt_text_hr.png") no-repeat -47px 0px; }
 
 .pt-txt-box {
   position: absolute;
   width: 500px;
-  top: 20%; }
+  top: 25%; }
   .pt-txt-box.align-left {
     right: 55%;
     left: auto;
@@ -1612,7 +1616,7 @@ body {
     left: 50%;
     right: auto; }
   .pt-txt-box.align-center-wide {
-    top: 15%;
+    top: 25%;
     margin-left: -350px;
     width: 700px;
     left: 50%;
@@ -1627,14 +1631,15 @@ body {
 
 .pt-txt-body {
   position: relative; }
-  .pt-txt-body p {
+  .pt-txt-body p, .pt-txt-body ul {
     position: relative;
     color: white;
     font-family: "Avenir", sans-serif;
-    line-height: 140%;
-    font-size: 20px;
     font-weight: 400;
     margin-bottom: 10px; }
+  .pt-txt-body p, .pt-txt-body ul, .pt-txt-body li {
+    line-height: 140%;
+    font-size: 20px; }
   .pt-txt-body a {
     color: white;
     font-weight: bold; }
@@ -1648,11 +1653,11 @@ body {
   margin: 8px 0;
   position: relative;
   overflow: hidden;
-  background: url("../assets/images/pageturner_flat/pt_text_hr2.png") no-repeat;
+  background: url("../assets/images/pageturner/pt_text_hr.png") no-repeat;
   background-position: 0px 0px; }
 
 .pt-txt-ornament {
-  background: url("../assets/images/pageturner_flat/hr-pick.png");
+  background: url("../assets/images/pageturner/hr-ornament.png");
   left: -100px;
   top: 30px;
   width: 23px;
