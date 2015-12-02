@@ -1,18 +1,18 @@
-{
+    {
     "name": "Audience Segments",
 
     "assetManifest": [
-        {"id": "audiencesegments-bg-fixed", "src": "assets/images/ratecard/audiencesegments-bg-fixed.png"},
-        {"id": "audiencesegments-bg-scrolling", "src": "assets/images/ratecard/audiencesegments-bg-scrolling.png"},
-        {"id": "audiencesegments-bg-bl", "src": "assets/images/splashpages/audiencesegments-bg-bl.png"},
-        {"id": "audiencesegments-bg-tr", "src": "assets/images/splashpages/audiencesegments-bg-tr.png"},
-        {"id": "audiencesegments", "src": "assets/images/splashpages/audiencesegments.png"}
+        {"id": "amplifiedmatrix-bg-fixed", "src": "assets/images/ratecard/audiencesegments-bg-fixed.png"},
+        {"id": "amplifiedmatrix-bg-scrolling", "src": "assets/images/ratecard/audiencesegments-bg-scrolling.png"},
+        {"id": "amplifiedmatrix-bg-bl", "src": "assets/images/splashpages/amplifiedmatrix-bg-bl.png"},
+        {"id": "amplifiedmatrix3-bg-tr", "src": "assets/images/splashpages/amplifiedmatrix-bg-tr.png"},
+        {"id": "amplifiedmatrix", "src": "assets/images/splashpages/amplifiedmatrix.png"}
     ],
 
     "colors": {
         "backgroundColor": "#35cfb0",
-        "highlightColor": "#ff6",
-        "accentColor": "#1d539a"
+        "highlightColor": "#ffff66",
+        "accentColor": "#2a54b3"
     },
 
     "randomize": true,

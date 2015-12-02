@@ -1,0 +1,224 @@
+{
+    "name": "CPM",
+
+    "assetManifest": [
+        {"id": "cpm-bg-fixed", "src": "assets/images/ratecard/yieldmax-bg-fixed.png"},
+        {"id": "cpm-bg-scrolling", "src": "assets/images/ratecard/yieldmax-bg-scrolling.png"},
+        {"id": "cpm-bg-bl", "src": "assets/images/splashpages/cpm-bg-bl.png"},
+        {"id": "cpm3-bg-tr", "src": "assets/images/splashpages/cpm-bg-tr.png"},
+        {"id": "cpm", "src": "assets/images/splashpages/cpm.png"} 
+    ],
+
+    "colors": {
+        "backgroundColor": "#3daedb",
+        "highlightColor": "#ff6",
+        "accentColor": "#1d539a"
+    },
+
+    "randomize": true,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p>When an AM sets up a new CPC campaign or a new CPA campaign, these PYM-approved Value CPM rates are applied to each parent line as the launch rate. That way, these lines can fairly compete in the ad server at launch, and can be adjusted for optimization afterwards.</p>",
+                "<span class='instrux'><p>Use this sample YieldMax Pricing Guidance document to answer the following questions:</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Great job, now you've seen how to find and use Value CPM rates for all of our core and amplified ad products.</p>"]
+        }
+    },
+
+    "questions": [
+        {
+            "image": {
+                "fixed": "yieldmax-bg-fixed",
+                "scrolling": "yieldmax-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "Each sales channel is approved to sell from a specific selection of Pandora products. Of the five product categories, the Performance team focuses on three. Can you locate the three performance product categories?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "Display, Audio and Video",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "I see you shaking that thang!",
+                        "body": "The Performance team sells Web, mobile and tablet versions of our display ad products. Audio products fetch premium rates for performance campaigns. That's because there's a smaller supply of them in our non-guaranteed impression bucket. And just like audio, video products are high attention-grabbing products in Pandora’s catalog. That means we have a limited supply and a high demand."
+                    }
+                },
+                {
+                    "text": "Sponsorships, Display and Audio",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nope!",
+                        "body": "Sponsorships, like for Pandora One, are never a part of our remnant inventory. Try a different one!"
+                    }
+                },
+                {
+                    "text": "Brand Stations, Video and Display",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Yikes!",
+                        "body": "No, that’s not right. Brand Stations are never a part of our remnant inventory. Try a different one!"
+                    }
+                },
+                {
+                    "text": "Display Everywhere, Video Everywhere and Audio Everywhere",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nah, homey.",
+                        "body": "Try again! With non-guaranteed impressions, an Everywhere product is much more difficult to position to clients. If the Performance team wants to sell an Everywhere ad product, they will require PYM approval first."
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "yieldmax-bg-fixed",
+                "scrolling": "yieldmax-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "Uber wants to add another display line for their existing CPA campaign. They already had one for Android, but now want to add a line for iPhone. Can you locate the value CPM that the Account Manager needs to enter into existing Slingshot order for this new line item?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "$1.85",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "You got it!",
+                        "body": "This Value CPM will run for the first 7 days or 100,000 impressions."
+                    }
+                },
+                {
+                    "text": "$4.55",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Hmm, no.",
+                        "body": "Try again! This is the Value CPM for a Web banner, not an iPhone display banner."
+                    }
+                },
+                {
+                    "text": "$1.80",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nope!",
+                        "body": "This is the Value CPM for iPhone mobile interstitials, not an iPhone display banner."
+                    }
+                },
+                {
+                    "text": "$1.10",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Hmm, not quite.",
+                        "body": "This is the Value CPM for iPad display banners, not iPhone display banners."
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "yieldmax-bg-fixed",
+                "scrolling": "yieldmax-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "Unicorn Zombies is a new app for Android. They want to start a new Performance campaign with Pandora using videos for Android and a CPA cost basis. Can you locate the value CPM that the Account Manager needs to use for this line item to fairly compete in DFP?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "$7.67",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "NOICE!",
+                        "body": "You’ll need to use this Value CPM rate to launch the line item, and then adjust the rate during launch using the Price Guidance Tool, the client’s budget and KPIs."
+                    }
+                },
+                {
+                    "text": "$7.40",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Ah, not quite.",
+                        "body": "Try again! This is the Value CPM for Web video. The client is looking for Android video!"
+                    }
+                },
+                {
+                    "text": "$7.80",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way homey!",
+                        "body": "This is the Value CPM for iPad video. The client is looking for Android video!"
+                    }
+                },
+                {
+                    "text": "$7.94",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Incorrect!",
+                        "body": "This is the Value CPM for iPhone video. The client is looking for Android video!"
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "yieldmax-bg-fixed",
+                "scrolling": "yieldmax-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "Ebisu Sushi decides to run a new campaign with our account executive using a CPC cost type. They want to see how many people are clicking their Web display banner with skin to access a 10% off coupon. Can you locate the value CPM that the Account Manager needs to use for this line item to fairly compete in DFP?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "$4.55",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Get your sexy on!",
+                        "body": "You’re right. You’ll need to use this Value CPM rate to launch the line item, and then adjust the rate during launch using the Price Guidance Tool, the client’s budget and campaign performance."
+                    }
+                },
+                {
+                    "text": "$2.94",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Mmm, you sure?",
+                        "body": "Try again! This is the Value CPM for Android front door interstitials! The client is looking for Web display with skin."
+                    }
+                },
+                {
+                    "text": "$1.80",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No, this is way off, my friend!",
+                        "body": "This is the Value CPM for iPhone front door interstitials! The client is looking for Web display with skin."
+                    }
+                },
+                {
+                    "text": "$0.94",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Keep trying!",
+                        "body": "This is the Value CPM for an Android tablet display banner. The client is looking for Web display with skin."
+                    }
+                }
+            ]
+        }
+    ]
+}
