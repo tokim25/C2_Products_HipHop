@@ -112,14 +112,7 @@
                     "status": 0,
                     "points": 10
                 },
-                {
-                    "title": "Audio 2.0 Creative Policies",
-                    "moduleName": "CreativePolicies",
-                    "path": "interactions/creativepolicies/module",
-                    "url": "data/interactions/creativepolicies.json",
-                    "status": 0,
-                    "points": 10
-                },
+
                 {
                     "title": "Audio 2.0",
                     "moduleName": "Audio2",
@@ -129,10 +122,42 @@
                     "points": 10
                 },
                 {
+                    "title": "Audio 2.0 Listener Experience",
+                    "moduleName": "ListExp104",
+                    "path": "interactions/pageturner/module_listexp104",
+                    "url": "data/interactions/pageturner_listexp104.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Audio 2.0 Creative Policies",
+                    "moduleName": "CreativePolicies",
+                    "path": "interactions/creativepolicies/module",
+                    "url": "data/interactions/creativepolicies.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Overview - YieldMax Pricing Guidance",
+                    "moduleName": "YieldMax105",
+                    "path": "interactions/pageturner/module_yieldmax105",
+                    "url": "data/interactions/pageturner_yieldmax105.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
                     "title": "YieldMax Pricing Guidance",
                     "moduleName": "YieldMaxPricingGuidance",
                     "path": "interactions/ratecard/module",
                     "url": "data/interactions/ratecard_yieldmax.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "YieldMax Price Guidance Tool",
+                    "moduleName": "PriceGuide105",
+                    "path": "interactions/pageturner/module_priceguide105",
+                    "url": "data/interactions/pageturner_priceguide105.json",
                     "status": 0,
                     "points": 10
                 }

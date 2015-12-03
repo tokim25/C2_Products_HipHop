@@ -7,7 +7,7 @@ define( ["marionette"], function (Marionette) {
 
         ui: {
             //
-            textbox: '.sketch-box-solid',
+            textbox: '.blob2-popup',
             itemsContainer: '.reveal-items-container',
             revealItems: '.reveal-item'
         },
@@ -48,10 +48,7 @@ define( ["marionette"], function (Marionette) {
             var $revealItem = $(e.currentTarget),
                 index = parseInt($revealItem.attr('data-id')),
                 item = this.model.get('items')[index],
-                $content = this.ui.textbox.find('.content'),
-                offset = $revealItem.offset(),
-                xPos = offset.left + $revealItem.width() / 2 - this.ui.textbox.width() / 2,
-                bottom = this.winHeight - offset.top + 55;
+                $content = this.ui.textbox.find('.content');
 
             this.updateCompleted(index);
 
@@ -60,13 +57,9 @@ define( ["marionette"], function (Marionette) {
 
             //TweenMax.set('.reveal-text-box', {autoAlpha: 1.0})
 
-            TweenMax.to(this.ui.textbox, 0.5, {autoAlpha: 1.0, left: xPos + 'px'});
+            TweenMax.to(this.ui.textbox, 0.5, {autoAlpha: 1.0});
 
-            $content.html(item.body);
-
-            this.ui.textbox.css({
-                'bottom': bottom
-            });
+            $content.html('<h1>' + item.header + '</h1>' + item.body);
 
         },
 

@@ -46,6 +46,7 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
         initialize: function (options) {
             this.model = options.model;
             this.interactions = options.interactions;
+            this.soundPlayer = options.soundPlayer;
             this.tweens= {};
             this.scrollTop = 0;
             this.index = 0;
@@ -105,7 +106,7 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
                         selector = this.$('#' + scene.interaction.id),
                         interaction;
 
-                    interaction = new Module({template: template, model:model});
+                    interaction = new Module({template: template, model:model, soundPlayer:this.soundPlayer});
 
                     this.interactions[name].interaction = interaction;
 

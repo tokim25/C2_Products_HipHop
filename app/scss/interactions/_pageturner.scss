@@ -241,7 +241,7 @@
     right: auto;
   }
   &.align-center-wide {
-    top: 25%;
+   // top: 25%;
     margin-left: -350px;
     width: 700px;
     left: 50%;
@@ -302,6 +302,8 @@
 .pt-callout {
   margin-top: 15px;
   font-weight: bold !important;
+  background: rgba(255,255,255,0.15);
+  padding: 3px 3px 3px 10px;
 }
 
 

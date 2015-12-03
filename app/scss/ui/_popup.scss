@@ -122,5 +122,59 @@
 
 }
 
+%color-blob {
+  position: absolute;
+
+  width: 600px;
+  height: 564px;
+  box-sizing: border-box;
+
+  & .content {
+    position: absolute;
+    top: 150px;
+    left: 125px;
+    width: 430px;
+    //height: 250px;
+    padding: 0px;
+  }
+
+  & .popup-button {
+    @include standard-button(white, 2.0em, #663366, '663366');
+    position: absolute;
+    right: 250px;
+    bottom: 300px;
+  }
+
+
+  & p, li {
+    color: black;
+    font-size: 1.8em;
+  }
+}
+
+.blob2-popup {
+  @extend %color-blob;
+  background-image: url(../assets/images/ui/popup/blob_box/blob-bg-purple.png);
+
+  & h1 {
+    color: #663366;
+    //text-align: center;
+    font-size: 3.2em;
+  }
+
+}
+
+.blob3-popup {
+  @extend %color-blob;
+  background-image: url(../assets/images/ui/popup/blob_box/blob-bg-yellow.png);
+
+  & h1 {
+    color: #2458ff;
+    //text-align: center;
+    font-size: 3.2em;
+  }
+
+}
+
 
 

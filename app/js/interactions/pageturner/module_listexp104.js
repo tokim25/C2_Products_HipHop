@@ -8,14 +8,10 @@ define(['backbone',
         'app/app',
         'interactions/pageturner/model',
         'interactions/pageturner/mainview',
-        'interactions/pageturner/clickreveal/formats',
-        'interactions/pageturner/clickreveal/freshman',
-        'interactions/pageturner/clickreveal/sophomore',
-        'text!templates/interactions/pageturner/clickreveal/formats.html',
-        'text!templates/interactions/pageturner/clickreveal/freshman.html',
-        'text!templates/interactions/pageturner/clickreveal/sophomore.html'
+        'interactions/pageturner/clickreveal/listexp',
+        'text!templates/interactions/pageturner/clickreveal/listexp.html'
     ],
-    function(Backbone, Marionette, vent, app, Model, MainView, CRFormats, CRFreshman, CRSophomore, templateFormats, templateFreshman, templateSophomore){
+    function(Backbone, Marionette, vent, app, Model, MainView, CRListexp, templateListexp){
 
     var Module = Marionette.Object.extend({
 
@@ -44,19 +40,12 @@ define(['backbone',
             this.view = new MainView({
                 model:this.model,
                 interactions: {
-                    cr_formats: {
-                        module: CRFormats,
-                        template: templateFormats
-                    },
-                    cr_freshman: {
-                        module: CRFreshman,
-                        template: templateFreshman
-                    },
-                    cr_sophomore: {
-                        module: CRSophomore,
-                        template: templateSophomore
+                    cr_listexp: {
+                        module: CRListexp,
+                        template: templateListexp
                     }
-                }
+                },
+                soundPlayer: app.soundPlayer
             });
             this.listenTo(this.view, 'mainview:activity-complete', this.onActivityComplete);
         },

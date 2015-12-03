@@ -7,7 +7,6 @@ define( ["marionette"], function (Marionette) {
 
         ui: {
             //
-            textbox: '.sketch-box-solid',
             itemsContainer: '.reveal-items-container',
             revealItems: '.reveal-item'
         },
@@ -19,13 +18,13 @@ define( ["marionette"], function (Marionette) {
         initialize: function (options) {
             this.template = options.template;
             this.model = options.model;
+            this.soundPlayer = options.soundPlayer;
             this.completedItems = [];
             this.totalItems = this.model.get('items').length;
             this.completed = false;
         },
 
         onRender: function() {
-            TweenMax.set(this.ui.textbox, {autoAlpha: 0.0});
             this.$win = $(window);
             this.$win.on('resize', $.proxy(this.onResize, this));
 
@@ -46,31 +45,15 @@ define( ["marionette"], function (Marionette) {
             var $revealItem = $(e.currentTarget),
                 index = parseInt($revealItem.attr('data-id')),
                 item = this.model.get('items')[index],
-                $content = this.ui.textbox.find('.content'),
-                offset = $revealItem.offset(),
-                $pointer = this.ui.textbox.find('.reveal-text-pointer'),
-                yBox = offset.top + 15,
-                pointerOffset = 0;
+                audioID = 'listexp_cta' + (index + 1)
 
 
             this.updateCompleted(index);
 
+            this.soundPlayer.playSound(audioID);
+
             $('.reveal-item').removeClass('selected');
             $revealItem.addClass('selected');
-
-            $content.html('<h2>' + item.header + '</h2>' + item.body);
-
-            if(yBox + this.ui.textbox.height() > this.winHeight - 50) {
-                yBox = this.winHeight - 50 - this.ui.textbox.height();
-                pointerOffset = offset.top - yBox + 15;
-            }
-
-            TweenMax.to(this.ui.textbox, 0.5, {autoAlpha: 1.0});
-
-            var pointerTop = 20 + pointerOffset;
-
-            TweenMax.to(this.ui.textbox, 0.5, {top: yBox + 'px'});
-            TweenMax.to($pointer, 0.2, {top: pointerTop + 'px'});
 
 
         },
@@ -94,7 +77,7 @@ define( ["marionette"], function (Marionette) {
         },
 
         sceneComplete: function () {
-            TweenMax.to(this.ui.textbox, 0.5, {autoAlpha: 0.0});
+            //TweenMax.to(this.ui.textbox, 0.5, {autoAlpha: 0.0});
         }
 
 

@@ -98,7 +98,7 @@
 
 .color-sponsorships::before  {
   -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
-  -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
+  filter: saturate(97%) brightness(114%) hue-rotate(200deg);
 
 }
 
@@ -110,13 +110,8 @@
 // end RATE CARD
 
 .color-intropodcast::before  {
-  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);;
-  filter: saturate(58%) brightness(98%) hue-rotate(304deg);;
-
-}
-.color-creativepolicies::before  {
-  -webkit-filter: saturate(100%) brightness(98%) hue-rotate(316deg);;
-  filter: saturate(58%) brightness(74%) hue-rotate(304deg);;
+  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+  filter: saturate(58%) brightness(98%) hue-rotate(304deg);
 
 }
 
@@ -146,6 +141,31 @@
 
 }
 
+.color-listexp104::before  {
+  -webkit-filter: saturate(97%) brightness(164%) hue-rotate(200deg);
+  filter: saturate(97%) brightness(164%) hue-rotate(200deg);
+
+}
+
+.color-creativepolicies::before  {
+  -webkit-filter: saturate(100%) brightness(98%) hue-rotate(316deg);
+  filter: saturate(58%) brightness(74%) hue-rotate(304deg);
+
+}
+
+// 105
+
+.color-yieldmax105::before  {
+  -webkit-filter: saturate(100%) brightness(100%) hue-rotate(278deg);
+  filter: saturate(100%) brightness(100%) hue-rotate(278deg);
+
+}
+
+.color-priceguide105::before  {
+  -webkit-filter: saturate(87%) brightness(124%) hue-rotate(220deg);
+  filter: saturate(87%) brightness(124%) hue-rotate(220deg);
+
+}
 
 
 .unselectable {

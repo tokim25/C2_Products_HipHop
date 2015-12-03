@@ -1,51 +1,80 @@
-#cr-workflows-text-box {
-  width: 600px;
-  right: 300px;
-  bottom: 225px;
-
-  & .reveal-text-pointer {
-    background: url('../assets/images/ui/popup/sketchbox_solid/pointer-bottom.png') no-repeat;
-    position: absolute;
-    width: 71px;
-    height: 41px;
-    @include horizontal-align();
-    bottom: - 36px;
-
-  }
-
+#cr-yieldmax-text-box {
+  @include vertical-align;
+  right: 75px;
 }
 
-#cr-workflows-items-container {
+.pt-txt-box.pt-yieldmax-textbox {
+  top: 20%;
+}
+
+#cr-yieldmax-items-container {
 
 
-  bottom: 50px;
-  @include horizontal-align();
-  width: 400px;
-  height: 130px;
-  overflow: hidden;
+  position: absolute;
+  left: 75px;
+  bottom: 20px;
+  width: 650px;
+  height: 250px;
 
   & .reveal-item {
     position: absolute;
-    background: url('../assets/images/pt_workflows/toggle-button.png') no-repeat;
-    background-position: 0px -150px;
-    width: 100px;
-    height: 130px;
-    overflow: hidden;
+
+    width: 341px;
+    height: 250px;
+    //overflow: hidden;
     cursor:pointer;
 
-    &:nth-of-type(2) {
-      left: 150px;
-    }
-    &:nth-of-type(3) {
-      left: 300px;
+    & .yieldmax-cassette {
+      position: absolute;
+      width: 341px;
+      height: 250px;
+      background: url('../assets/images/pt_yieldmax105/cassettes.png') no-repeat;
     }
 
-    &:hover {
-      //background-position: 0px -107px;
+    & .yieldmax-cassette-bg {
+      background: url('../assets/images/pt_yieldmax105/cassettes-bg.png') no-repeat;
+      width: 341px;
+      height: 350px;
+      @include center-align;
+      opacity: 0.0;
+      content: '';
+      z-index: -1;
+    }
+
+    &:nth-of-type(1) {
+      @include rotate(-10deg);
+    }
+    &:nth-of-type(2) {
+      left: 325px;
+      & .yieldmax-cassette {
+        background-position: 0px -250px;
+      }
+      @include rotate(15deg);
+      & .yieldmax-cassette-bg {
+        background-position: 0px -350px;
+      }
+    }
+
+    &:hover .yieldmax-cassette-bg{
+        //background-position: 0px -107px;
+        opacity: 0.4;
     }
     &.selected {
-      background-position: 0px 0px;
       cursor:default;
+      & .yieldmax-cassette-bg {
+        opacity: 0.8;
+      }
+    }
+    
+    & .yieldmax-label {
+      font-family: $font-diet;
+      width: 215px;
+      position: absolute;
+      font-size: 2.0em;
+      top: 60px;
+      left: 70px;
+      text-align: center;
+      color: #333;
     }
 
   }

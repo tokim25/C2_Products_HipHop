@@ -36,7 +36,8 @@ define(['backbone',
 
             initView: function () {
                 this.view = new MainView({
-                    model:this.model
+                    model:this.model,
+                    soundPlayer: app.soundPlayer
                 });
                 this.listenTo(this.view, 'mainview:activity-complete', this.onActivityComplete);
             },

@@ -1,13 +1,13 @@
-#cr-yieldmax-text-box {
+#cr-priceguide-text-box {
   @include vertical-align;
   right: 75px;
 }
 
-.pt-txt-box.pt-yieldmax-textbox {
+.pt-txt-box.pt-priceguide-textbox {
   top: 20%;
 }
 
-#cr-yieldmax-items-container {
+#cr-priceguide-items-container {
 
 
   position: absolute;
@@ -24,15 +24,15 @@
     //overflow: hidden;
     cursor:pointer;
 
-    & .yieldmax-cassette {
+    & .priceguide-cassette {
       position: absolute;
       width: 341px;
       height: 250px;
-      background: url('../assets/images/pt_yieldmax105/cassettes.png') no-repeat;
+      background: url('../assets/images/pt_priceguide105/cassettes.png') no-repeat;
     }
 
-    & .yieldmax-cassette-bg {
-      background: url('../assets/images/pt_yieldmax105/cassettes-bg.png') no-repeat;
+    & .priceguide-cassette-bg {
+      background: url('../assets/images/pt_priceguide105/cassettes-bg.png') no-repeat;
       width: 341px;
       height: 350px;
       @include center-align;
@@ -46,27 +46,27 @@
     }
     &:nth-of-type(2) {
       left: 325px;
-      & .yieldmax-cassette {
+      & .priceguide-cassette {
         background-position: 0px -250px;
       }
       @include rotate(15deg);
-      & .yieldmax-cassette-bg {
+      & .priceguide-cassette-bg {
         background-position: 0px -350px;
       }
     }
 
-    &:hover .yieldmax-cassette-bg{
+    &:hover .priceguide-cassette-bg{
         //background-position: 0px -107px;
         opacity: 0.4;
     }
     &.selected {
       cursor:default;
-      & .yieldmax-cassette-bg {
+      & .priceguide-cassette-bg {
         opacity: 0.8;
       }
     }
     
-    & .yieldmax-label {
+    & .priceguide-label {
       font-family: $font-diet;
       width: 215px;
       position: absolute;

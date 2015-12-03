@@ -1,16 +1,16 @@
-<script type="text/template" id="cr-workflows-template">
+<script type="text/template" id="cr-yieldmax-template">
 
     
-    <div id="cr-workflows-text-box" class="reveal-text-box sketch-box-solid">
-        <div class="top"></div><div class="right"></div><div class="bottom"></div><div class="left"></div><div class="center"></div>
+    <div id="cr-yieldmax-text-box" class="reveal-text-box blob2-popup">
         <div class="content"></div>
-        <div class="reveal-text-pointer"></div>
     </div>
 
-    <div id="cr-workflows-items-container" class="reveal-items-container">
+    <div id="cr-yieldmax-items-container" class="reveal-items-container">
         <% _.each(items, function (item, i) { %>
             <div class="reveal-item" data-id="<%= i %>">
-
+                <div class="yieldmax-cassette-bg"></div>
+                <div class="yieldmax-cassette"></div>
+                <div class="yieldmax-label"><%= item.header %></div>
             </div>
         <% }); %>
     </div>

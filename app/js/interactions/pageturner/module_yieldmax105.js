@@ -8,10 +8,10 @@ define(['backbone',
         'app/app',
         'interactions/pageturner/model',
         'interactions/pageturner/mainview',
-        'interactions/pageturner/clickreveal/listexp',
-        'text!templates/interactions/pageturner/clickreveal/listexp.html'
+        'interactions/pageturner/clickreveal/yieldmax',
+        'text!templates/interactions/pageturner/clickreveal/yieldmax.html'
     ],
-    function(Backbone, Marionette, vent, app, Model, MainView, CRListexp, templateListexp){
+    function(Backbone, Marionette, vent, app, Model, MainView, CRYieldmax, templateYieldmax){
 
     var Module = Marionette.Object.extend({
 
@@ -40,9 +40,9 @@ define(['backbone',
             this.view = new MainView({
                 model:this.model,
                 interactions: {
-                    cr_listexp: {
-                        module: CRListexp,
-                        template: templateListexp
+                    cr_yieldmax: {
+                        module: CRYieldmax,
+                        template: templateYieldmax
                     }
                 },
                 soundPlayer: app.soundPlayer

@@ -7,7 +7,7 @@ define( ["marionette"], function (Marionette) {
 
         ui: {
             //
-            textbox: '.blob2-popup',
+            textbox: '.blob3-popup',
             itemsContainer: '.reveal-items-container',
             revealItems: '.reveal-item'
         },

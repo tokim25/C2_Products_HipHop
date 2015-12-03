@@ -1,16 +1,16 @@
-<script type="text/template" id="cr-yieldmax-template">
+<script type="text/template" id="cr-priceguide-template">
 
     
-    <div id="cr-yieldmax-text-box" class="reveal-text-box blob2-popup">
+    <div id="cr-priceguide-text-box" class="reveal-text-box blob3-popup">
         <div class="content"></div>
     </div>
 
-    <div id="cr-yieldmax-items-container" class="reveal-items-container">
+    <div id="cr-priceguide-items-container" class="reveal-items-container">
         <% _.each(items, function (item, i) { %>
             <div class="reveal-item" data-id="<%= i %>">
-                <div class="yieldmax-cassette-bg"></div>
-                <div class="yieldmax-cassette"></div>
-                <div class="yieldmax-label"><%= item.header %></div>
+                <div class="priceguide-cassette-bg"></div>
+                <div class="priceguide-cassette"></div>
+                <div class="priceguide-label"><%= item.header %></div>
             </div>
         <% }); %>
     </div>

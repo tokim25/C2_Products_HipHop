@@ -8,10 +8,10 @@ define(['backbone',
         'app/app',
         'interactions/pageturner/model',
         'interactions/pageturner/mainview',
-        'interactions/pageturner/clickreveal/yieldmax',
-        'text!templates/interactions/pageturner/clickreveal/yieldmax.html'
+        'interactions/pageturner/clickreveal/priceguide',
+        'text!templates/interactions/pageturner/clickreveal/priceguide.html'
     ],
-    function(Backbone, Marionette, vent, app, Model, MainView, CRYieldmax, templateYieldmax){
+    function(Backbone, Marionette, vent, app, Model, MainView, CRPriceguide, templatePriceguide){
 
     var Module = Marionette.Object.extend({
 
@@ -40,9 +40,9 @@ define(['backbone',
             this.view = new MainView({
                 model:this.model,
                 interactions: {
-                    cr_yieldmax: {
-                        module: CRYieldmax,
-                        template: templateYieldmax
+                    cr_priceguide: {
+                        module: CRPriceguide,
+                        template: templatePriceguide
                     }
                 },
                 soundPlayer: app.soundPlayer
