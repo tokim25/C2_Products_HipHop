@@ -7,7 +7,7 @@ define( ["marionette"], function (Marionette) {
 
         ui: {
             //
-            textbox: '.sketch-box-solid',
+            textbox: '.blob2-popup',
             itemsContainer: '.reveal-items-container',
             revealItems: '.reveal-item'
         },
@@ -22,10 +22,11 @@ define( ["marionette"], function (Marionette) {
             this.completedItems = [];
             this.totalItems = this.model.get('items').length;
             this.completed = false;
+
         },
 
         onRender: function() {
-            TweenMax.set(this.ui.textbox, {autoAlpha: 0.0})
+            TweenMax.set(this.ui.textbox, {autoAlpha: 0.0});
             this.$win = $(window);
             this.$win.on('resize', $.proxy(this.onResize, this));
 
@@ -35,7 +36,7 @@ define( ["marionette"], function (Marionette) {
         },
 
         onResize: function () {
-            this.winHeight = Math.max(document.documentElement.clientHeight, window.innerHeight || 0)
+            this.winHeight = Math.min(900, Math.max(document.documentElement.clientHeight, window.innerHeight || 0));
         },
 
         onShow: function () {
@@ -43,24 +44,22 @@ define( ["marionette"], function (Marionette) {
         },
 
         onRevealItemClicked: function (e) {
+
             var $revealItem = $(e.currentTarget),
                 index = parseInt($revealItem.attr('data-id')),
                 item = this.model.get('items')[index],
-                $content = this.ui.textbox.find('.content'),
-                offset = $revealItem.offset(),
-                xPos = offset.left - this.ui.textbox.width() /2 + 50;
+                $content = this.ui.textbox.find('.content');
 
             this.updateCompleted(index);
 
             $('.reveal-item').removeClass('selected');
             $revealItem.addClass('selected');
 
+            //TweenMax.set('.reveal-text-box', {autoAlpha: 1.0})
+
             TweenMax.to(this.ui.textbox, 0.5, {autoAlpha: 1.0});
 
-            $content.html('<h2>' + item.header + '</h2>' + item.body);
-
-            TweenMax.to(this.ui.textbox, 0.4, {left: xPos + 'px'});
-
+            $content.html('<h1>' + item.header + '</h1>' + item.body);
 
         },
 
