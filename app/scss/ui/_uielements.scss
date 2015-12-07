@@ -161,6 +161,12 @@
 
 }
 
+.color-yieldmax::before  {
+  -webkit-filter: saturate(146%) brightness(160%) hue-rotate(200deg);
+  filter: saturate(146%) brightness(160%) hue-rotate(200deg);
+
+}
+
 .color-priceguide105::before  {
   -webkit-filter: saturate(87%) brightness(124%) hue-rotate(220deg);
   filter: saturate(87%) brightness(124%) hue-rotate(220deg);

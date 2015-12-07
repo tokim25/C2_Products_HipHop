@@ -182,6 +182,8 @@
     filter: saturate(126%) brightness(64%) hue-rotate(223deg);
   }
 
+
+
   &.bg-maxcreative::before {
     -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
     filter: saturate(126%) brightness(64%) hue-rotate(223deg);
@@ -195,6 +197,12 @@
   &.bg-targetingmatrix::before {
     -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
     -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
+  }
+
+  &.bg-yieldmax::before {
+
+    -webkit-filter: saturate(146%) brightness(160%) hue-rotate(200deg);
+    filter: saturate(146%) brightness(160%) hue-rotate(200deg);
   }
 
   & .ratecard-question-box{

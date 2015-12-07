@@ -1233,6 +1233,9 @@ body {
   .splash-bg-elements.bg-audio2 {
     background: url(../assets/images/splashpages/audio2-bg-bl.png) no-repeat, url(../assets/images/splashpages/audio2-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
+  .splash-bg-elements.bg-yieldmax {
+    background: url(../assets/images/splashpages/yieldmax-bg-bl.png) no-repeat, url(../assets/images/splashpages/yieldmax-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
 
 .splash-image-container {
   position: absolute;
@@ -1474,6 +1477,10 @@ body {
 .color-yieldmax105::before {
   -webkit-filter: saturate(100%) brightness(100%) hue-rotate(278deg);
   filter: saturate(100%) brightness(100%) hue-rotate(278deg); }
+
+.color-yieldmax::before {
+  -webkit-filter: saturate(146%) brightness(160%) hue-rotate(200deg);
+  filter: saturate(146%) brightness(160%) hue-rotate(200deg); }
 
 .color-priceguide105::before {
   -webkit-filter: saturate(87%) brightness(124%) hue-rotate(220deg);
@@ -2130,6 +2137,9 @@ body {
   .ratecard-qa-container.bg-targetingmatrix::before {
     -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg);
     -webkit-filter: saturate(97%) brightness(114%) hue-rotate(200deg); }
+  .ratecard-qa-container.bg-yieldmax::before {
+    -webkit-filter: saturate(146%) brightness(160%) hue-rotate(200deg);
+    filter: saturate(146%) brightness(160%) hue-rotate(200deg); }
   .ratecard-qa-container .ratecard-question-box {
     position: absolute;
     width: 700px;

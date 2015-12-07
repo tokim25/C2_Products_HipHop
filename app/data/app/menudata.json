@@ -147,7 +147,7 @@
                 },
                 {
                     "title": "YieldMax Pricing Guidance",
-                    "moduleName": "YieldMaxPricingGuidance",
+                    "moduleName": "YieldMax",
                     "path": "interactions/ratecard/module",
                     "url": "data/interactions/ratecard_yieldmax.json",
                     "status": 0,

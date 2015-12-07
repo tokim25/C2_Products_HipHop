@@ -1,18 +1,18 @@
 {
-    "name": "CPM",
+    "name": "YieldMax Price Guidance Document",
 
     "assetManifest": [
-        {"id": "cpm-bg-fixed", "src": "assets/images/ratecard/yieldmax-bg-fixed.png"},
-        {"id": "cpm-bg-scrolling", "src": "assets/images/ratecard/yieldmax-bg-scrolling.png"},
-        {"id": "cpm-bg-bl", "src": "assets/images/splashpages/cpm-bg-bl.png"},
-        {"id": "cpm3-bg-tr", "src": "assets/images/splashpages/cpm-bg-tr.png"},
-        {"id": "cpm", "src": "assets/images/splashpages/cpm.png"} 
+        {"id": "yieldmax-bg-fixed", "src": "assets/images/ratecard/yieldmax-bg-fixed.png"},
+        {"id": "yieldmax-bg-scrolling", "src": "assets/images/ratecard/yieldmax-bg-scrolling.png"},
+        {"id": "yieldmax-bg-bl", "src": "assets/images/splashpages/yieldmax-bg-bl.png"},
+        {"id": "yieldmax-bg-tr", "src": "assets/images/splashpages/yieldmax-bg-tr.png"},
+        {"id": "yieldmax", "src": "assets/images/splashpages/yieldmax.png"}
     ],
 
     "colors": {
-        "backgroundColor": "#3daedb",
-        "highlightColor": "#ff6",
-        "accentColor": "#1d539a"
+        "backgroundColor": "#e977c2",
+        "highlightColor": "#ffff66",
+        "accentColor": "#3facd6"
     },
 
     "randomize": true,
