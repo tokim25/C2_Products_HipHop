@@ -45,7 +45,8 @@
             "class": "vertical-center",
             "el": "<img src='assets/images/pt_priceguide105/recordplayer.png'/>",
             "props": {
-                "left": "0px"
+                "left": "0px",
+                "marginTop": "30px"
             }
         }
     ],

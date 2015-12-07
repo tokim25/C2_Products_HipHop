@@ -671,39 +671,46 @@ body {
   min-width: 350px;
   min-height: 200px; }
 
-.setlist-box#setlist-welcome {
-  background: url(../assets/images/menu/setlist/welcome-bg.png) no-repeat;
+.setlist-box#setlist-101 {
+  background: url(../assets/images/menu/setlist/101-bg.png) no-repeat;
   width: 387px;
   height: 205px; }
-  .setlist-box#setlist-welcome .content {
+  .setlist-box#setlist-101 .content {
     left: 45px;
     top: 30px; }
-.setlist-box#setlist-pandora-story {
-  background: url(../assets/images/menu/setlist/pandora-story-bg.png) no-repeat;
+.setlist-box#setlist-102 {
+  background: url(../assets/images/menu/setlist/102-bg.png) no-repeat;
   width: 387px;
   height: 214px; }
-  .setlist-box#setlist-pandora-story .content {
+  .setlist-box#setlist-102 .content {
     left: 15px;
     top: 30px; }
-.setlist-box#setlist-introcs {
-  background: url(../assets/images/menu/setlist/introcs-bg.png) no-repeat;
+.setlist-box#setlist-103 {
+  background: url(../assets/images/menu/setlist/103-bg.png) no-repeat;
   width: 417px;
   height: 228px; }
-  .setlist-box#setlist-introcs .content {
+  .setlist-box#setlist-103 .content {
     left: 45px;
     top: 40px; }
-.setlist-box#setlist-process {
-  background: url(../assets/images/menu/setlist/process-bg.png) no-repeat;
+.setlist-box#setlist-104 {
+  background: url(../assets/images/menu/setlist/104-bg.png) no-repeat;
   width: 375px;
   height: 328px; }
-  .setlist-box#setlist-process .content {
+  .setlist-box#setlist-104 .content {
     left: 70px;
     top: 90px; }
-.setlist-box#setlist-workflow {
-  background: url(../assets/images/menu/setlist/workflow-bg.png) no-repeat;
+.setlist-box#setlist-105 {
+  background: url(../assets/images/menu/setlist/105-bg.png) no-repeat;
   width: 415px;
   height: 335px; }
-  .setlist-box#setlist-workflow .content {
+  .setlist-box#setlist-105 .content {
+    left: 25px;
+    top: 65px; }
+.setlist-box#setlist-106 {
+  background: url(../assets/images/menu/setlist/106-bg.png) no-repeat;
+  width: 415px;
+  height: 335px; }
+  .setlist-box#setlist-106 .content {
     left: 25px;
     top: 65px; }
 .setlist-box .content {
