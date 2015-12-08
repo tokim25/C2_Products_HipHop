@@ -4,15 +4,8 @@
 
 .info-container .popup-view {
   @include vertical-align();
-  left: 53%;
-  height:560px;
-  width: 550px;
-  box-sizing: border-box;
-  & .content {
-    height: 500px;
-    box-sizing: border-box;
-    padding: 25px;
-  }
+  margin-top: 20px;
+
   & h1 {
     margin-bottom: 20px;
     letter-spacing: 2px;
@@ -38,19 +31,17 @@
 }
 
 .cassette-bg-elements {
+  @extend %view;
   position: absolute;
-  width: 825px;
-  height: 300px;
-  bottom: -20px;
-  right: 50%;
-  background: url(../assets/images/cassette/bg-element1.png) no-repeat;
+  background: url(../assets/images/cassette/bg-element1.png) no-repeat bottom left, url(../assets/images/cassette/bg-element2.png) no-repeat top right;
 }
 
 .cassette-container {
   position: absolute;
-  right: 50%;
+  right: 52%;
   width: 600px;
   height: 100vh;
+  max-height: $max-height;
   top: 0px;
 
   & .cassette-door-bg, .cassette-door {
@@ -101,21 +92,42 @@
     //position: absolute;
     width: 289px;
     height: 189px;
-    background: url(../assets/images/cassette/cassettes.png) no-repeat;
+    background: url(../assets/images/cassette/cassettes.png) no-repeat center center;
     @include rotate(30deg);
+  }
+
+  & .cassette-checkmark-container {
+    @include horizontal-align;
+    bottom: 70px;
+    height: 25px;
+    width: 255px;
+    box-sizing: border-box;
+    padding: 0px 15px;
+    & .cassette-checkmark {
+      width: 45px;
+      height: 25px;
+      background: url(../assets/images/cassette/checkmark.png) no-repeat center center;
+      position: relative;
+      float: left;
+      opacity: 0.0;
+    }
   }
 
   & .cassette-case-container {
     @include horizontal-align;
-    bottom: 75px;
-    height: 255px;
+    bottom: 100px;
+    height: 275px;
     width: 255px;
+    border-bottom: 10px solid yellow;
+    box-sizing: border-box;
+    padding: 0px 15px;
     & .cassette-case {
       position: relative;
       float: left;
       cursor: pointer;
       -webkit-filter: drop-shadow(1px 3px 10px rgba(0,0,0,0.5));
       filter: drop-shadow(1px 3px 10px rgba(0,0,0,0.5));
+      margin-bottom: 10px;
       &:nth-of-type(odd) {
         margin-top: -3px;
       }
@@ -131,10 +143,13 @@
         width: 255px;
         text-align: center;
       }
+
+
       width: 45px;
       height: 255px;
       background: url(../assets/images/cassette/cassette-spines.png) no-repeat;
     }
+
 
   }
 }
@@ -161,6 +176,7 @@
 }
 
 .cassette-case {
+
   &#case1 {
     & p {
       font-family: $font-work;

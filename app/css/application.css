@@ -171,7 +171,7 @@ body {
   position: fixed;
   overflow: hidden; }
 
-#intro-view, .intro-container, .splash-view, .splash-bg-elements, #video-view, #cassette-view, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements {
+#intro-view, .intro-container, .splash-view, .splash-bg-elements, #video-view, #cassette-view, .cassette-bg-elements, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -977,35 +977,24 @@ body {
 
 .splatter-popup {
   position: absolute;
-  left: 50%;
-  -webkit-transform: translateX(-50%);
-  -ms-transform: translateX(-50%);
-  transform: translateX(-50%);
-  top: 200px;
-  min-width: 450px;
-  max-width: 600px;
-  min-height: 100px;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  left: 48%;
+  width: 700px;
+  height: 700px;
   box-sizing: border-box;
-  background: #061666; }
+  background-image: url(../assets/images/ui/popup/splatter_box/splatter-bg.png); }
   .splatter-popup .content {
-    padding: 20px;
-    overflow-y: auto; }
-  .splatter-popup::before {
-    width: 303px;
-    height: 320px;
+    overflow-y: auto;
     position: absolute;
-    top: -139px;
-    left: -64px;
-    content: "";
-    background-image: url(../assets/images/ui/popup/splatter_box/splatter-top.png); }
-  .splatter-popup::after {
-    width: 433px;
-    height: 272px;
-    position: absolute;
-    right: -60px;
-    bottom: -82px;
-    content: "";
-    background-image: url(../assets/images/ui/popup/splatter_box/splatter-bottom.png); }
+    top: 120px;
+    left: 140px;
+    width: 440px;
+    height: 425px;
+    box-sizing: border-box;
+    padding-right: 20px; }
 
 .blob1-popup {
   position: absolute;
@@ -1452,8 +1441,8 @@ body {
   filter: saturate(58%) brightness(98%) hue-rotate(304deg); }
 
 .color-cassette103::before {
-  -webkit-filter: hue-rotate(306deg) brightness(127%);
-  filter: hue-rotate(306deg) brightness(127%); }
+  -webkit-filter: hue-rotate(300deg) brightness(100%) saturate(150%);
+  filter: hue-rotate(300deg) brightness(100%) saturate(150%); }
 
 .color-gofish::before {
   -webkit-filter: saturate(94%) brightness(170%) hue-rotate(198deg);
@@ -1832,14 +1821,7 @@ body {
   -webkit-transform: translateY(-50%);
   -ms-transform: translateY(-50%);
   transform: translateY(-50%);
-  left: 53%;
-  height: 560px;
-  width: 550px;
-  box-sizing: border-box; }
-  .info-container .popup-view .content {
-    height: 500px;
-    box-sizing: border-box;
-    padding: 25px; }
+  margin-top: 20px; }
   .info-container .popup-view h1 {
     margin-bottom: 20px;
     letter-spacing: 2px; }
@@ -1857,17 +1839,14 @@ body {
 
 .cassette-bg-elements {
   position: absolute;
-  width: 825px;
-  height: 300px;
-  bottom: -20px;
-  right: 50%;
-  background: url(../assets/images/cassette/bg-element1.png) no-repeat; }
+  background: url(../assets/images/cassette/bg-element1.png) no-repeat bottom left, url(../assets/images/cassette/bg-element2.png) no-repeat top right; }
 
 .cassette-container {
   position: absolute;
-  right: 50%;
+  right: 52%;
   width: 600px;
   height: 100vh;
+  max-height: 900px;
   top: 0px; }
   .cassette-container .cassette-door-bg, .cassette-container .cassette-door {
     position: absolute;
@@ -1906,27 +1885,49 @@ body {
   .cassette-container .cassette-drag-helper {
     width: 289px;
     height: 189px;
-    background: url(../assets/images/cassette/cassettes.png) no-repeat;
+    background: url(../assets/images/cassette/cassettes.png) no-repeat center center;
     -webkit-transform: rotate(30deg);
     -moz-transform: rotate(30deg);
     -ms-transform: rotate(30deg);
     -o-transform: rotate(30deg);
     transform: rotate(30deg); }
+  .cassette-container .cassette-checkmark-container {
+    position: absolute;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
+    bottom: 70px;
+    height: 25px;
+    width: 255px;
+    box-sizing: border-box;
+    padding: 0px 15px; }
+    .cassette-container .cassette-checkmark-container .cassette-checkmark {
+      width: 45px;
+      height: 25px;
+      background: url(../assets/images/cassette/checkmark.png) no-repeat center center;
+      position: relative;
+      float: left;
+      opacity: 0.0; }
   .cassette-container .cassette-case-container {
     position: absolute;
     left: 50%;
     -webkit-transform: translateX(-50%);
     -ms-transform: translateX(-50%);
     transform: translateX(-50%);
-    bottom: 75px;
-    height: 255px;
-    width: 255px; }
+    bottom: 100px;
+    height: 275px;
+    width: 255px;
+    border-bottom: 10px solid yellow;
+    box-sizing: border-box;
+    padding: 0px 15px; }
     .cassette-container .cassette-case-container .cassette-case {
       position: relative;
       float: left;
       cursor: pointer;
       -webkit-filter: drop-shadow(1px 3px 10px rgba(0, 0, 0, 0.5));
       filter: drop-shadow(1px 3px 10px rgba(0, 0, 0, 0.5));
+      margin-bottom: 10px;
       width: 45px;
       height: 255px;
       background: url(../assets/images/cassette/cassette-spines.png) no-repeat; }

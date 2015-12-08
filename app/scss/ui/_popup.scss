@@ -40,37 +40,26 @@
 }
 
 .splatter-popup {
-  @include horizontal-align;
+  @include vertical-align;
+  left: 48%;
 
-  top: 200px;
-  min-width: 450px;
-  max-width: 600px;
-  min-height: 100px;
+  width: 700px;
+  height: 700px;
   box-sizing: border-box;
 
-  background: #061666;
+  background-image: url(../assets/images/ui/popup/splatter_box/splatter-bg.png);
+
   & .content {
-    padding: 20px;
     overflow-y: auto;
+    position:absolute;
+    top: 120px;
+    left: 140px;
+    width: 440px;
+    height: 425px;
+    box-sizing: border-box;
+    padding-right: 20px;
   }
-  &::before {
-    width: 303px;
-    height: 320px;
-    position: absolute;
-    top: -139px;
-    left: -64px;
-    content: "";
-    background-image: url(../assets/images/ui/popup/splatter_box/splatter-top.png);
-  }
-  &::after {
-    width: 433px;
-    height: 272px;
-    position: absolute;
-    right: -60px;
-    bottom: -82px;
-    content: "";
-    background-image: url(../assets/images/ui/popup/splatter_box/splatter-bottom.png);
-  }
+
 }
 
 .blob1-popup {

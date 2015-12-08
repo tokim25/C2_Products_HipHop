@@ -10,10 +10,6 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
             name: "Cassette Model"
         },
 
-        descriptions: {},
-        numCompleted: 0,
-        numTotal: 0,
-
         initialize: function(options){
             trace("moduleModel: init()");
 
@@ -36,6 +32,9 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
 
         reinitialize: function() {
             // set initial values here
+            this.descriptions = {};
+            this.numCompleted = 0;
+            this.numTotal = 0;
             this.elements = new Backbone.Collection(this.get('elements'))
             this.numTotal = this.get('elements').length;
         },
@@ -46,7 +45,7 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
             }
             this.descriptions[dragID] = true;
 
-            this.trigger('model:update', this.numCompleted == this.numTotal)
+            this.trigger('model:update', this.numCompleted >= this.numTotal)
         }
 
 

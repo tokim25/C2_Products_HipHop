@@ -14,6 +14,7 @@ define(["marionette", "ui/popup", "text!templates/interactions/cassette/mainview
             conclusionContainer: '.conclusion-container',
             continueButton: '.continue-button',
             draggables: '.cassette-case',
+            checkmarks: '.cassette-checkmark-container',
             door: '.cassette-door',
             cassettePlaying: '.cassette-playing',
             ejectButton: '.cassette-eject-button'
@@ -110,6 +111,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/cassette/mainview
 
         startInteraction: function () {
             this.splash.$el.fadeOut();
+            this.textbox.$el.show();
+            this.hideText();
             this.trigger('mainview:activity-start');
         },
 
@@ -140,14 +143,17 @@ define(["marionette", "ui/popup", "text!templates/interactions/cassette/mainview
         },
 
         showText: function (textObj) {
-            this.textbox.$el.fadeOut(function () {
+            var $content = this.textbox.$el.find('.content');
+            $content.fadeOut(function () {
                 this.textbox.setText(textObj);
-                this.textbox.$el.fadeIn();
+                $content.fadeIn();
             }.bind(this));
         },
 
         hideText: function () {
-            this.textbox.$el.fadeOut()
+            var $content = this.textbox.$el.find('.content');
+
+            $content.fadeOut()
         },
 
         showConclusion: function () {
@@ -167,7 +173,10 @@ define(["marionette", "ui/popup", "text!templates/interactions/cassette/mainview
             this.ui.cassettePlaying.removeClass().addClass('cassette-playing ' + dragID);
             this.ui.door.removeClass('open');
 
-            setTimeout(function () {$drag.css('opacity', 0.0);}, 10);
+            setTimeout(function () {$drag.css('opacity', 0.4);}, 10);
+            var $checkmark = this.ui.checkmarks.find('[data-id="' + dragID + '"]');
+
+            $checkmark .css('opacity', 1.0);
 
             if (this.oldDrag != null) {
                 this.oldDrag.css('opacity', 1.0);
@@ -203,9 +212,10 @@ define(["marionette", "ui/popup", "text!templates/interactions/cassette/mainview
                     return $(selector)
 
                 },
+                cursorAt: {top:95, left: 145},
                 snap: true,
                 zIndex: 100,
-                start: function (event, ui) {$(this).css('opacity', 0.0);},
+                start: function (event, ui) {$(this).css('opacity', 0.4);},
                 stop: function (event, ui) {$(this).css('opacity', 1.0);}
             });
 

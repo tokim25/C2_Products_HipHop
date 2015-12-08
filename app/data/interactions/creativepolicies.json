@@ -46,7 +46,7 @@
             "id": "cta0",
             "audioID": "flashoffans",
             "title": "Flash of Fans",
-            "correct": "correct",
+            "result": "correct",
             "feedback": {
                 "title": "",
                 "body": "\"Where do I click to download the app?\" you say to yourself as you tap on the ad display tile on your car’s dashboard. Your eyes are off the road, and you’re veering out of your lane. It’s just plain dangerous!"
@@ -56,7 +56,7 @@
             "id": "cta1",
             "audioID": "austin",
             "title": "Austin",
-            "correct": "wrong",
+            "result": "wrong",
             "feedback": {
                 "title": "",
                 "body": "You listen to the ad and your stomach starts to rumble. All that talk about fish tacos has gotten you hungry! Good thing you’re already in your car, so that you can drive to the closest location. What a great ad for the car platform! Try again!"
@@ -66,7 +66,7 @@
             "id": "cta2",
             "audioID": "mattress",
             "title": "Mattress",
-            "correct": "wrong",
+            "result": "wrong",
             "feedback": {
                 "title": "",
                 "body": "\"What an easy phone number to remember!\" you say to yourself as you are driving back home from work. “When I arrive at home, I’m gonna give those guys a call. It’s time I treat myself to a new comfy bed!” This ad seemed really effective on the car platform. Try again!"
@@ -76,7 +76,7 @@
             "id": "cta3",
             "audioID": "mentionthisad",
             "title": "Mention this Ad",
-            "correct": "wrong",
+            "result": "wrong",
             "feedback": {
                 "title": "",
                 "body": "\"Oh junk, I really wanted a new slip-n-slide for the summer! I didn’t know they still made those! I’ll go by the store this weekend and tell them I heard this Pandora ad for 10 percent off.\" You continue driving in to work, with both hands firmly on the 10 and 2 positions of the steering wheel. Try again!"
@@ -86,7 +86,7 @@
             "id": "cta4",
             "audioID": "rentaswag",
             "title": "Rent-a-Swag",
-            "correct": "wrong",
+            "result": "wrong",
             "feedback": {
                 "title": "",
                 "body": "Lorem ipsum incorrect..."
@@ -96,7 +96,7 @@
             "id": "cta5",
             "audioID": "hackinthebox",
             "title": "Hack in the Box",
-            "correct": "wrong",
+            "result": "wrong",
             "feedback": {
                 "title": "",
                 "body": "Lorem ipsum incorrect..."
@@ -106,7 +106,7 @@
             "id": "cta6",
             "audioID": "125parkave",
             "title": "125 Park Avenue",
-            "correct": "wrong",
+            "result": "wrong",
             "feedback": {
                 "title": "",
                 "body": "Lorem ipsum incorrect..."

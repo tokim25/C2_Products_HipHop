@@ -2,10 +2,10 @@
     "name": "Max Creative Policy",
 
     "assetManifest": [
-        {"id": "maxcreative-bg-fixed", "src": "assets/images/ratecard/creativepolicies-bg-fixed.png"},
-        {"id": "maxcreative-bg-scrolling", "src": "assets/images/ratecard/creativepolicies-bg-scrolling.png"},
+        {"id": "creativepolicies-bg-fixed", "src": "assets/images/ratecard/creativepolicies-bg-fixed.png"},
+        {"id": "creativepolicies-bg-scrolling", "src": "assets/images/ratecard/creativepolicies-bg-scrolling.png"},
         {"id": "maxcreative-bg-bl", "src": "assets/images/splashpages/maxcreative-bg-bl.png"},
-        {"id": "maxcreative3-bg-tr", "src": "assets/images/splashpages/maxcreative-bg-tr.png"},
+        {"id": "maxcreative-bg-tr", "src": "assets/images/splashpages/maxcreative-bg-tr.png"},
         {"id": "maxcreative", "src": "assets/images/splashpages/maxcreative.png"}
     ],
 

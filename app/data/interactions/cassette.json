@@ -2,7 +2,9 @@
     "name": "Third Party Served",
 
     "assetManifest": [
+        {"id": "popup-bg", "src": "assets/images/ui/popup/splatter_box/splatter-top.png"},
         {"id": "bg-element1", "src": "assets/images/cassette/bg-element1.png"},
+        {"id": "bg-element2", "src": "assets/images/cassette/bg-element2.png"},
         {"id": "door", "src": "assets/images/cassette/door.png"},
         {"id": "eject-button", "src": "assets/images/cassette/eject-button.png"},
         {"id": "cassettes", "src": "assets/images/cassette/cassettes.png"},

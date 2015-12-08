@@ -17,6 +17,11 @@
                 <div class="cassette-case" id="<%= element.id %>" data-id="<%= element.id %>"><p><%= element.header %></p></div>
                 <% }); %>
             </div>
+            <div class="cassette-checkmark-container">
+                <% _.each(elements, function (element, index) { %>
+                <div class="cassette-checkmark" data-id="<%= element.id %>"></div>
+                <% }); %>
+            </div>
 
 
 
