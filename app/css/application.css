@@ -1260,7 +1260,7 @@ body {
     -ms-transform: translateX(-50%);
     transform: translateX(-50%);
     bottom: 0px;
-    width: 600px;
+    width: 800px;
     color: white;
     font-family: "sprite_graffitiregular", sans-serif;
     font-weight: 400;
@@ -1319,7 +1319,7 @@ body {
     text-align: center; }
 
 .splash-hr {
-  width: 550px;
+  width: 650px;
   height: 3px;
   margin: 20px 0px;
   position: absolute;
@@ -1337,7 +1337,7 @@ body {
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
   position: relative;
-  width: 550px; }
+  width: 650px; }
   .splash-text-container .popup-title {
     position: relative;
     color: attr(data-attr);
@@ -1353,7 +1353,7 @@ body {
       position: relative;
       font-family: "Avenir", sans-serif;
       line-height: 130%;
-      font-size: 16px;
+      font-size: 17px;
       font-weight: 400;
       margin-bottom: 10px;
       color: inherit; }
@@ -1398,7 +1398,8 @@ body {
   top: 2%; }
   .module-title h1 {
     text-align: center;
-    font-size: 2.3em;
+    font-size: 3.4em;
+    margin: 3px 0px;
     text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.3); }
   .module-title::before {
     position: absolute;
@@ -2015,16 +2016,23 @@ body {
     position: absolute;
     width: 3000px;
     overflow-y: scroll; }
+  .spreadsheet-zoom-container .spreadsheet-scrolling-bg {
+    position: absolute; }
+  .spreadsheet-zoom-container .spreadsheet-fixed {
+    pointer-events: none; }
   .spreadsheet-zoom-container .spreadsheet-fixed-bg, .spreadsheet-zoom-container .spreadsheet-scrolling-bg {
     width: 100%;
     height: auto;
-    display: block; }
+    display: block;
+    pointer-events: inherit; }
   .spreadsheet-zoom-container .spreadsheet-highlights {
     position: absolute;
-    top: 0px; }
+    top: 0px;
+    pointer-events: none; }
     .spreadsheet-zoom-container .spreadsheet-highlights .spreadsheet-highlight {
       position: absolute;
-      background-color: rgba(255, 255, 0, 0.7);
+      pointer-events: none;
+      background-color: rgba(255, 255, 0, 0.4);
       border: 2px solid #000;
       box-sizing: border-box;
       mix-blend-mode: multiply; }
@@ -2106,13 +2114,15 @@ body {
   left: 350px;
   width: 919px;
   height: 357px;
-  top: -50px; }
+  top: -50px;
+  pointer-events: none; }
   .ratecard-qa-container::before {
     position: absolute;
     width: 919px;
     height: 357px;
     content: '';
-    background: url(../assets/images/ui/popup/splatter-bg.png) no-repeat; }
+    background: url(../assets/images/ui/popup/splatter-bg.png) no-repeat;
+    pointer-events: none; }
   .ratecard-qa-container.bg-objectivesmatrix::before {
     -webkit-filter: brightness(102%) hue-rotate(325deg);
     filter: brightness(102%) hue-rotate(325deg); }

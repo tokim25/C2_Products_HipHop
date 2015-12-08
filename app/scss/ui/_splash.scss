@@ -116,7 +116,7 @@
   & .splash-title {
     @include horizontal-align;
     bottom: 0px;
-    width: 600px;
+    width: 800px;
     color: white;
     font-family: $font-h1;
     font-weight: 400;
@@ -178,7 +178,7 @@
 
 
 .splash-hr {
-  width: 550px;
+  width: 650px;
   height: 3px;
   margin: 20px 0px;
   @include horizontal-align();
@@ -189,7 +189,7 @@
 .splash-text-container {
   @include horizontal-align();
   position: relative;
-  width: 550px;
+  width: 650px;
 
   & .popup-title {
     position: relative;
@@ -208,7 +208,7 @@
       position: relative;
       font-family: $font-body;
       line-height: 130%;
-      font-size: 16px;
+      font-size: 17px;
       font-weight: 400;
       margin-bottom: 10px;
       color: inherit;

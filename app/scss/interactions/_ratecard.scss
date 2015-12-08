@@ -34,19 +34,30 @@
     overflow-y: scroll;
   }
 
+  & .spreadsheet-scrolling-bg {
+    position: absolute;
+  }
+
+  & .spreadsheet-fixed {
+    pointer-events: none;
+  }
+
   & .spreadsheet-fixed-bg, .spreadsheet-scrolling-bg {
+
     width: 100%;
     height: auto;
     display: block;
+    pointer-events: inherit;
   }
 
   & .spreadsheet-highlights {
     position: absolute;
     top: 0px;
+    pointer-events: none;
     & .spreadsheet-highlight {
       position: absolute;
-
-      background-color: rgba(255, 255, 0, 0.7);
+      pointer-events: none;
+      background-color: rgba(255, 255, 0, 0.4);
       border: 2px solid #000;
       box-sizing: border-box;
       mix-blend-mode: multiply;
@@ -147,6 +158,7 @@
   width: 919px;
   height: 357px;
   top: -50px;
+  pointer-events: none;
 
   &::before {
     position: absolute;
@@ -155,6 +167,7 @@
     content: '';
     //z-index: -1;
     background: url(../assets/images/ui/popup/splatter-bg.png) no-repeat;
+    pointer-events: none;
 
   }
   &.bg-objectivesmatrix::before {

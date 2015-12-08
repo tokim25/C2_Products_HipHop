@@ -31,8 +31,8 @@
   @extend %unselectable;
   & h1 {
     text-align: center;
-    //font-family: $font-diet;
-    font-size: 2.3em;
+    font-size: 3.4em;
+    margin: 3px 0px;
     text-shadow: 1px 1px 0px rgba(0,0,0,0.3);
   }
   &::before {

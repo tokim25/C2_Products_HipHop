@@ -2,8 +2,8 @@
     "name": "Sponsorships",
 
     "assetManifest": [
-        {"id": "sponsorships-bg-fixed", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-fixed.png"},
-        {"id": "sponsorships-bg-scrolling", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-scrolling.png"},
+        {"id": "sponsorshipstakeovers-bg-fixed", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-fixed.png"},
+        {"id": "sponsorshipstakeovers-bg-scrolling", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-scrolling.png"},
         {"id": "sponsorships-bg-bl", "src": "assets/images/splashpages/sponsorships-bg-bl.png"},
         {"id": "sponsorships-bg-tr", "src": "assets/images/splashpages/sponsorships-bg-tr.png"},
         {"id": "sponsorships", "src": "assets/images/splashpages/sponsorships.png"}

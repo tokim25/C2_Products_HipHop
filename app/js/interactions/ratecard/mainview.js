@@ -219,8 +219,13 @@ define(["marionette", "ui/popup", "text!templates/interactions/ratecard/mainview
                     tl.add(TweenMax.to(this.ui.questionBox, 0.5, {rotationX: '+=180deg', autoAlpha: 1.0}))
                         .add(TweenMax.staggerTo('.ratecard-answer', 1.0, {delay: 0.3, autoAlpha: 1.0}, 0.4));
 
-                    var yPos = this.ui.spreadsheetFixed.height();
-                    this.ui.spreadsheetScrolling.parent().css('top', yPos);
+                    var yPos = this.ui.spreadsheetFixed.height(),
+                        $highlights = this.ui.spreadsheetScrolling.parent().find('.spreadsheet-highlights'),
+                        highlightsY = $highlights.position().top;
+
+                    //this.ui.spreadsheetScrolling.parent().css('top', yPos);
+                    this.ui.spreadsheetScrolling.css('top', yPos);
+                    $highlights.css('top', highlightsY + yPos);
 
                     this.resetZoom();
                 }.bind(this), 100);
@@ -311,9 +316,10 @@ define(["marionette", "ui/popup", "text!templates/interactions/ratecard/mainview
             setZoom: function (zoom, duration) {
                 this.currentZoom = zoom;
                 TweenMax.to(this.ui.zoomBox.children(), duration, {scale: zoom, transformOrigin:"left top"});
-                var yPos = this.ui.spreadsheetFixed.parent().height() * zoom,
-                    scrollHeight = (this.ui.spreadsheetContainer.height() - yPos) / zoom;
-                TweenMax.to(this.ui.spreadsheetScrolling.parent(), duration, {'top': yPos, 'height': scrollHeight});
+                var yPos = this.ui.spreadsheetFixed.height() * zoom,
+                    scrollHeight = (this.ui.spreadsheetContainer.height()) / zoom;
+                //TweenMax.to(this.ui.spreadsheetScrolling.parent(), duration, {'top': yPos, 'height': scrollHeight});
+                TweenMax.to(this.ui.spreadsheetScrolling.parent(), duration, {'top': 0, 'height': scrollHeight});
 
                 this.ui.zoomPercent.html(Math.round(this.currentZoom * 100) + '%')
             },

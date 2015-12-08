@@ -2,11 +2,11 @@
     "name": "Audience Segments",
 
     "assetManifest": [
-        {"id": "amplifiedmatrix-bg-fixed", "src": "assets/images/ratecard/audiencesegments-bg-fixed.png"},
-        {"id": "amplifiedmatrix-bg-scrolling", "src": "assets/images/ratecard/audiencesegments-bg-scrolling.png"},
-        {"id": "amplifiedmatrix-bg-bl", "src": "assets/images/splashpages/amplifiedmatrix-bg-bl.png"},
-        {"id": "amplifiedmatrix3-bg-tr", "src": "assets/images/splashpages/amplifiedmatrix-bg-tr.png"},
-        {"id": "amplifiedmatrix", "src": "assets/images/splashpages/amplifiedmatrix.png"}
+        {"id": "audiencesegments-bg-fixed", "src": "assets/images/ratecard/audiencesegments-bg-fixed.png"},
+        {"id": "audiencesegments-bg-scrolling", "src": "assets/images/ratecard/audiencesegments-bg-scrolling.png"},
+        {"id": "audiencesegments-bg-bl", "src": "assets/images/splashpages/audiencesegments-bg-bl.png"},
+        {"id": "audiencesegments3-bg-tr", "src": "assets/images/splashpages/audiencesegments-bg-tr.png"},
+        {"id": "audiencesegments", "src": "assets/images/splashpages/audiencesegments.png"}
     ],
 
     "colors": {
