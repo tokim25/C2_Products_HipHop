@@ -1,0 +1,14 @@
+{
+    "name": "Preloads",
+    "assetManifest": [
+        {"id": "loop_menu", "src": "assets/sounds/loops/Funkhop-JP_128kbps.mp3"},
+        {"id": "loop_intro", "src": "assets/sounds/loops/More Bank_128kbps.mp3"},
+        {"id": "loop_", "src": "assets/sounds/loops/Old Skool Playa-JP_128kbps.mp3"},
+        {"id": "loop_", "src": "assets/sounds/loops/Prowlin The City-JP_128kbps.mp3"},
+        {"id": "loop_", "src": "assets/sounds/loops/Pyramid Deluxe-JP_128kbps.mp3"},
+        {"id": "loop_", "src": "assets/sounds/loops/Sneaker Headz-JP_128kbps.mp3"},
+        {"id": "loop_", "src": "assets/sounds/loops/Sneaker Headz-JP_128kbps.mp3"},
+        {"id": "loop_", "src": "assets/sounds/loops/Sneaker Headz-JP_128kbps.mp3"}
+    ],
+    "modulename": "preloads"
+}
