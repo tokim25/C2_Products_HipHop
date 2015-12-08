@@ -37,6 +37,11 @@
             "name": "Intro",
             "path": "app/intro/intromodule",
             "url": "data/app/intro.json"
+        },
+        {
+            "name": "Preloads",
+            "path": "app/preloads/preloadmodule",
+            "url": "data/app/preloads.json"
         }
     ],
 
