@@ -1,8 +1,8 @@
 {
     "menu_national": [
         {
-            "name": "Main Module 1",
-            "id": "welcome",
+            "name": "Intro to Products",
+            "id": "101",
             "modules": [
                 {
                     "title": "Intro to Products",
@@ -11,7 +11,14 @@
                     "url": "data/interactions/intro_podcast.json",
                     "status": 0,
                     "points": 10
-                },
+                }
+            ]
+
+        },
+        {
+            "name": "The Rate Card",
+            "id": "102",
+            "modules": [
                 {
                     "title": "Overview",
                     "moduleName": "Overview102",
@@ -71,7 +78,7 @@
 
                 {
                     "title": "Max Creative Policy",
-                    "moduleName": "MaxCreativePolicies",
+                    "moduleName": "MaxCreative",
                     "path": "interactions/ratecard/module",
                     "url": "data/interactions/ratecard_maxcreative.json",
                     "status": 0,
@@ -94,7 +101,14 @@
                     "badge": {"id":"badge5", "name": "The Fly Girl"},
                     "status": 0,
                     "points": 10
-                },
+                }
+            ]
+
+        },
+        {
+            "name": "3rd Party Served Products",
+            "id": "103",
+            "modules": [
                 {
                     "title": "3rd Party Served",
                     "moduleName": "Cassette103",
@@ -103,7 +117,14 @@
                     "badge": {"id":"badge6", "name": "The Swaggest"},
                     "status": 0,
                     "points": 10
-                },
+                }
+            ]
+
+        },
+        {
+            "name": "Audio 2.0",
+            "id": "104",
+            "modules": [
                 {
                     "title": "Audio 2.0 - Overview",
                     "moduleName": "Overview104",
@@ -136,7 +157,14 @@
                     "url": "data/interactions/creativepolicies.json",
                     "status": 0,
                     "points": 10
-                },
+                }
+            ]
+
+        },
+        {
+            "name": "YieldMax Pricing Guide",
+            "id": "105",
+            "modules": [
                 {
                     "title": "Overview - YieldMax Pricing Guidance",
                     "moduleName": "YieldMax105",
