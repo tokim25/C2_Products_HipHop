@@ -1,14 +1,14 @@
 {
     "name": "Preloads",
     "assetManifest": [
-        {"id": "loop_menu", "src": "assets/sounds/loops/Funkhop-JP_128kbps.mp3"},
-        {"id": "loop_intro", "src": "assets/sounds/loops/More Bank_128kbps.mp3"},
-        {"id": "loop_101", "src": "assets/sounds/loops/Old Skool Playa-JP_128kbps.mp3"},
-        {"id": "loop_102", "src": "assets/sounds/loops/Prowlin The City-JP_128kbps.mp3"},
-        {"id": "loop_103", "src": "assets/sounds/loops/Pyramid Deluxe-JP_128kbps.mp3"},
-        {"id": "loop_104", "src": "assets/sounds/loops/Sneaker Headz-JP_128kbps.mp3"},
-        {"id": "loop_105", "src": "assets/sounds/loops/No Equal_128kbps.mp3"},
-        {"id": "loop_106", "src": "assets/sounds/loops/Chilled Out-JP_128kbps.mp3"}
+        {"id": "loop_menu", "src": "assets/sounds/loops/funkhop.mp3"},
+        {"id": "loop_intro", "src": "assets/sounds/loops/morebank.mp3"},
+        {"id": "loop_101", "src": "assets/sounds/loops/oldskoolplaya.mp3"},
+        {"id": "loop_102", "src": "assets/sounds/loops/prowlincity.mp3"},
+        {"id": "loop_103", "src": "assets/sounds/loops/pyramiddeluxe.mp3"},
+        {"id": "loop_104", "src": "assets/sounds/loops/sneakerheadz.mp3"},
+        {"id": "loop_105", "src": "assets/sounds/loops/noequal.mp3"},
+        {"id": "loop_106", "src": "assets/sounds/loops/chilledout.mp3"}
     ],
     "modulename": "preloads"
 }

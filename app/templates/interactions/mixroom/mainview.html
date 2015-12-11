@@ -1,13 +1,31 @@
-<script type="text/template" id="module1-mainview-template">
+<script type="text/template" id="mixingroom-mainview-template">
 
-    <div id="video-view" style="background-color:<%= colors.backgroundColor %>;">
+    <div id="mixroom-view" style="background-color:<%= colors.backgroundColor %>;">
         <div class="bg-texture"></div>
 
         <div class="module-title color-<%= modulename %>"><h1 style="color:<%= colors.highlightColor %>;"><%= name %></h1></div>
 
-        <div class="scrim-background"></div>
+        <div class="mr-container">
+            <div class="mr-mixroom-bg"></div>
+            <div class="mr-record"></div>
+            <div class="mr-record-arm"></div>
 
-        <div class="feedback-container"></div>
+            <% var className = 'mr-products-' + products.length %>
+            <div class="mr-products-container <%= className %>">
+                <% _.each(products, function (product, index) {  %>
+                <div class="mr-product <%= className %>" data-id="<%= product.id %>">
+                    <div class="mr-product-button mr-features"></div>
+                    <div class="mr-done-light mr-features"></div>
+                    <div class="mr-product-button mr-benefits"></div>
+                    <div class="mr-done-light mr-benefits"></div>
+                    <div class="mr-label <%= className %>"><%= product.label %></div>
+                </div>
+                <%  }); %>
+            </div>
+            <div class="info-container"></div>
+        </div>
+
+
 
         <div class="main-button continue-button enabled" data-id="continue">Continue</div>
 

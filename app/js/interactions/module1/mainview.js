@@ -16,13 +16,14 @@ define(["marionette", "ui/popup", "text!templates/interactions/module1/mainview.
         },
 
         events : {
-            'click @ui.myButton': 'onButtonClicked'
+            'click .main-button': 'onButtonClicked'
         },
 
         initialize: function (options) {
             trace('mainview: initialize()');
 
             this.model = options.model;
+            //this.listenTo(this.model, 'model:update', this.onModelUpdate);
 
         },
 
@@ -108,12 +109,17 @@ define(["marionette", "ui/popup", "text!templates/interactions/module1/mainview.
             this.trigger('mainview:activity-start');
         },
 
-        onButtonClicked: function () {
+        onButtonClicked: function (e) {
             var $button = $(e.currentTarget),
                 id = $button.attr('id'),
                 dataID = $button.attr('data-id');
-
-            this.showConclusion();
+            switch (dataID) {
+                case 'continue':
+                    this.showConclusion();
+                    break;
+                default:
+                    break;
+            }
         },
 
         buttonEnable: function ($button, enable) {
@@ -127,6 +133,16 @@ define(["marionette", "ui/popup", "text!templates/interactions/module1/mainview.
             }
         },
 
+        onModelUpdate: function () {
+            /*if (this.model.isComplete()) {
+                this.buttonEnable(this.ui.continueButton, true);
+            }*/
+        },
+
+        constructInteraction: function () {
+
+        },
+
         showText: function (textObj) {
             this.textbox.$el.fadeOut(function () {
                 this.textbox.setText(textObj);
@@ -136,13 +152,6 @@ define(["marionette", "ui/popup", "text!templates/interactions/module1/mainview.
 
         hideText: function () {
             this.textbox.$el.fadeOut()
-        },
-
-        showPopup: function () {
-            this.popup.$el.show();
-            setTimeout(function () {
-                this.popup.setText({header:'New Header...', body:'Lorem ipsum bacon...'})
-            }.bind(this), 4000)
         },
 
         showConclusion: function () {
@@ -155,7 +164,7 @@ define(["marionette", "ui/popup", "text!templates/interactions/module1/mainview.
         },
 
         onDestroy: function () {
-            this.stopVU();
+            //
         }
     });
 

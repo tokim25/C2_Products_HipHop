@@ -1,34 +1,35 @@
 #cassette-view {
   @extend %view;
+  .info-container .popup-view {
+    @include vertical-align();
+    margin-top: 20px;
+
+    & h1 {
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+    & h2 {
+      margin-bottom: 20px;
+      font-family: $font-work;
+      font-weight: 700;
+    }
+
+    & ul, ol {
+      margin-left: 15px;
+    }
+
+    & li {
+      margin-bottom: 5px;
+      line-height: 130%;
+    }
+
+    & a {
+      color: white;
+    }
+  }
 }
 
-.info-container .popup-view {
-  @include vertical-align();
-  margin-top: 20px;
 
-  & h1 {
-    margin-bottom: 20px;
-    letter-spacing: 2px;
-  }
-  & h2 {
-    margin-bottom: 20px;
-    font-family: $font-work;
-    font-weight: 700;
-  }
-
-  & ul, ol {
-    margin-left: 15px;
-  }
-
-  & li {
-    margin-bottom: 5px;
-    line-height: 130%;
-  }
-
-  & a {
-    color: white;
-  }
-}
 
 .cassette-bg-elements {
   @extend %view;

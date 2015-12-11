@@ -191,6 +191,53 @@
                 }
             ]
 
+        },
+        {
+            "name": "Core Ad Products",
+            "id": "106",
+            "modules": [
+                {
+                    "title": "Audio Mixing Room",
+                    "moduleName": "CoreAudio",
+                    "path": "interactions/mixroom/module",
+                    "url": "data/interactions/core_audio.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Display Mixing Room",
+                    "moduleName": "CoreDisplay",
+                    "path": "interactions/mixroom/module",
+                    "url": "data/interactions/core_display.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Video Mixing Room",
+                    "moduleName": "CoreVideo",
+                    "path": "interactions/mixroom/module",
+                    "url": "data/interactions/core_video.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Brand Stations Mixing Room",
+                    "moduleName": "CoreBrandStations",
+                    "path": "interactions/mixroom/module",
+                    "url": "data/interactions/core_brandstations.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Sponsorship Mixing Room",
+                    "moduleName": "CoreSponsorship",
+                    "path": "interactions/mixroom/module",
+                    "url": "data/interactions/core_sponsorship.json",
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
         }
 
     ],

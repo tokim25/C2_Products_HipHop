@@ -14,7 +14,7 @@
 .popup-view {
   & h1 {
     font-family: $font-h1;
-    font-size: 2.8em;
+    font-size: 2.4em;
   }
 
   & p, li {
@@ -90,7 +90,9 @@
   & h1 {
     color: #663366;
     //text-align: center;
-    font-size: 3.2em;
+    font-size: 2.8em;
+    //font-family: $font-graffiti;
+
   }
 
   & p, li {
@@ -148,7 +150,7 @@
   & h1 {
     color: #663366;
     //text-align: center;
-    font-size: 3.2em;
+    font-size: 3.0em;
   }
 
 }

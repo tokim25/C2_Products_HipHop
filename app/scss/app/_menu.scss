@@ -11,7 +11,7 @@
   position: absolute;
   width: 100vw;
   max-width: $max-width;
-  height: 4900px;
+  height: 5838px;
   //overflow: hidden;
 }
 
@@ -22,12 +22,56 @@
 
 }
 
-.menu-dev-container {
+#menu-dev-container0 {
   position: absolute;
   width: 350px;
-  top: 2070px;
+  top: 1120px;
+  left: 50%;
+  margin-left: -260px;
+}
+
+#menu-dev-container1 {
+  position: absolute;
+  width: 400px;
+  top: 2050px;
   left: 50%;
   margin-left: 210px;
+}
+
+#menu-dev-container2 {
+  position: absolute;
+  width: 350px;
+  top: 2635px;
+  left: 50%;
+  margin-left: -580px;
+  @include rotate(-8deg);
+}
+
+#menu-dev-container3 {
+  position: absolute;
+  width: 400px;
+  top: 3452px;
+  left: 50%;
+  margin-left: -320px;
+  @include rotate(4deg);
+}
+
+#menu-dev-container4 {
+  position: absolute;
+  width: 400px;
+  top: 4120px;
+  left: 50%;
+  margin-left: 115px;
+  @include rotate(-4deg);
+}
+
+#menu-dev-container5 {
+  position: absolute;
+  width: 400px;
+  top: 4672px;
+  left: 50%;
+  margin-left: -610px;
+  @include rotate(-5deg);
 }
 
 .menu-button {
@@ -35,7 +79,7 @@
   padding-left: 30px;
   position: relative;
   cursor: pointer;
-  margin-bottom: 15px;
+  margin-bottom: 12px;
 
   & p:hover {
     margin-left: 5px;

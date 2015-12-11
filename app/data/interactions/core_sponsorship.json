@@ -1,0 +1,66 @@
+{
+    "name": "Sponsorship Mixing Room",
+
+    "assetManifest": [
+        {"id": "coresponsorship-bg-bl", "src": "assets/images/splashpages/coresponsorship-bg-bl.png"},
+        {"id": "coresponsorship-bg-tr", "src": "assets/images/splashpages/coresponsorship-bg-tr.png"},
+        {"id": "coresponsorship", "src": "assets/images/splashpages/coresponsorship.png"},
+        {"id": "mixer-bg", "src": "assets/images/core/mixer-bg.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record-arm.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#28617e",
+        "highlightColor": "#ffff66",
+        "accentColor": "#d97cd2"
+    },
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": ["<p>Body text...</p>"]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Body text..</p>"]
+        }
+    },
+
+    "products": [
+        {
+            "id": "one",
+            "label": "Pandora One Sponsorship",
+            "specs": {
+                "features": "<ul><li>Available on Web, Mobile and Tablet</li><li>Campaigns can last up to one month</li><li>Trials are for 7 days</li><li>Traffic-Driving Display Banners, or companion banners to audio or video ads</li><li>Web Post-Trial Banner</li><li>Web Backup Display Banner, if maximum trials are reached</li><li>Optional 15 or 30 second Pandora One Trial Video </li><li>Optional skin on Web only with clickable logo</li><li>In-Station Display Banner</li><li>In-Station Audio</li></ul> ",
+                "benefits": "<ul><li>Listeners receive an ad-free Pandora experience, thanks to the trial sponsor</li><li>Advertisers receive 100 percent share of voice during trial period. </li><li>Includes sponsor branding while listeners enjoy the Pandora One experience</li><li>Advertisers can welcome listeners to the Pandora One trial offer with a video message </li></ul> "
+            }
+        },
+        {
+            "id": "genre",
+            "label": "Genre Sponsorship",
+            "specs": {
+                "features": "<ul><li>Traffic-Driver Banner, Station Listening Banner, Station Listening Audio and optional skin for Web</li><li>In-Station Audio, Display or Video</li></ul> ",
+                "benefits": "<ul><li>Aligns with marketing initiatives that are strongly related to the mood-based environments</li><li>Advertisers reach audiences that are already cultivated and highly engaged without building one themselves</li><li>Brands can “rent” proven listening experiences without creating their own</li><li>Advertiser has 100 percent share of voice with \"limited interruption\"</li><li>Time spent listening is on average four times of brand stations due to a highly engaged audience</li></ul> "
+            }
+        },
+        {
+            "id": "seasonal",
+            "label": "Seasonal Sponsorship",
+            "title": "Seasonal Genre Sponsorship",
+            "specs": {
+                "features": "<ul><li>Seasonal Genres include Thanksgiving, Holiday Comedy, Latin Holiday, and End of Year</li><li>Traffic-Driver Banner, Station Listening Banner, Station Listening Audio and optional skin for Web</li><li>In-Station Audio, Display and Logo</li></ul> ",
+                "benefits": "<ul><li>Aligns with marketing initiatives that are strongly related to the seasonal listening  </li><li>Advertisers reach audiences that are already cultivated and highly engaged without building one themselves </li><li>Brands can “rent” proven listening experiences without creating their own</li><li>Advertiser has 100 percent share of voice with \"limited interruption\"</li><li>Time spent listening is on average four times of brand stations due to a highly engaged audience </li></ul> "
+            }
+        },
+        {
+            "id": "sponsored",
+            "label": "Sponsored Listening",
+            "specs": {
+                "features": "<ul><li>Cost-Per-Engagement product</li><li>Mobile Display Banner to trigger sponsored listening</li><li>Activity delivered to listener as a video or interactive rich media </li><li>Advertiser rewards listeners with one hour of uninterrupted listening</li><li>Persistent status bar with a call-to-action throughout the hour of uninterrupted listening</li><li>First audio impression and companion display banner after the listener's reward</li></ul> ",
+                "benefits": "<ul><li>Advertisers only pay when listeners engage with your ads for at least 15 seconds </li><li>Listeners must engage with the advertiser's ad for at least 15 seconds</li><li>Perfect for advertisers who have video completion as a key performance indicator</li><li>Perfect for brands seeking non-standard ways to engage Pandora listeners, particularly millennials </li><li>Capture listener attention with 15 seconds of engagement through a video or interactive display unit</li><li>Clients get 100 percent share of voice during the 60 minutes of uninterrupted listening </li></ul> "
+            }
+        }
+
+    ]
+}

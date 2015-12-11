@@ -32,7 +32,17 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
 
         reinitialize: function() {
             // set initial values here
+            this.numCompleted = 0;
+            this.numTotal = 0;
         },
+
+        isComplete: function () {
+              return this.numCompleted >= this.numTotal;
+        },
+
+        setItem: function (id) {
+            this.trigger('model:update')
+        }
 
 
     });

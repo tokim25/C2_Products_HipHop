@@ -32,15 +32,23 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
 
         reinitialize: function() {
             // set initial values here
+            this.products = new Backbone.Collection(this.get('products'));
+            this.currentProduct = {};
+            this.completed = {};
             this.numCompleted = 0;
-            this.numTotal = 0;
+            this.numTotal = this.products.length * 2;
         },
 
         isComplete: function () {
               return this.numCompleted >= this.numTotal;
         },
 
-        setItem: function (id) {
+        setItem: function (id, type) {
+            this.currentProduct = this.products.get(id);
+            if(this.completed[id + '_' + type] == undefined) {
+                this.numCompleted = this.numCompleted + 1;
+                this.completed[id + '_' + type] = true;
+            }
             this.trigger('model:update')
         }
 

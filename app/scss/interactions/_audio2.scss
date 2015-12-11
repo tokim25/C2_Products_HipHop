@@ -49,8 +49,9 @@
     }
 
     & .audio2-ad-slot-label {
-      font-family: $font-graffiti;
-      font-size: 1.6em;
+      font-family: $font-h1;
+      text-transform: uppercase;
+      font-size: 1.4em;
       color: white;
       width: 110px;
       text-align: center;
@@ -82,7 +83,8 @@
       text-align: center;
       bottom: 0px;
       font-family: $font-h1;
-      font-size: 2em;
+      font-size: 1.6em;
+      text-transform: uppercase;
       width: 200px;
     }
 
@@ -99,7 +101,7 @@
       text-align: center;
       bottom: -25px;
       font-family: $font-h1;
-      font-size: 2.4em;
+      font-size: 2.0em;
       color: #ff6;
       width: 200px;
     }

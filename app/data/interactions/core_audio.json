@@ -1,0 +1,65 @@
+{
+    "name": "Audio Mixing Room",
+
+    "assetManifest": [
+        {"id": "coreaudio-bg-bl", "src": "assets/images/splashpages/coreaudio-bg-bl.png"},
+        {"id": "coreaudio-bg-tr", "src": "assets/images/splashpages/coreaudio-bg-tr.png"},
+        {"id": "coreaudio", "src": "assets/images/splashpages/coreaudio.png"},
+        {"id": "mixer-bg", "src": "assets/images/core/mixer-bg.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record-arm.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#600f51",
+        "highlightColor": "#ffff66",
+        "accentColor": "#d97cd2"
+    },
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": ["<p>Body text...</p>"]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Body text..</p>"]
+        }
+    },
+
+    "products": [
+        {
+            "id": "platform",
+            "label": "Platform Specific",
+            "specs": {
+                "features": "<ul><li>15 or 30 second audio spot</li><li>Guaranteed companion tile</li><li>Guaranteed companion banner</li><li>Optional companion skin on Web only</li></ul> ",
+                "benefits": "<ul><li>Cuts through the clutter to engage listeners</li><li>Serves during brief commercial interruptions — one or two spots max</li><li>Accompanied by a clickable visual ad on Web, mobile or tablet</li><li>Various targeting options allow for reach to specific audiences</li></ul> "
+            }
+        },
+        {
+            "id": "home",
+            "label": "Connected Home",
+            "specs": {
+                "features": "<ul><li>15 or 30 second audio spot</li><li>Companion tile on most devices (not clickable)</li></ul>",
+                "benefits": "<ul><li>Connects with family members in a variety of household activities</li><li>Allows brands to integrate into a consumer's connected life at home</li><li>Reaches across more than 1,000 of Pandora's connected devices</li><li>Pandora use on home devices leans 58 percent male, and almost 70 percent are 35  and older.</li></ul> "
+            }
+        },
+        {
+            "id": "car",
+            "label": "Connected<br>Car",
+            "title": "Connected Car",
+            "specs": {
+                "features": "<ul><li>15 or 30 second audio spot</li><li>No companion tile or companion banner</li></ul>",
+                "benefits": "<ul><li>Pairs the personalization of Pandora with the power of in-car audio</li><li>Perfect for large brand advertisers with \"on-the-go\" messaging strategies</li><li>Available in more than 150 car models and 270 aftermarket devices</li></ul>"
+            }
+        },
+        {
+            "id": "everywhere",
+            "label": "Audio Everywhere",
+            "specs": {
+                "features": "<ul><li>15 or 30 second audio spot</li><li>Non-guaranteed companion tile</li><li>Non-guaranteed companion banner</li></ul> ",
+                "benefits": "<ul><li>Perfect radio solution that delivers mass reach at efficient rates</li><li>Easiest way to reach all Pandora's platforms — Web, mobile, tablet, Connected Home and Connected Car.</li></ul>"
+            }
+        }
+    ]
+}

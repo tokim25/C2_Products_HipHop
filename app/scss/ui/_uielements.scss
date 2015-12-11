@@ -25,17 +25,18 @@
 .module-title {
   @include horizontal-align();
 
-  width: 402px;
-  height: 253px;
+  width: 600px;
+  height: 40px;
   top: 2%;
   @extend %unselectable;
   & h1 {
     text-align: center;
-    font-size: 3.4em;
+    font-size: 3.0em;
     margin: 3px 0px;
     text-shadow: 1px 1px 0px rgba(0,0,0,0.3);
+    text-transform: uppercase;
   }
-  &::before {
+  /*&::before {
     position: absolute;
     background: url(../assets/images/ui/title-splatter-bg.png) no-repeat center center;
     background-size: contain;
@@ -45,14 +46,20 @@
     //left: -15px;
     z-index: -1;
     content: '';
-  }
+  }*/
 
 
 }
 
+// 101
 
+.color-intropodcast::before  {
+  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+  filter: saturate(58%) brightness(98%) hue-rotate(304deg);
 
-// RATE CARD
+}
+
+// 102 - RATE CARD
 
 .color-overview102::before  {
   -webkit-filter: saturate(126%) brightness(64%) hue-rotate(223deg);
@@ -109,11 +116,7 @@
 }
 // end RATE CARD
 
-.color-intropodcast::before  {
-  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
-  filter: saturate(58%) brightness(98%) hue-rotate(304deg);
-
-}
+// 103
 
 .color-cassette103::before  {
   -webkit-filter: hue-rotate(300deg) brightness(100%) saturate(150%);
@@ -173,6 +176,32 @@
 
 }
 
+// 106
+
+.color-coreaudio::before  {
+  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+  filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+}
+
+.color-coredisplay::before  {
+  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+  filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+}
+
+.color-corevideo::before  {
+  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+  filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+}
+
+.color-corebrandstations::before  {
+  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+  filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+}
+
+.color-coresponsorship::before  {
+  -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+  filter: saturate(58%) brightness(98%) hue-rotate(304deg);
+}
 
 .unselectable {
   @extend %unselectable;

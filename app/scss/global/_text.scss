@@ -1,5 +1,6 @@
 @import url(https://fonts.googleapis.com/css?family=Work+Sans:400,900,700);
 @import url(https://fonts.googleapis.com/css?family=Nova+Square|Codystar);
+@import url(https://fonts.googleapis.com/css?family=Rammetto+One);
 
 @font-face {
   font-family: 'bebas_neuebold';
@@ -11,7 +12,6 @@
   url('../assets/fonts/bebasneue_bold-webfont.svg#bebas_neuebold') format('svg');
   font-weight: normal;
   font-style: normal;
-
 }
 
 @font-face {
@@ -94,7 +94,7 @@ ol li {
 
 li {
   list-style: disc outside;
-
+  line-height:120%;
   font-family: inherit;
   margin-left: 1em;
   //text-indent: -1em;

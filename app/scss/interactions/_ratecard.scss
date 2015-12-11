@@ -224,7 +224,8 @@
     left: 125px;
     top: 60px;
     & .ratecard-q {
-      margin-left: -15px;
+      margin-left: -40px;
+      margin-top: 10px;
       color: white;
       font-family: $font-h1;
       font-size: 3.8em;
@@ -253,7 +254,8 @@
   & .ratecard-answer-letter {
     color: white;
     font-family: $font-h1;
-    font-size: 2.8em;
+    font-size: 2.2em;
+    margin-top: 1px;
     position: absolute;
   }
 
@@ -318,6 +320,6 @@
     font-weight: 400;
     font-size: 1.8em;
     line-height: 110%;
-    margin-left: 25px;
+    margin-left: 35px;
   }
 }

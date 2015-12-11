@@ -2,7 +2,7 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(['backbone', 'marionette', 'app/vent', 'app/app', 'interactions/module1/model', 'interactions/module1/mainview'], function(Backbone, Marionette, vent, app, Model, MainView){
+define(['backbone', 'marionette', 'app/vent', 'app/app', 'interactions/mixroom/model', 'interactions/mixroom/mainview'], function(Backbone, Marionette, vent, app, Model, MainView){
 
     var Module = Marionette.Object.extend({
 
