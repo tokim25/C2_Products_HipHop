@@ -124,6 +124,16 @@
 
 }
 
+.splash-title-bg {
+  @include horizontal-align();
+  background: url(../assets/images/ui/splashtitle-splatter-bg.png) no-repeat center center;
+  background-size: contain;
+  width: 500px;
+  height: 400px;
+  content: '';
+  mix-blend-mode: overlay;
+}
+
 .splash-image-container {
   @include horizontal-align();
   position: relative;
@@ -131,14 +141,15 @@
   width: 500px;
   height: 400px;
 
-  &::before {
+  /*&::before {
     position: absolute;
     background: url(../assets/images/ui/splashtitle-splatter-bg.png) no-repeat center center;
     background-size: contain;
     width: 500px;
     height: 400px;
     content: '';
-  }
+    mix-blend-mode: overlay;
+  }*/
 
   & .splash-title {
     @include horizontal-align;

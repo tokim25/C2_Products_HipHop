@@ -53,7 +53,7 @@
 
 // 101
 
-.color-intropodcast::before  {
+/*.color-intropodcast::before  {
   -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
   filter: saturate(58%) brightness(98%) hue-rotate(304deg);
 
@@ -201,7 +201,7 @@
 .color-coresponsorship::before  {
   -webkit-filter: saturate(58%) brightness(98%) hue-rotate(304deg);
   filter: saturate(58%) brightness(98%) hue-rotate(304deg);
-}
+}*/
 
 .unselectable {
   @extend %unselectable;
