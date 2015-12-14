@@ -114,8 +114,11 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/mixro
             this.splash.$el.fadeOut();
             this.trigger('mainview:activity-start');
 
-            TweenMax.to(this.ui.recordArm, 2.0, {delay: 1.0, rotation: '18deg', transformOrigin: '91px 103px', ease:Power1.easeOut});
-            TweenMax.to(this.ui.record, 3.0, {delay: 2.0, rotation: '360deg', repeat: -1, ease: Linear.easeNone});
+            TweenMax.to(this.ui.recordArm, 1.5, {delay: 0.5, rotation: '18deg', transformOrigin: '91px 103px', ease:Power1.easeOut});
+            TweenMax.to(this.ui.record, 3.0, {delay: 1.0, rotation: '360deg', repeat: -1, ease: Linear.easeNone});
+            setTimeout(function () {
+                vent.trigger('play_sfx', 'vinyl_scratch');
+            }.bind(this), 500);
 
         },
 

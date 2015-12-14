@@ -32,11 +32,15 @@
   }
   & .mr-record {
     position: absolute;
+    display: block;
     width: 550px;
     height: 550px;
     left: 38px;
     top: 88px;
-    background: url(../assets/images/core/record.png) no-repeat;
+    /*&.audio {
+      background: url(../assets/images/core/record.png) no-repeat;
+    }*/
+
   }
 
 

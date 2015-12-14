@@ -7,7 +7,7 @@
         {"id": "coredisplay", "src": "assets/images/splashpages/coredisplay.png"},
         {"id": "mixer-bg", "src": "assets/images/core/mixer-bg.png"},
         {"id": "mr-record-arm", "src": "assets/images/core/record-arm.png"},
-        {"id": "mr-record-arm", "src": "assets/images/core/record.png"}
+        {"id": "mr-record-arm", "src": "assets/images/core/record_display.png"}
     ],
 
     "colors": {
@@ -26,6 +26,8 @@
             "body": ["<p>Body text..</p>"]
         }
     },
+
+    "platform": "display",
 
     "products": [
         {

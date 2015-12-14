@@ -7,7 +7,7 @@
         {"id": "coresponsorship", "src": "assets/images/splashpages/coresponsorship.png"},
         {"id": "mixer-bg", "src": "assets/images/core/mixer-bg.png"},
         {"id": "mr-record-arm", "src": "assets/images/core/record-arm.png"},
-        {"id": "mr-record-arm", "src": "assets/images/core/record.png"}
+        {"id": "mr-record-arm", "src": "assets/images/core/record_sponsorship.png"}
     ],
 
     "colors": {
@@ -26,6 +26,8 @@
             "body": ["<p>Body text..</p>"]
         }
     },
+
+    "platform": "sponsorship",
 
     "products": [
         {

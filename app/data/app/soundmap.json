@@ -13,7 +13,8 @@
         {"id": "dragdrop", "src": "assets/sounds/sfx/sfx_dragDropped.mp3"},
         {"id": "eject", "src": "assets/sounds/sfx/eject.mp3"},
         {"id": "bleep", "src": "assets/sounds/sfx/bleep.mp3"},
-        {"id": "dial_turn", "src": "assets/sounds/sfx/dial_turn.mp3"}
+        {"id": "dial_turn", "src": "assets/sounds/sfx/dial_turn.mp3"},
+        {"id": "vinyl_scratch", "src": "assets/sounds/sfx/vinyl_scratch.mp3"}
     ],
 
     "soundmap": {
@@ -33,7 +34,8 @@
         "redio_bleep": {"id": "bleep", "src": "assets/sounds/sfx/bleep.mp3"},
         "radio_click": {"id": "radio_click", "src": "assets/sounds/sfx/radio_click.mp3"},
         "dial_turn": {"id": "dial_turn", "src": "assets/sounds/sfx/dial_turn.mp3"},
-        "cassette_click": {"id": "fader3", "src": "assets/sounds/sfx/fader3.mp3"}
+        "cassette_click": {"id": "fader3", "src": "assets/sounds/sfx/fader3.mp3"},
+        "vinyl_scratch": {"id": "vinyl_scratch", "src": "assets/sounds/sfx/vinyl_scratch.mp3"}
 
     },
 

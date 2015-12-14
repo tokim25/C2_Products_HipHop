@@ -7,7 +7,7 @@
         {"id": "corevideo", "src": "assets/images/splashpages/corevideo.png"},
         {"id": "mixer-bg", "src": "assets/images/core/mixer-bg.png"},
         {"id": "mr-record-arm", "src": "assets/images/core/record-arm.png"},
-        {"id": "mr-record-arm", "src": "assets/images/core/record.png"}
+        {"id": "mr-record-arm", "src": "assets/images/core/record_video.png"}
     ],
 
     "colors": {
@@ -26,6 +26,8 @@
             "body": ["<p>Body text..</p>"]
         }
     },
+
+    "platform": "video",
 
     "products": [
         {

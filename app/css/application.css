@@ -2792,11 +2792,14 @@ body {
     background: url(../assets/images/core/record-arm.png) no-repeat; }
   .mr-container .mr-record {
     position: absolute;
+    display: block;
     width: 550px;
     height: 550px;
     left: 38px;
     top: 88px;
-    background: url(../assets/images/core/record.png) no-repeat; }
+    /*&.audio {
+      background: url(../assets/images/core/record.png) no-repeat;
+    }*/ }
   .mr-container .popup-view {
     position: absolute;
     top: 85px;
