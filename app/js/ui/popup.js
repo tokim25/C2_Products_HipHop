@@ -3,7 +3,7 @@
  */
 
 
-define( ["marionette", "text!templates/ui/popup.html"], function (Marionette, text) {
+define( ["marionette", "app/vent", "text!templates/ui/popup.html"], function (Marionette, vent, text) {
     return Marionette.ItemView.extend({
 
         template : text,
@@ -123,6 +123,8 @@ define( ["marionette", "text!templates/ui/popup.html"], function (Marionette, te
             if(id === 'close') {
                 this.$el.hide();
             }
+
+            vent.trigger('play_sfx', 'button_click');
 
             trace('popupview: onButtonClicked', 4);
         },

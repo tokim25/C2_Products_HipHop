@@ -2,7 +2,7 @@
  * Created by jhoffsis on 9/21/15.
  */
 
-define( ["marionette"], function (Marionette) {
+define( ["marionette", "app/vent"], function (Marionette, vent) {
     return Marionette.ItemView.extend({
 
         ui: {
@@ -60,6 +60,8 @@ define( ["marionette"], function (Marionette) {
             TweenMax.to(this.ui.textbox, 0.5, {autoAlpha: 1.0});
 
             $content.html('<h1>' + item.header + '</h1>' + item.body);
+
+            vent.trigger('play_sfx', 'cassette_click');
 
         },
 

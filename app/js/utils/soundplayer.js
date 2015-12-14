@@ -120,6 +120,7 @@ define(['backbone', 'tweenmax'], function (Backbone, TweenMax) {
             TweenMax.to(this.loop, 0.3, {volume: this.loop_damp})
             //this.loop.setVolume(this.loop_damp);
         },
+
         undampenLoop: function () {
             trace('soundPlayer.undampenLoop()');
             if(!this.loop){

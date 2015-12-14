@@ -89,7 +89,7 @@
                     "moduleName": "AddedValuePolicy",
                     "path": "interactions/ratecard/module",
                     "url": "data/interactions/ratecard_addedvaluepolicy.json",
-                    "badge": {"id":"badge1", "name": "The Freestyler"},
+                    "badge": {"id":"badge1", "name": "The Yeezy"},
                     "status": 0,
                     "points": 10
                 },
@@ -98,7 +98,7 @@
                     "moduleName": "GoFish",
                     "path": "interactions/quiz_gofish/module",
                     "url": "data/interactions/qz_gofish.json",
-                    "badge": {"id":"badge5", "name": "The Fly Girl"},
+                    "badge": {"id":"badge2", "name": "The Concorde"},
                     "status": 0,
                     "points": 10
                 }
@@ -114,7 +114,7 @@
                     "moduleName": "Cassette103",
                     "path": "interactions/cassette/module",
                     "url": "data/interactions/cassette.json",
-                    "badge": {"id":"badge6", "name": "The Swaggest"},
+                    "badge": {"id":"badge3", "name": "The Air Yeezy"},
                     "status": 0,
                     "points": 10
                 }
@@ -155,6 +155,7 @@
                     "moduleName": "CreativePolicies",
                     "path": "interactions/creativepolicies/module",
                     "url": "data/interactions/creativepolicies.json",
+                    "badge": {"id":"badge4", "name": "The Jordan I"},
                     "status": 0,
                     "points": 10
                 }
@@ -178,6 +179,7 @@
                     "moduleName": "YieldMax",
                     "path": "interactions/ratecard/module",
                     "url": "data/interactions/ratecard_yieldmax.json",
+                    "badge": {"id":"badge5", "name": "The Jordan IV"},
                     "status": 0,
                     "points": 10
                 },
@@ -233,6 +235,7 @@
                     "moduleName": "CoreSponsorship",
                     "path": "interactions/mixroom/module",
                     "url": "data/interactions/core_sponsorship.json",
+                    "badge": {"id":"badge6", "name": "The Adidas Wings"},
                     "status": 0,
                     "points": 10
                 }

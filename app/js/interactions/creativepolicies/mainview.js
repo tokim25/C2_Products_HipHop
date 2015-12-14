@@ -2,7 +2,7 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/mainview.html", "text!templates/ui/popup_feedback.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], function (Marionette, Popup, text, popuptext, splashtext, conclusiontext) {
+define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/creativepolicies/mainview.html", "text!templates/ui/popup_feedback.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], function (Marionette, vent, Popup, text, popuptext, splashtext, conclusiontext) {
     return Marionette.ItemView.extend({
 
         template : text,
@@ -129,6 +129,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/
                 id = $button.attr('id'),
                 dataID = $button.attr('data-id');
 
+            vent.trigger('play_sfx', 'button_click');
+
             this.showConclusion();
         },
 
@@ -156,7 +158,12 @@ define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/
 
             this.$selectedButton = $button;
 
-            this.soundPlayer.playSound(audioID);
+            vent.trigger('play_sfx', 'radio_click');
+            setTimeout(function () {
+                this.soundPlayer.playSound(audioID);
+            }.bind(this), 200)
+
+
         },
 
         onSubmitButtonClicked: function () {
@@ -167,6 +174,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/
             feedbackObj.body = '<p>' + feedbackObj.body + '</p>';
 
             this.model.updateChoice(dataID);
+
+            vent.trigger('play_sfx', 'radio_click');
 
             this.showFeedback(feedbackObj, 0.2);
 
@@ -188,6 +197,9 @@ define(["marionette", "ui/popup", "text!templates/interactions/creativepolicies/
             TweenMax.set($popup, {scale: 0.7})
             TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 1.0, scale: 1.0, ease: Back.easeOut});
 
+            setTimeout(function () {
+                vent.trigger('play_sfx', 'popup');
+            }.bind(this), delay*1000);
 
             //TODO: size the scrim to $win dimensions, or include onresize method
             this.ui.scrim.fadeIn(300);

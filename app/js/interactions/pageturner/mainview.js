@@ -2,7 +2,7 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(["marionette", "text!templates/interactions/pageturner/mainview.html", "ui/pageturner_textbox"], function (Marionette, text, TextBox) {
+define(["marionette", "app/vent", "text!templates/interactions/pageturner/mainview.html", "ui/pageturner_textbox"], function (Marionette, vent, text, TextBox) {
     return Marionette.ItemView.extend({
 
         template: text,
@@ -53,6 +53,8 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
             this.tweenOffset = .5;
             this.scrollDirection = 1;
             this.scrollEnabled = false;
+            this.loopPlaying = true;
+            this.intervalID;
         },
 
         onRender: function () {
@@ -241,6 +243,13 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
 
             this.lastScrollTop = 0;
             this.ui.prevButton.addClass('disabled');
+
+            //this is so app will fade background loop after 5 seconds
+            this.intervalID = setInterval(function () {
+                clearInterval(this.intervalID);
+                this.loopPlaying = false;
+                this.trigger('mainview:activity-start');
+            }.bind(this), 5000);
         },
 
 
@@ -486,11 +495,13 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
         onNextButtonClicked: function () {
             this.scrollDirection = 1;
             this.prerenderScene(this.index + 1);
+            vent.trigger('play_sfx', 'pageturnerbutton_click');
         },
 
         onPrevButtonClicked: function () {
             this.scrollDirection = -1;
             this.prerenderScene(this.index - 1);
+            vent.trigger('play_sfx', 'pageturnerbutton_click');
         },
 
         bodyScroll: function () {
@@ -529,6 +540,11 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
             this.disableScroll();
 
             this.renderScene('leave');
+
+            if(this.loopPlaying) {
+                clearInterval(this.intervalID);
+                this.trigger('mainview:activity-start');
+            }
         },
 
         buttonEnable: function ($button, enable) {
@@ -579,6 +595,8 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
             if(index == this.scene_ar.length - 1){
                 this.ui.continueButton.fadeIn();
             }
+
+            vent.trigger('play_sfx', 'pageturnerbutton_click');
         },
 
         onRevealItemClicked: function () {
@@ -603,6 +621,8 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
                 case 'continue':
                     this.showConclusion();
             }
+
+            vent.trigger('play_sfx', 'button_click');
         },
 
         showConclusion: function () {
@@ -621,6 +641,8 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
             this.$win.off('scroll', $.proxy(this.bodyScroll, this));
             this.$body.css('overflow', 'visible');
             this.$win.off('resize', $.proxy(this.onResize, this));
+            this.soundPlayer.killCurrentSound();
+            clearInterval(this.intervalID);
         }
     });
 

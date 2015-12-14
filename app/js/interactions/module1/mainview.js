@@ -2,7 +2,7 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(["marionette", "ui/popup", "text!templates/interactions/module1/mainview.html", "text!templates/ui/popup.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], function (Marionette, Popup, text, popuptext, splashtext, conclusiontext) {
+define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/module1/mainview.html", "text!templates/ui/popup.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], function (Marionette, vent, Popup, text, popuptext, splashtext, conclusiontext) {
     return Marionette.ItemView.extend({
 
         template : text,
@@ -120,6 +120,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/module1/mainview.
                 default:
                     break;
             }
+
+            vent.trigger('play_sfx', 'button_click');
         },
 
         buttonEnable: function ($button, enable) {

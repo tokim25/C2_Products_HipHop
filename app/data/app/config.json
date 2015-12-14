@@ -29,6 +29,11 @@
             "url": "data/app/preloads.json"
         },
         {
+            "name": "Soundmap",
+            "path": "app/soundmap/soundmapmodule",
+            "url": "data/app/soundmap.json"
+        },
+        {
             "name": "Menu",
             "path": "app/menu/menumodule-dev",
             "url": "data/app/menu.json"

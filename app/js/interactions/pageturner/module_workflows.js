@@ -46,7 +46,12 @@ define(['backbone',
                     }
                 }
             });
+            this.listenTo(this.view, 'mainview:activity-start', this.onActivityStart);
             this.listenTo(this.view, 'mainview:activity-complete', this.onActivityComplete);
+        },
+
+        onActivityStart: function () {
+            vent.trigger('module:start');
         },
 
         onActivityComplete: function () {

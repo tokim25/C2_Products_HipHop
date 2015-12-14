@@ -2,7 +2,7 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(["marionette", "ui/popup", "text!templates/interactions/cassette/mainview.html", "text!templates/ui/popup_info.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], function (Marionette, Popup, text, popuptext, splashtext, conclusiontext) {
+define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/cassette/mainview.html", "text!templates/ui/popup_info.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], function (Marionette, vent, Popup, text, popuptext, splashtext, conclusiontext) {
     return Marionette.ItemView.extend({
 
         template : text,
@@ -121,6 +121,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/cassette/mainview
                 id = $button.attr('id'),
                 dataID = $button.attr('data-id');
 
+            vent.trigger('play_sfx', 'button_click');
+
             this.showConclusion();
         },
 
@@ -183,7 +185,9 @@ define(["marionette", "ui/popup", "text!templates/interactions/cassette/mainview
             }
 
             this.oldDrag = $drag;
-            this.showText(textObj)
+            this.showText(textObj);
+
+            vent.trigger('play_sfx', 'drag_drop');
 
         },
 
@@ -197,6 +201,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/cassette/mainview
 
             this.ui.cassettePlaying.removeClass().addClass('cassette-playing');
             this.ui.door.addClass('open');
+
+            vent.trigger('play_sfx', 'eject');
         },
 
         constructInteraction: function () {

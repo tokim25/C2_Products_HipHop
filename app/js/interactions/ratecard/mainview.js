@@ -2,8 +2,8 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(["marionette", "ui/popup", "text!templates/interactions/ratecard/mainview.html", "text!templates/ui/popup_feedback.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"],
-    function (Marionette, Popup, text, popuptext, splashtext, conclusiontext) {
+define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratecard/mainview.html", "text!templates/ui/popup_feedback.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"],
+    function (Marionette, vent, Popup, text, popuptext, splashtext, conclusiontext) {
         return Marionette.ItemView.extend({
 
             template: text,
@@ -255,6 +255,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/ratecard/mainview
 
                 this.showFeedback(feedbackObj, 0.2);
 
+                vent.trigger('play_sfx', 'answer_click');
+
                 //TODO: remove the following. Leaving in for now because moved this funcitonality into feedback continue button
 
             },
@@ -275,6 +277,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/ratecard/mainview
                         body: '<p>' + curQuestion.feedback[curChoice.result].body + '</p>'
                     };
 
+                    vent.trigger('play_sfx', 'answer_click');
+
                     this.showFeedback(feedbackObj, 0.2);
                 }
 
@@ -285,6 +289,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/ratecard/mainview
                 var $button = $(e.currentTarget),
                     id = $button.attr('id'),
                     dataID = $button.attr('data-id');
+
+                vent.trigger('play_sfx', 'button_click');
 
                 // Interaction is complete
             },
@@ -306,6 +312,7 @@ define(["marionette", "ui/popup", "text!templates/interactions/ratecard/mainview
                     var $input = this.$('.ratecard-answer-fill-in.enabled').not('.proto-fill-in');
                     $input.val('').focus();
                 }
+
             },
 
             resetZoom: function () {
@@ -363,6 +370,10 @@ define(["marionette", "ui/popup", "text!templates/interactions/ratecard/mainview
 
                 TweenMax.set($popup, {scale: 0.7})
                 TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 1.0, scale: 1.0, ease: Back.easeOut});
+
+                setTimeout(function () {
+                    vent.trigger('play_sfx', 'popup');
+                }.bind(this), delay*1000);
 
                 //TODO: size the scrim to $win dimensions, or include onresize method
                 this.ui.scrim.fadeIn(300);

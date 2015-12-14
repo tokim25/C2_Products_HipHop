@@ -99,7 +99,7 @@
 
   & .cassette-checkmark-container {
     @include horizontal-align;
-    bottom: 70px;
+    bottom: 50px;
     height: 25px;
     width: 255px;
     box-sizing: border-box;
@@ -116,7 +116,7 @@
 
   & .cassette-case-container {
     @include horizontal-align;
-    bottom: 100px;
+    bottom: 80px;
     height: 275px;
     width: 255px;
     border-bottom: 10px solid yellow;

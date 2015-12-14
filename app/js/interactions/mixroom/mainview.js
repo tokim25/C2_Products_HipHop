@@ -2,7 +2,7 @@
  * Created by jhoffsis on 7/13/15.
  */
 
-define(["marionette", "ui/popup", "text!templates/interactions/mixroom/mainview.html", "text!templates/ui/popup_info.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], function (Marionette, Popup, text, popuptext, splashtext, conclusiontext) {
+define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/mixroom/mainview.html", "text!templates/ui/popup_info.html", "text!templates/splashscreens/splash.html", "text!templates/splashscreens/conclusion.html"], function (Marionette, vent, Popup, text, popuptext, splashtext, conclusiontext) {
     return Marionette.ItemView.extend({
 
         template : text,
@@ -130,6 +130,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/mixroom/mainview.
                 default:
                     break;
             }
+
+            vent.trigger('play_sfx', 'button_click');
         },
 
         buttonEnable: function ($button, enable) {
@@ -153,6 +155,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/mixroom/mainview.
             var $button = $(e.currentTarget), $doneLight,
                 dataID = $button.parent().attr('data-id'),
                 type = $button.hasClass('mr-features') ? 'features': 'benefits',
+                numProducts = this.model.products.length,
+                audioID = type + '_' + numProducts,
                 product, textObj, title;
 
             this.model.setItem(dataID, type);
@@ -176,6 +180,8 @@ define(["marionette", "ui/popup", "text!templates/interactions/mixroom/mainview.
 
             this.$currentDoneLight = $doneLight;
             this.$currentButton = $button;
+
+            vent.trigger('play_sfx', audioID);
 
             this.showText(textObj);
         },

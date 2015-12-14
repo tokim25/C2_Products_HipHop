@@ -2,7 +2,7 @@
  * Created by jhoffsis on 9/21/15.
  */
 
-define( ["marionette"], function (Marionette) {
+define( ["marionette", "app/vent"], function (Marionette, vent) {
     return Marionette.ItemView.extend({
 
         ui: {
@@ -50,6 +50,8 @@ define( ["marionette"], function (Marionette) {
 
             this.updateCompleted(index);
 
+            vent.trigger('play_sfx', 'shoelace');
+
             this.soundPlayer.playSound(audioID);
 
             $('.reveal-item').removeClass('selected');
@@ -77,6 +79,7 @@ define( ["marionette"], function (Marionette) {
         },
 
         sceneComplete: function () {
+            this.soundPlayer.killCurrentSound();
             //TweenMax.to(this.ui.textbox, 0.5, {autoAlpha: 0.0});
         }
 

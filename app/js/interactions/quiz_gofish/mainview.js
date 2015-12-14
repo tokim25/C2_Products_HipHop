@@ -3,12 +3,13 @@
  */
 
 define(["marionette",
+        "app/vent",
         "ui/popup",
         "text!templates/interactions/quiz_gofish/mainview.html",
         "text!templates/ui/popup_feedback.html",
         "text!templates/splashscreens/splash.html",
         "text!templates/splashscreens/conclusion.html"],
-    function (Marionette, Popup, text, popuptext, splashtext, conclusiontext) {
+    function (Marionette, vent, Popup, text, popuptext, splashtext, conclusiontext) {
         return Marionette.ItemView.extend({
 
             template: text,
@@ -206,9 +207,11 @@ define(["marionette",
 
                 this.model.updateChoice(index);
 
-                this.showFeedback(feedbackObj, 0.2);
+                this.showFeedback(feedbackObj, 0.35);
 
                 //TODO: remove the following. Leaving in for now because moved this funcitonality into feedback continue button
+
+                vent.trigger('play_sfx', 'answer_click');
 
             },
 
@@ -216,6 +219,8 @@ define(["marionette",
                 var $button = $(e.currentTarget),
                     id = $button.attr('id'),
                     dataID = $button.attr('data-id');
+
+                vent.trigger('play_sfx', 'button_click');
 
                 // Interaction is complete
             },
@@ -251,6 +256,10 @@ define(["marionette",
 
                 TweenMax.set($popup, {scale: 0.7})
                 TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 1.0, scale: 1.0, ease: Back.easeOut});
+
+                setTimeout(function () {
+                    vent.trigger('play_sfx', 'popup');
+                }.bind(this), delay*1000);
 
                 //TODO: size the scrim to $win dimensions, or include onresize method
                 this.ui.scrim.fadeIn(300);
