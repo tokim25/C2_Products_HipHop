@@ -68,6 +68,9 @@ define(["marionette", "text!templates/interactions/pageturner/mainview.html", "u
             this.$body = $('body');
             this.$body.css('overflow', 'visible');
             this.$win.on('resize', $.proxy(this.onResize, this));
+            if(this.scene_ar.length == 1) {
+                this.$('.pt-progress-container').hide();
+            }
             this.ui.continueButton.hide();
 
         },
