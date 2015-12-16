@@ -173,7 +173,7 @@ body {
   position: fixed;
   overflow: hidden; }
 
-#intro-view, .intro-container, .splash-view, .splash-bg-elements, #video-view, #cassette-view, .cassette-bg-elements, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view {
+#intro-view, .intro-container, .splash-view, .splash-bg-elements, #video-view, #cassette-view, .cassette-bg-elements, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view, #coregame-view {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -1300,6 +1300,9 @@ body {
     background-position: bottom left, top right; }
   .splash-bg-elements.bg-coresponsorship {
     background: url(../assets/images/splashpages/coresponsorship-bg-bl.png) no-repeat, url(../assets/images/splashpages/coresponsorship-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
+  .splash-bg-elements.bg-coresgame {
+    background: url(../assets/images/splashpages/coregame-bg-bl.png) no-repeat, url(../assets/images/splashpages/coregame-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
 
 .splash-title-bg {
@@ -2918,6 +2921,114 @@ body {
     right: 30px; }
     .mr-product.mr-products-2 .mr-done-light.mr-benefits {
       top: 105px; }
+
+#coregame-view .blob1-popup {
+  left: -125px;
+  bottom: -200px;
+  right: auto; }
+
+.coregame-bg {
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  position: absolute;
+  width: 1500px;
+  height: 900px;
+  background: url(../assets/images/coregame/coregame-bg.png) no-repeat;
+  mix-blend-mode: overlay; }
+
+.coregame-mic {
+  position: absolute;
+  top: 50%;
+  margin-top: -160px;
+  left: 50%;
+  margin-left: -650px;
+  width: 251px;
+  height: 644px;
+  background: url(../assets/images/coregame/coregame-mic.png) no-repeat; }
+
+.coregame-speechbox {
+  position: absolute;
+  left: 50%;
+  margin-left: -400px;
+  top: 50%;
+  width: 397px;
+  height: 301px;
+  background: url(../assets/images/coregame/coregame-speech.png) no-repeat; }
+  .coregame-speechbox .active {
+    background-position: 0px -301px; }
+  .coregame-speechbox .dropped {
+    background-position: 0px -602px; }
+
+.coregame-gauge {
+  position: absolute;
+  bottom: -100px;
+  left: 50%;
+  margin-left: 150px;
+  width: 352px;
+  height: 407px;
+  background: url(../assets/images/coregame/coregame-gauge.png) no-repeat; }
+  .coregame-gauge .coregame-needle {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 352px;
+    height: 407px;
+    background: url(../assets/images/coregame/coregame-needle.png) no-repeat; }
+
+.coregame-qa-container {
+  position: absolute;
+  left: 50%;
+  width: 450px;
+  top: 50%;
+  margin-top: -275px; }
+  .coregame-qa-container .coregame-question-box {
+    position: absolute;
+    width: 450px; }
+    .coregame-qa-container .coregame-question-box .coregame-q {
+      margin-left: -35px;
+      margin-top: 5px;
+      color: #ffa;
+      font-family: "font-family: " Rammetto One ", cursive;", sans-serif;
+      font-size: 2.8em; }
+    .coregame-qa-container .coregame-question-box .content {
+      position: absolute;
+      top: 2px;
+      margin-left: 15px;
+      color: #ffa;
+      font-family: "Work+Sans", sans-serif;
+      font-size: 1.8em;
+      font-weight: 400; }
+
+.coregame-answer-box {
+  left: 50%;
+  margin-left: 100px;
+  top: 50%;
+  margin-top: 75px;
+  color: #ffa;
+  font-family: "Avenir", sans-serif;
+  font-weight: 400;
+  font-size: 1.8em;
+  line-height: 110%; }
+  .coregame-answer-box .coregame-answer-choice {
+    box-sizing: border-box;
+    position: absolute;
+    width: 230px;
+    margin: 0 15px 8px 0;
+    background: rgba(255, 255, 255, 0.2);
+    -moz-border-radius: 10px;
+    -webkit-border-radius: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 20px; }
+    .coregame-answer-box .coregame-answer-choice.selected, .coregame-answer-box .coregame-answer-choice:hover.enabled {
+      color: #56e7f5;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+      font-weight: 700; }
+    .coregame-answer-box .coregame-answer-choice.disabled {
+      opacity: 0.4 !important;
+      cursor: default; }
 
 #cr-listexp-items-container {
   position: absolute;

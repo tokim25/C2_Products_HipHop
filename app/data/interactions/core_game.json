@@ -1,0 +1,173 @@
+{
+    "name": "Choose Your Lyric",
+
+    "assetManifest": [
+        {"id": "coregame-bg-bl", "src": "assets/images/splashpages/coregame-bg-bl.png"},
+        {"id": "coregame-bg-tr", "src": "assets/images/splashpages/coregame-bg-tr.png"},
+        {"id": "coregame", "src": "assets/images/splashpages/coregame.png"},
+        {"id": "coregame-bg", "src": "assets/images/core/coregame-bg.png"},
+        {"id": "coregame-speech", "src": "assets/images/core/coregame-speech.png"},
+        {"id": "coregame-mic", "src": "assets/images/core/coregame-mic.png"},
+        {"id": "coregame-gauge", "src": "assets/images/core/coregame-gauge.png"},
+        {"id": "coregame-needle", "src": "assets/images/core/coregame-needle.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#984c9f",
+        "highlightColor": "#ffff66",
+        "accentColor": "#d97cd2"
+    },
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": ["<p>Body text...</p>"]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Body text..</p>"]
+        }
+    },
+
+    "platform": "audio",
+
+    "questions": [
+        {
+            "type": "choice",
+            "title": "Marketing Manger, Chain Restaurant",
+            "text": "We're promoting our appetizer and drink specials next quarter, and want to cater to the 21 - 25 year old college / post graduate student. We know these customers are on Facebook, checking in with friends between classes, and making plans to grab a bite and a beer. But they're getting barraged with messages all day - texts, Instagram photos, SnapChat, you name it. We need something new that cuts through the clutter, grabs their attention, and directs them to click for our nearest restaurant location. What do you recommend?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "AUDIO MOBILE/TABLET",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Yes!",
+                        "body": "Audio ads on Pandora cut through the clutter, and running them on Mobile/Tablet will reach this mobile-centric demographic while they're on-the-go and communicating with friends. Plus, we offer a Companion Banner that can prompt your customer to click and find your nearest restaurant."
+                    }
+                },
+                {
+                    "text": "AUDIO WEB",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again!",
+                        "body": "Audio ads on the Web will allow an advertiser to cut through the clutter, but isn't the best solution to prompt this on-the-go audience who is very mobile-centric."
+                    }
+                },
+                {
+                    "text": "AUDIO CONNECTED HOME",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "xxxxxx",
+                        "body": "Audio ads on Connected Home devices will allow an advertiser to cut through the clutter, but they do not include a click-through element that will allow your customer to find the nearest restaurant."
+                    }
+                },
+                {
+                    "text": "AUDIO CONNECTED CAR",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "xxxxxx",
+                        "body": "Audio ads on Connected Cars will allow an advertiser to cut through the clutter, but they do not include a click-through element that will allow your customer to find the nearest restaurant."
+                    }
+                },
+                {
+                    "text": "AUDIO EVERYWHERE",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "xxxxxx",
+                        "body": "Audio Everywhere will allow an advertiser to cut through the clutter and will run occasionally while users are on-the-go, but isn't the best solution to reach listeners exclusively while on-the-go."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "title": "Agency Buyer, Electronics",
+            "text": "My client is announcing the launch of their newest home speaker system. They want to reach affluent home owners or renters. We'd like to ensure their ads reach this audience when and where we'll get the most purchase consideration. What do you suggest we start with first?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "AUDIO CONNECTED HOME",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "xxxxxx",
+                        "body": "Audio ads will appeal to listeners' ears, and by running the ads on Connected Home devices, your client's message will be delivered across 1000+ in-home consumer electronic devices. Plus, as you know, in-home devices are typically purchased by a more affluent audience. It's a perfect combination for your client."
+                    }
+                },
+                {
+                    "text": "AUDIO MOBILE/TABLET",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "xxxxxx",
+                        "body": "Audio ads will certainly appeal to listeners' ears, but running the ads on Mobile/Tablet platforms isn't the best solution to reach listeners in-home."
+                    }
+                },
+                {
+                    "text": "AUDIO WEB",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "xxxxxx",
+                        "body": "Audio ads will certainly appeal to listeners' ears, but running the ads on the Web isn't the best solution to reach listeners in-home."
+                    }
+                },
+                {
+                    "text": "AUDIO CONNECTED CAR",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "xxxxxx",
+                        "body": "Audio ads will certainly appeal to listeners' ears, but running the ads on Connected Cars isn't the best solution to reach listeners in-home."
+                    }
+                },
+                {
+                    "text": "AUDIO EVERYWHERE",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "xxxxxx",
+                        "body": "Audio Everywhere ads will certainly appeal to listeners' ears and will run occasionally on Connected Home devices, but isn't the best solution to reach listeners exclusively in-home."
+                    }
+                }
+            ]
+        }
+    ],
+
+    "templateQ": {
+        "type": "choice",
+        "title": "choice",
+        "text": "QQQQQQQQQQQQQQQ",
+        "pattern": 0,
+        "choices": [
+            {
+                "text": "xxxxxx",
+                "result": "correct",
+                "feedback": {
+                    "title": "xxxxxx",
+                    "body": "xxxxxx"
+                }
+            },
+            {
+                "text": "xxxxxx",
+                "result": "wrong",
+                "feedback": {
+                    "title": "xxxxxx",
+                    "body": "xxxxxx"
+                }
+            },
+            {
+                "text": "xxxxxx",
+                "result": "wrong",
+                "feedback": {
+                    "title": "xxxxxx",
+                    "body": "xxxxxx"
+                }
+            },
+            {
+                "text": "xxxxxx",
+                "result": "wrong",
+                "feedback": {
+                    "title": "xxxxxx",
+                    "body": "xxxxxx"
+                }
+            }
+        ]
+    }
+}

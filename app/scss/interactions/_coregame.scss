@@ -1,0 +1,136 @@
+#coregame-view {
+  @extend %view;
+
+  & .blob1-popup {
+    left: -125px;
+    bottom: -200px;
+    right: auto;
+  }
+}
+
+.coregame-bg {
+  @include center-align;
+  width: 1500px;
+  height: 900px;
+  background: url(../assets/images/coregame/coregame-bg.png) no-repeat;
+  mix-blend-mode: overlay;
+}
+
+.coregame-mic {
+  position: absolute;
+  top: 50%;
+  margin-top: -160px;
+  left: 50%;
+  margin-left: -650px;
+  width: 251px;
+  height: 644px;
+  background: url(../assets/images/coregame/coregame-mic.png) no-repeat;
+}
+
+.coregame-speechbox {
+  position: absolute;
+  left: 50%;
+  margin-left: -400px;
+  top: 50%;
+  width: 397px;
+  height: 301px;
+  background: url(../assets/images/coregame/coregame-speech.png) no-repeat;
+  & .active {
+    background-position: 0px -301px;
+  }
+  & .dropped {
+    background-position: 0px -602px;
+  }
+}
+
+.coregame-gauge {
+  position: absolute;
+  bottom:  -100px;
+  left: 50%;
+  margin-left: 150px;
+  width: 352px;
+  height: 407px;
+  background: url(../assets/images/coregame/coregame-gauge.png) no-repeat;
+  & .coregame-needle {
+    //transform-origin: 175 x 173
+    position: absolute;
+    top:  0px;
+    left: 0px;
+    width: 352px;
+    height: 407px;
+    background: url(../assets/images/coregame/coregame-needle.png) no-repeat;
+  }
+}
+
+.coregame-qa-container {
+  position: absolute;
+  left: 50%;
+  width: 450px;
+  //margin-left: -40px;
+  top: 50%;
+  margin-top: -275px;
+
+  & .coregame-question-box{
+    position: absolute;
+    width: 450px;
+
+    & .coregame-q {
+      margin-left: -35px;
+      margin-top: 5px;
+      color: #ffa;
+      font-family: $font-h1;
+      font-size: 2.8em;
+    }
+    & .content {
+      position: absolute;
+      top: 2px;
+      margin-left: 15px;
+      color: #ffa;
+      font-family: $font-work;
+      //font-weight: bold;
+      font-size: 1.8em;
+      font-weight: 400;
+    }
+  }
+
+}
+
+.coregame-answer-box {
+  //position: absolute;
+  left: 50%;
+  margin-left: 100px;
+  top: 50%;
+  margin-top: 75px;
+
+  & .coregame-answer-choice {
+    box-sizing: border-box;
+    position: absolute;
+    width: 230px;
+    margin: 0 15px 8px 0;
+    background: rgba(255,255,255,0.2);
+    @include border-radius(10px);
+
+    cursor: pointer;
+
+    padding: 20px;
+
+    &.selected, &:hover.enabled {
+        color: #56e7f5;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+
+        font-weight: 700
+    }
+
+    &.disabled {
+      opacity: 0.4 !important;
+
+      cursor: default;
+    }
+
+  }
+  color: #ffa;
+  font-family: $font-body;
+  font-weight: 400;
+  font-size: 1.8em;
+  line-height: 110%;
+}
