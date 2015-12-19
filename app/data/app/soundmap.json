@@ -14,7 +14,10 @@
         {"id": "eject", "src": "assets/sounds/sfx/eject.mp3"},
         {"id": "bleep", "src": "assets/sounds/sfx/bleep.mp3"},
         {"id": "dial_turn", "src": "assets/sounds/sfx/dial_turn.mp3"},
-        {"id": "vinyl_scratch", "src": "assets/sounds/sfx/vinyl_scratch.mp3"}
+        {"id": "vinyl_scratch", "src": "assets/sounds/sfx/vinyl_scratch.mp3"},
+        {"id": "crowd_meter", "src": "assets/sounds/sfx/crowd_meter.mp3"},
+        {"id": "crowd_meter_hide", "src": "assets/sounds/sfx/crowd_meter_hide.mp3"},
+        {"id": "crowd_cheering", "src": "assets/sounds/sfx/crowd_cheering.mp3"}
     ],
 
     "soundmap": {
@@ -23,11 +26,12 @@
         "features_4": {"id": "fader1", "src": "assets/sounds/sfx/fader1.mp3"},
         "benefits_3": {"id": "toggle1", "src": "assets/sounds/sfx/toggle1.mp3"},
         "features_3": {"id": "fader2", "src": "assets/sounds/sfx/fader2.mp3"},
-        "benefits_2": {"id": "switch1", "src": "assets/sounds/sfx/switch1.mp3"},
+        "benefits_2": {"id": "switch1", "src": "assets/sounds/sfx/radio_click.mp3"},
         "features_2": {"id": "fader3", "src": "assets/sounds/sfx/fader3.mp3"},
         "popup": {"id": "popup", "src": "assets/sounds/sfx/sfx_popup.mp3"},
         "answer_click": {"id": "switch2", "src": "assets/sounds/sfx/switch_2.mp3"},
         "drag_drop": {"id": "dragdrop", "src": "assets/sounds/sfx/sfx_dragDropped.mp3"},
+        "drag_revert": {"id": "fader2", "src": "assets/sounds/sfx/fader2.mp3"},
         "eject": {"id": "eject", "src": "assets/sounds/sfx/eject.mp3"},
         "shoelace": {"id": "fader2", "src": "assets/sounds/sfx/fader2.mp3"},
         "pageturnerbutton_click": {"id": "toggle1", "src": "assets/sounds/sfx/toggle1.mp3"},
@@ -35,7 +39,11 @@
         "radio_click": {"id": "radio_click", "src": "assets/sounds/sfx/radio_click.mp3"},
         "dial_turn": {"id": "dial_turn", "src": "assets/sounds/sfx/dial_turn.mp3"},
         "cassette_click": {"id": "fader3", "src": "assets/sounds/sfx/fader3.mp3"},
-        "vinyl_scratch": {"id": "vinyl_scratch", "src": "assets/sounds/sfx/vinyl_scratch.mp3"}
+        "vinyl_scratch": {"id": "vinyl_scratch", "src": "assets/sounds/sfx/vinyl_scratch.mp3"},
+        "crowd_meter": {"id": "crowd_meter", "src": "assets/sounds/sfx/crowd_meter.mp3"},
+        "crowd_meter_hide": {"id": "crowd_meter_hide", "src": "assets/sounds/sfx/crowd_meter_hide.mp3"},
+        "crowd_meter_needle": {"id": "fader3", "src": "assets/sounds/sfx/fader3.mp3"},
+        "crowd_cheering": {"id": "crowd_cheering", "src": "assets/sounds/sfx/crowd_cheering.mp3"}
 
     },
 

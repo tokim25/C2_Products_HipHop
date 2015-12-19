@@ -20,6 +20,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/coreg
                 gauge: '.coregame-gauge',
                 speechBox: '.coregame-speechbox',
                 microphone: '.coregame-mic',
+                nOFn: '.coregame-nOFn',
                 scrim: '.scrim-background'
             },
 
@@ -33,6 +34,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/coreg
                 this.listenTo(this.model, 'model:update', this.onModelUpdate);
                 this.listenTo(this.model, 'model:complete', this.onInteractionComplete);
 
+                this.currentRotation = 0;
             },
 
             onRender: function () {
@@ -134,19 +136,59 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/coreg
                 var curQuestion = this.model.curQuestion,
                     $questionDiv = this.ui.questionBox.find('.content'),
                     $answerDiv = this.ui.answerBox.find('.content'),
-                    type = curQuestion.type,
-                    protoClass = 'proto-' + type,
-                    $proto = this.$('.' + protoClass),
-                    srcFixed = this.model.getSrcByID(curQuestion.image.fixed),
-                    srcScrolling = this.model.getSrcByID(curQuestion.image.scrolling),
-                    $choice, letters = ["A:", "B:", "C:", "D:"];
+                    $proto = this.$('.proto'),
+                    $choice;
+
+                this.ui.nOFn.html(this.model.getnOFnString());
 
                 $questionDiv.html(curQuestion.text);
 
+                //this.$('.coregame-answer-choice').draggable('destroy');
                 $answerDiv.empty();
 
+                this.ui.speechBox.find('h2').html('');
+                _.each(curQuestion.choices, function (choice, index) {
+                    $choice = $proto.clone();
+                    $choice.removeClass('proto');
+                    $choice.html(choice.text)
+                    $choice.data('choice', choice);
+                    $choice.data('index', index);
+                    $answerDiv.append($choice);
+                    TweenMax.set($choice, {autoAlpha: 0.0});
+                }.bind(this));
 
                 setTimeout(function () {
+                    TweenMax.set(this.ui.questionBox, {rotationX: '-=180deg'});
+                    TweenMax.set(this.ui.answerBox, {autoAlpha: 1.0})
+                    var tl = new TimelineMax();
+                    tl.add(TweenMax.to(this.ui.questionBox, 0.5, {rotationX: '+=180deg', autoAlpha: 1.0}))
+                        .add(TweenMax.staggerTo('.coregame-answer', 1.0, {delay: 0.3, autoAlpha: 1.0}, 0.4));
+
+                    var self = this;
+
+                    this.$('.coregame-answer-choice').draggable({
+                        revert: function(valid)
+                        {
+
+                            //if false then no socket object drop occurred.
+                            if(valid === false)
+                            {
+                                self.playSFX('drag_revert');
+                                return true;
+                            }
+                            return false;
+                        },
+                        revertDuration: 0.3,
+                        helper: function () {
+                            var $clone = $(this).clone();
+                            $clone.addClass('dragging');
+                            return $clone;
+                        },
+                        //cursorAt: {top:95, left: 145},
+                        zIndex: 100,
+                        start: function (event, ui) {$(this).css('opacity', 0.4);},
+                        stop: function (event, ui) {$(this).css('opacity', 1.0);}
+                    });
 
                 }.bind(this), 100);
 
@@ -158,27 +200,6 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/coreg
                 this.model.nextQuestion(1);
             },
 
-            onChoiceClicked: function (e) {
-                var $choice = $(e.currentTarget),
-                    choice = $choice.data('choice'),
-                    index = $choice.data('index'),
-                    feedbackObj = {
-                        header: choice.feedback.title,
-                        body: '<p>' + choice.feedback.body + '</p>'
-                    };
-
-                $choice.addClass('selected').removeClass('enabled');
-
-                this.$selectedChoice = $choice;
-
-                this.model.updateChoice(index);
-
-                this.showFeedback(feedbackObj, 0.2);
-
-                vent.trigger('play_sfx', 'answer_click');
-
-
-            },
 
             onButtonClicked: function (e) {
                 var $button = $(e.currentTarget),
@@ -192,18 +213,65 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/coreg
 
             checkAnswer: function () {
 
-                this.hideFeedback(0);
+                var isCorrect = this.model.isCorrect(),
+                    rotation, crowdSFX;
 
-                if(this.model.isCorrect()) {
-                    TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 0.0});
-                    TweenMax.staggerTo('.coregame-answer', 0.5, {autoAlpha: 0.0}, 0.2);
-                    setTimeout(function () {
-                        this.nextQuestion();
-                    }.bind(this), 1500);
-
-                    this.$selectedChoice.addClass('disabled').removeClass('enabled selected');
+                if (isCorrect) {
+                    if(this.currentRotation + 15 <= 90) {
+                        this.currentRotation += 15;
+                        rotation = '+=15'
+                    } else {
+                        rotation = '+=' + (90 - this.currentRotation);
+                        this.currentRotation = 90;
+                    }
+                    crowdSFX = 'crowd_cheering';
+                } else {
+                    if(this.currentRotation - 15 >= -90) {
+                        this.currentRotation -= 15;
+                        rotation = '-=15'
+                    } else {
+                        rotation = '-=' + (90 - Math.abs(this.currentRotation));
+                        this.currentRotation = -90;
+                    }
+                    crowdSFX = 'crowd_cheering';
                 }
 
+
+                this.hideFeedback(0);
+
+                var tl = new TimelineMax();
+                tl.addLabel('showMeter', '+=0.1')
+                    .addCallback(this.playSFX, 'showMeter', ['crowd_meter'], this)
+                    .addCallback(this.playSFX, 'showMeter', [crowdSFX], this)
+                    .add(TweenMax.to(this.ui.gauge, 0.5, {bottom: '-100px', ease:Back.easeOut}), 'showMeter')
+
+                    .addLabel('doNeedle', '+=0.4')
+                    .add(TweenMax.to(this.ui.needle, 0.3, {rotation: rotation, transformOrigin: '175px 173px', ease:Back.easeOut}), 'doNeedle')
+                    .addCallback(this.playSFX, 'doNeedle', ['crowd_meter_needle'], this)
+
+                    .addLabel('hideMeter', '+=2.4')
+                    .add(TweenMax.to(this.ui.gauge, 0.5, {bottom: '-450px'}), 'hideMeter')
+                    .addCallback(this.playSFX, 'hideMeter', ['crowd_meter_hide'], this);
+
+
+                if(isCorrect) {
+                    tl.add(TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 0.0}))
+                        .add(TweenMax.staggerTo('.coregame-answer', 0.5, {autoAlpha: 0.0}, 0.2))
+                        .addCallback(this.nextQuestion, '+=0.5', [], this);
+
+                } else {
+                    tl.add(TweenMax.to(this.ui.answerBox, 0.2, {autoAlpha: 1.0}))
+                        .addCallback(function () {this.ui.speechBox.find('h2').html(''); trace('INCORRECT CALLBACK', 4);}, 0, [], this);
+
+                    this.$selectedChoice.addClass('disabled').removeClass('enabled selected dragging').draggable( "disable" );
+                }
+
+
+
+            },
+
+            playSFX: function (sfx) {
+                vent.trigger('play_sfx', sfx);
             },
 
             showFeedback: function (content, delay) {
@@ -220,12 +288,14 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/coreg
 
                 TweenMax.set($popup, {scale: 0.7})
                 TweenMax.to($popup, 0.5, {delay:delay, autoAlpha: 1.0, scale: 1.0, ease: Back.easeOut});
+                TweenMax.to(this.ui.answerBox, 0.5, {delay:delay, autoAlpha: 0.0});
 
                 setTimeout(function () {
                     vent.trigger('play_sfx', 'popup');
                 }.bind(this), delay*1000);
 
-                //TODO: size the scrim to $win dimensions, or include onresize method
+
+
                 this.ui.scrim.fadeIn(300);
             },
 
@@ -241,18 +311,46 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/coreg
                 this.ui.scrim.fadeOut(300);
             },
 
+            doDrop: function ($choice) {
 
-            onInteractionComplete: function () {
-                this.showConclusion();
+                var choice = $choice.data('choice'),
+                    index = $choice.data('index'),
+                    feedbackObj = {
+                        header: choice.feedback.title,
+                        body: '<p>' + choice.feedback.body + '</p>'
+                    };
+
+                $choice.addClass('selected').removeClass('enabled');
+
+                this.ui.speechBox.find('h2').html(choice.text);
+
+                this.$selectedChoice = $choice;
+
+                this.model.updateChoice(index);
+
+                this.showFeedback(feedbackObj, 1.2);
+
+                vent.trigger('play_sfx', 'drag_drop');
+
             },
 
             constructInteraction: function () {
                 var self = this;
 
+                this.ui.speechBox.droppable({
+                    drop: function (e, ui) {
+                        var $drag = ui.draggable
+                        self.doDrop($drag);
+                    },
+                    tolerance: 'intersect',
+                    hoverClass: 'active',
+                    accept: '.coregame-answer-choice'
+                });
+            },
 
-                setTimeout(function () {
 
-                }.bind(this), 200);
+            onInteractionComplete: function () {
+                this.showConclusion();
             },
 
             showConclusion: function () {

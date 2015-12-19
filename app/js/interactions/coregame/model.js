@@ -41,13 +41,14 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
         reinitialize: function () {
             // set initial values here
             this.curIndex = -1;
+            this.numTotal = this.get('questions').length;
         },
 
         nextQuestion: function (n) {
 
             var questions = this.get('questions');
 
-            if(this.curIndex + n < questions.length) {
+            if(this.curIndex + n < this.numTotal) {
                 this.curIndex += n;
 
                 this.curQuestion = questions[this.curIndex];
@@ -62,6 +63,10 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
 
             }
 
+        },
+
+        getnOFnString: function () {
+            return (this.curIndex + 1) + ' of ' + this.numTotal;
         },
 
         updateChoice: function (index) {

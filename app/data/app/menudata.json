@@ -235,6 +235,14 @@
                     "moduleName": "CoreSponsorship",
                     "path": "interactions/mixroom/module",
                     "url": "data/interactions/core_sponsorship.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Quiz: Choose Your Lyric",
+                    "moduleName": "CoreGame",
+                    "path": "interactions/coregame/module",
+                    "url": "data/interactions/core_game.json",
                     "badge": {"id":"badge6", "name": "The Adidas Wings"},
                     "status": 0,
                     "points": 10

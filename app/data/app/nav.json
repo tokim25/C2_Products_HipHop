@@ -2,20 +2,28 @@
     "name": "Nav",
     "buttons": [
         {
-            "label": "Menu",
+            "label": "Main Menu",
             "id": "menu"
         },
         {
             "label": "Badges",
-            "id": "badges"
+            "id": "badge"
         },
         {
-            "label": "Progress",
+            "label": "Resources",
+            "id": "resources"
+        },
+        {
+            "label": "Overall Progress",
             "id": "progress"
         },
         {
-            "label": "Help",
-            "id": "help"
+            "label": "Mute Music",
+            "id": "sound"
+        },
+        {
+            "label": "Unmute Music",
+            "id": "mute"
         }
     ]
 }

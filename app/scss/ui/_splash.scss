@@ -119,7 +119,7 @@
     background-position: bottom left, top right;
   }
 
-  &.bg-coresgame {
+  &.bg-coregame {
     background: url(../assets/images/splashpages/coregame-bg-bl.png) no-repeat, url(../assets/images/splashpages/coregame-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
   }
@@ -201,6 +201,8 @@
     height: 85px;
 
     & h1 {
+      width: 600px;
+      @include horizontal-align;
       font-size: 3.6em;
       text-align: center;
       margin-top: 30px;

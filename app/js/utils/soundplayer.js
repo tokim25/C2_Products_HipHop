@@ -12,12 +12,14 @@ define(['backbone', 'tweenmax'], function (Backbone, TweenMax) {
     var SoundPlayer = {
         loop: null,
         loop_vol: 0.2,
+        stored_loop_vol: 0.2,
         sfx_vol: 1,
         loop_damp: .1,
         currentSound: null,
         callback: null,
         scope: null,
         sfxPlaying: {},
+
         playSound: function (id, options, callback, scope) {
             trace('playSound(): '+id);
             options = options || {};
@@ -164,6 +166,21 @@ define(['backbone', 'tweenmax'], function (Backbone, TweenMax) {
         unmuteLoop: function () {
             if(this.loop) {
                 TweenMax.to(this.loop,.5, {volume: this.loop_vol});
+            }
+        },
+
+        soundOff: function () {
+            this.stored_loop_vol = this.loop_vol;
+            this.loop_vol = 0.0;
+            if(this.loop) {
+                TweenMax.set(this.loop, {volume: this.loop_vol});
+            }
+        },
+
+        soundOn: function () {
+            this.loop_vol = this.stored_loop_vol;
+            if(this.loop) {
+                TweenMax.set(this.loop, {volume: this.loop_vol});
             }
         },
 

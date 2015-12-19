@@ -1,10 +1,7 @@
 #badge-view {
-  width: 1200px;
-  height: 540px;
+  @extend %view;
   background: url(../assets/images/badges/badges-banner.png) no-repeat top center;
   padding-top: 80px;
-  top: 5%;
-  @include horizontal-align();
 
   .badge-holder {
     position: relative;

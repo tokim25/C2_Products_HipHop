@@ -1,0 +1,7 @@
+#resources-view {
+  width: 1200px;
+  height: 540px;
+  padding-top: 80px;
+  top: 5%;
+  @include horizontal-align();
+}

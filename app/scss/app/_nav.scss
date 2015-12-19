@@ -8,37 +8,52 @@
   pointer-events: none;
   overflow: hidden;
 
-  & .nav-sidebar {
-    position: absolute;
-    height: 100vh;
-    width: 140px;
-    left: -100%;
-    background: rgba(0,0,0,0.5);
-    padding-top: 80px;
-  }
-
   & .nav-button-container {
-    margin-top: 100px;
-    position: relative;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100vw;
+    height: 38px;
+
   }
 
-  & .nav-button {
-    color: white;
-    box-sizing: border-box;
-    font-family: $font-h1;
-    font-size: 2.2em;
-    padding: 5px 0px;
-    margin: 20px;
-    width: 100px;
-    cursor: pointer;
-    pointer-events: all;
 
-    &:hover {
-      margin-left: 30px;
-    }
+}
 
-    //transition: margin .4s;
+.nav-button {
+  position: relative;
+  margin-top: 5px;
+  margin-left: 10px;
+  float: left;
+  pointer-events: all;
+  &#info-ibutton {
+    float: right;
+    margin-left: 0px;
+    margin-right: 10px;
+  }
+}
 
+.overlay-title {
+  @include horizontal-align;
+  font-size: 30px;
+  top: 50px;
+
+}
+.nav-slideout-container {
+  @extend %view;
+  position: absolute;
+
+  pointer-events: none !important;
+  overflow: hidden;
+
+  & .slideout-view {
+    position: absolute;
+    top: 0px;
+    left: -100%;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    background: #854c9e;
   }
 
 }
@@ -73,57 +88,5 @@
 
 
 
-#nav-main-button {
-  background: url(../assets/images/nav/menu-button.png);
-  width: 50px;
-  height: 50px;
-  position: absolute;
-  left: 10px;
-  top: 10px;
-  cursor: pointer;
-  pointer-events: all;
-}
 
-#nav-info-button {
-  background: url(../assets/images/nav/info-button.png);
-  width: 50px;
-  height: 50px;
-  position: absolute;
-  right: 10px;
-  top: 10px;
-  cursor: pointer;
-  pointer-events: all;
-}
-
-
-.nav-slideout-container {
-  position: absolute;
-  box-sizing: border-box;
-  top: 0px;
-  right: 0px;
-  bottom: 0px;
-  left: 140px;
-
-  pointer-events: none !important;
-  overflow: hidden;
-
-  & .slideout-view {
-    position: absolute;
-    top: 0px;
-    left: -100%;
-    height: 100vh;
-    overflow: hidden;
-    background: #854c9e;
-
-
-    & .bg-texture-bottom, .bg-texture-middle, .bg-texture-top {
-      left: 0% !important;
-      -webkit-transform: translateX(0%);
-      transform: translateX(0%);
-
-    }
-
-  }
-
-}
 

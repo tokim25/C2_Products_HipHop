@@ -3,7 +3,7 @@
     <div id="nav-view">
         <div class="nav-info-container"></div>
 
-        <div id="nav-info-button"></div>
+
 
         <div class="nav-slideout-container">
 
@@ -13,18 +13,26 @@
 
             </div>
 
-            <div id="progress-view" class="slideout-view">
+            <div class="progress-container slideout-view">
                 <div class="bg-texture"></div>
-                <img class="slideout-img" src="assets/images/nav/progress.png"/>
             </div>
-        </div>
-        <div class="nav-sidebar">
-            <% _.each(buttons, function(button, index) { %>
-            <div id="nav-button-<%=button.id%>" data-id="<%=button.id%>" class="nav-button"><%=button.label%></div>
-            <% }); %>
+
+            <div class="resources-container slideout-view">
+                <div class="bg-texture"></div>
+
+            </div>
+
+            <div class="sound-container slideout-view">
+                <div class="bg-texture"></div>
+            </div>
 
         </div>
-        <div id="nav-main-button"></div>
+        <div class="nav-button-container">
+            <% _.each(buttons, function(button, index) { %>
+            <div id="<%=button.id%>-ibutton" data-id="<%=button.id%>" data-tooltip="<%=button.label%>" class="nav-button enabled"></div>
+            <% }); %>
+            <div id="info-ibutton" class="nav-button" data-tooltip="Directions"></div>
+        </div>
 
     </div>
 
