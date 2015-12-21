@@ -29,10 +29,11 @@
         </div>
         <div class="nav-button-container">
             <% _.each(buttons, function(button, index) { %>
-            <div id="<%=button.id%>-ibutton" data-id="<%=button.id%>" data-tooltip="<%=button.label%>" class="nav-button enabled"></div>
+            <div data-id="<%=button.id%>" data-tooltip="<%=button.label%>" class="<%=button.id%>-ibutton nav-button enabled"></div>
             <% }); %>
-            <div id="info-ibutton" class="nav-button" data-tooltip="Directions"></div>
+            <div class="nav-button info-ibutton enabled" data-tooltip="Directions"></div>
         </div>
+        <div class="nav-tooltip"><p></p></div>
 
     </div>
 

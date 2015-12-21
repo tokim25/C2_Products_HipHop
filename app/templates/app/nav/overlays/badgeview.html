@@ -2,6 +2,8 @@
 
 
     <div id="badge-view">
+        <div class="overlay-title"><div class="badge-ititle title-icon"></div>Badges</div>
+        <div class="badge-box">
         <% _.each(badges, function (module, index) { %>
             <div class="badge-holder" id="<%= module.get('badge').id %>">
                 <div class="badge-ghost"><div class="badge-banner"></div></div>
@@ -9,7 +11,8 @@
                 <div class="badge-banner"><h1><%= module.get('badge').name %></h1></div>
             </div>
         <% }); %>
+        </div>
     </div>
-    <div class="close-x-button close-ibutton enabled" data-id="close"></div>
+    <div class="close-ibutton enabled" data-id="close"></div>
 
 </script>

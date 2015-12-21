@@ -17,26 +17,50 @@
 
   }
 
-
 }
 
 .nav-button {
   position: relative;
   margin-top: 5px;
-  margin-left: 10px;
+  margin-left: 8px;
   float: left;
   pointer-events: all;
-  &#info-ibutton {
+  &.info-ibutton {
     float: right;
     margin-left: 0px;
-    margin-right: 10px;
+    margin-right: 8px;
+  }
+}
+
+.nav-tooltip {
+  position: absolute;
+  top: 40px;
+  background: rgba(0,0,0,0.5);
+  @include border-radius(6px);
+  & p {
+    font-size: 1.6em;
+    font-weight: bold;
+    padding: 2px 8px;
   }
 }
 
 .overlay-title {
   @include horizontal-align;
-  font-size: 30px;
-  top: 50px;
+  @extend %overlay-text;
+  font-size: 6.2em;
+  top: 100px;
+  & .title-icon {
+    width: 45px;
+    height: 45px;
+    background: url(../assets/images/ui/title-icons.png) no-repeat;
+    left: -55px;
+    top: 4px;
+    cursor: default;
+    position: absolute;
+  }
+  & .resources-ititle {
+    background-position: 0px -45px;
+  }
 
 }
 .nav-slideout-container {
@@ -66,22 +90,32 @@
   right: 0px;
   background: rgba(0,0,0,0.6);
 
-  & .sketch-box-solid {
-    top: 20%;
-    @include horizontal-align;
+  & .nav-info-popup {
+    @include center-align;
     width: 600px;
-    box-sizing: border-box;
-    & .content {
-      padding: 25px;
-      & h1 {
-        color: #333;
-      }
+    background: rgba(255,255,255,0.8);
+    @include border-radius(12px);
 
+
+    & .content {
+      padding: 20px;
+      margin-bottom: 25px;
+      & p, li {
+        color: black;
+        font-size: 1.8em;
+      }
+    }
+
+    & h1 {
+      color: #663366;
+      //text-align: center;
+      font-size: 3.0em;
     }
     & .popup-button {
-      position: relative;
-      width: 125px;
-      margin: 0 30px 30px;
+      @include standard-button(white, 2.0em, #663366, '663366');
+      position: absolute;
+      bottom: 25px;
+      right: 25px;
     }
   }
 }

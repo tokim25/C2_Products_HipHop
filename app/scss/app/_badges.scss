@@ -1,8 +1,12 @@
 #badge-view {
   @extend %view;
-  background: url(../assets/images/badges/badges-banner.png) no-repeat top center;
-  padding-top: 80px;
-
+  //background: url(../assets/images/badges/badges-banner.png) no-repeat top center;
+  //padding-top: 80px;
+  .badge-box {
+    width: 1200px;
+    @include center-align;
+    //margin-top: 50px;
+  }
   .badge-holder {
     position: relative;
     width: 400px;

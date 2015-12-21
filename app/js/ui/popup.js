@@ -19,7 +19,7 @@ define( ["marionette", "app/vent", "text!templates/ui/popup.html"], function (Ma
 
         events : {
             'click @ui.buttons': 'onButtonClicked',
-            'click @ui.closeButton': 'onButtonClick'
+            'click @ui.closeButton': 'onButtonClicked'
         },
 
         title: '',

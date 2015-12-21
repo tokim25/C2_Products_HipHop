@@ -8,7 +8,6 @@
 @import url(https://fonts.googleapis.com/css?family=Work+Sans:400,900,700);
 @import url(https://fonts.googleapis.com/css?family=Nova+Square|Codystar);
 @import url(https://fonts.googleapis.com/css?family=Rammetto+One);
-@import url(https://fonts.googleapis.com/css?family=Just+Another+Hand);
 html, body, div, span, applet, object, iframe,
 h1, h2, h3, h4, h5, h6, p, blockquote, pre,
 a, abbr, acronym, address, big, cite, code,
@@ -64,6 +63,12 @@ article, aside, details, figcaption, figure, footer, header, hgroup, main, menu,
   user-select: none; }
 
 @font-face {
+  font-family: 'ostrich_sansheavy';
+  src: url("../assets/fonts/ostrichsans-heavy-webfont.eot");
+  src: url("../assets/fonts/ostrichsans-heavy-webfont.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/ostrichsans-heavy-webfont.woff2") format("woff2"), url("../assets/fonts/ostrichsans-heavy-webfont.woff") format("woff"), url("../assets/fonts/ostrichsans-heavy-webfont.ttf") format("truetype"), url("../assets/fonts/ostrichsans-heavy-webfont.svg#ostrich_sansheavy") format("svg");
+  font-weight: normal;
+  font-style: normal; }
+@font-face {
   font-family: 'bebas_neuebold';
   src: url("../assets/fonts/bebasneue_bold-webfont.eot");
   src: url("../assets/fonts/bebasneue_bold-webfont.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/bebasneue_bold-webfont.woff2") format("woff2"), url("../assets/fonts/bebasneue_bold-webfont.woff") format("woff"), url("../assets/fonts/bebasneue_bold-webfont.ttf") format("truetype"), url("../assets/fonts/bebasneue_bold-webfont.svg#bebas_neuebold") format("svg");
@@ -81,9 +86,10 @@ article, aside, details, figcaption, figure, footer, header, hgroup, main, menu,
   src: url("../assets/fonts/bpdiet-webfont.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/bpdiet-webfont.woff2") format("woff2"), url("../assets/fonts/bpdiet-webfont.woff") format("woff"), url("../assets/fonts/bpdiet-webfont.ttf") format("truetype"), url("../assets/fonts/bpdiet-webfont.svg#bp_dietultrablack") format("svg");
   font-weight: normal;
   font-style: normal; }
-.progress-text, .progress-text-completed, .sound-text {
-  color: rgba(255, 255, 255, 0.7);
-  font-family: "Work+Sans", sans-serif;
+.overlay-title, .progress-text, .progress-text-completed, .sound-text {
+  color: rgba(255, 255, 255, 0.8);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+  font-family: "ostrich_sansheavy", sans-serif;
   text-transform: uppercase; }
 
 html {
@@ -237,127 +243,130 @@ body {
     top: -25px;
     z-index: -1; }
 
-#menu-ibutton {
-  position: relative;
+.menu-ibutton {
   background: url(../assets/images/ui/icons.png) no-repeat;
-  background-position: calc(64px * -3) 0px;
-  width: 38px;
-  height: 38px; }
-  #menu-ibutton.enabled {
-    cursor: pointer; }
-  #menu-ibutton:hover.enabled {
-    background-position: calc(64px * -3) -64px; }
-  #menu-ibutton.selected {
+  background-position: calc(51px * -3) 0px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer; }
+  .menu-ibutton.enabled {
+    pointer-events: all !important; }
+  .menu-ibutton:hover.enabled {
+    background-position: calc(51px * -3) -51px; }
+  .menu-ibutton.selected {
     cursor: pointer;
-    background-position: calc(64px * -3) -128px; }
-  #menu-ibutton.selected:hover {
+    background-position: calc(51px * -3) -102px; }
+  .menu-ibutton.selected:hover {
     cursor: pointer;
-    background-position: calc(64px * -3) -128px; }
+    background-position: calc(51px * -3) -102px; }
 
-#badge-ibutton {
-  position: relative;
+.badge-ibutton {
   background: url(../assets/images/ui/icons.png) no-repeat;
-  background-position: calc(64px * -8) 0px;
-  width: 38px;
-  height: 38px; }
-  #badge-ibutton.enabled {
-    cursor: pointer; }
-  #badge-ibutton:hover.enabled {
-    background-position: calc(64px * -8) -64px; }
-  #badge-ibutton.selected {
+  background-position: calc(51px * -8) 0px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer; }
+  .badge-ibutton.enabled {
+    pointer-events: all !important; }
+  .badge-ibutton:hover.enabled {
+    background-position: calc(51px * -8) -51px; }
+  .badge-ibutton.selected {
     cursor: pointer;
-    background-position: calc(64px * -8) -128px; }
-  #badge-ibutton.selected:hover {
+    background-position: calc(51px * -8) -102px; }
+  .badge-ibutton.selected:hover {
     cursor: pointer;
-    background-position: calc(64px * -8) -128px; }
+    background-position: calc(51px * -8) -102px; }
 
-#resources-ibutton {
-  position: relative;
+.resources-ibutton {
   background: url(../assets/images/ui/icons.png) no-repeat;
-  background-position: calc(64px * -4) 0px;
-  width: 38px;
-  height: 38px; }
-  #resources-ibutton.enabled {
-    cursor: pointer; }
-  #resources-ibutton:hover.enabled {
-    background-position: calc(64px * -4) -64px; }
-  #resources-ibutton.selected {
+  background-position: calc(51px * -4) 0px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer; }
+  .resources-ibutton.enabled {
+    pointer-events: all !important; }
+  .resources-ibutton:hover.enabled {
+    background-position: calc(51px * -4) -51px; }
+  .resources-ibutton.selected {
     cursor: pointer;
-    background-position: calc(64px * -4) -128px; }
-  #resources-ibutton.selected:hover {
+    background-position: calc(51px * -4) -102px; }
+  .resources-ibutton.selected:hover {
     cursor: pointer;
-    background-position: calc(64px * -4) -128px; }
+    background-position: calc(51px * -4) -102px; }
 
-#sound-ibutton {
-  position: relative;
+.sound-ibutton {
   background: url(../assets/images/ui/icons.png) no-repeat;
-  background-position: calc(64px * -6) 0px;
-  width: 38px;
-  height: 38px; }
-  #sound-ibutton.enabled {
-    cursor: pointer; }
-  #sound-ibutton:hover.enabled {
-    background-position: calc(64px * -6) -64px; }
-  #sound-ibutton.selected {
+  background-position: calc(51px * -6) 0px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer; }
+  .sound-ibutton.enabled {
+    pointer-events: all !important; }
+  .sound-ibutton:hover.enabled {
+    background-position: calc(51px * -6) -51px; }
+  .sound-ibutton.selected {
     cursor: pointer;
-    background-position: calc(64px * -6) -128px; }
-  #sound-ibutton.selected:hover {
+    background-position: calc(51px * -6) -102px; }
+  .sound-ibutton.selected:hover {
     cursor: pointer;
-    background-position: calc(64px * -6) -128px; }
+    background-position: calc(51px * -6) -102px; }
 
-#mute-ibutton {
-  position: relative;
+.mute-ibutton {
   background: url(../assets/images/ui/icons.png) no-repeat;
-  background-position: calc(64px * -7) 0px;
-  width: 38px;
-  height: 38px; }
-  #mute-ibutton.enabled {
-    cursor: pointer; }
-  #mute-ibutton:hover.enabled {
-    background-position: calc(64px * -7) -64px; }
-  #mute-ibutton.selected {
+  background-position: calc(51px * -7) 0px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer; }
+  .mute-ibutton.enabled {
+    pointer-events: all !important; }
+  .mute-ibutton:hover.enabled {
+    background-position: calc(51px * -7) -51px; }
+  .mute-ibutton.selected {
     cursor: pointer;
-    background-position: calc(64px * -7) -128px; }
-  #mute-ibutton.selected:hover {
+    background-position: calc(51px * -7) -102px; }
+  .mute-ibutton.selected:hover {
     cursor: pointer;
-    background-position: calc(64px * -7) -128px; }
+    background-position: calc(51px * -7) -102px; }
 
-#info-ibutton {
-  position: relative;
+.info-ibutton {
   background: url(../assets/images/ui/icons.png) no-repeat;
-  background-position: calc(64px * -5) 0px;
-  width: 38px;
-  height: 38px; }
-  #info-ibutton.enabled {
-    cursor: pointer; }
-  #info-ibutton:hover.enabled {
-    background-position: calc(64px * -5) -64px; }
-  #info-ibutton.selected {
+  background-position: calc(51px * -5) 0px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer; }
+  .info-ibutton.enabled {
+    pointer-events: all !important; }
+  .info-ibutton:hover.enabled {
+    background-position: calc(51px * -5) -51px; }
+  .info-ibutton.selected {
     cursor: pointer;
-    background-position: calc(64px * -5) -128px; }
-  #info-ibutton.selected:hover {
+    background-position: calc(51px * -5) -102px; }
+  .info-ibutton.selected:hover {
     cursor: pointer;
-    background-position: calc(64px * -5) -128px; }
+    background-position: calc(51px * -5) -102px; }
 
 .close-ibutton {
-  position: relative;
   background: url(../assets/images/ui/icons.png) no-repeat;
-  background-position: calc(64px * -2) 0px;
-  width: 38px;
-  height: 38px; }
+  background-position: calc(51px * -2) 0px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  top: 15px;
+  right: 15px;
+  position: absolute !important; }
   .close-ibutton.enabled {
-    cursor: pointer; }
+    pointer-events: all !important; }
   .close-ibutton:hover.enabled {
-    background-position: calc(64px * -2) -64px; }
+    background-position: calc(51px * -2) -51px; }
   .close-ibutton.selected {
     cursor: pointer;
-    background-position: calc(64px * -2) -128px; }
+    background-position: calc(51px * -2) -102px; }
   .close-ibutton.selected:hover {
     cursor: pointer;
-    background-position: calc(64px * -2) -128px; }
+    background-position: calc(51px * -2) -102px; }
 
-#progress-ibutton {
-  margin-top: 15px;
+.progress-ibutton {
+  margin-top: 13px !important;
   margin-right: -2px;
   margin-left: 8px;
   text-align: center;
@@ -365,22 +374,37 @@ body {
   color: rgba(255, 255, 255, 0.8);
   text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
   font-family: "Avenir", sans-serif;
-  font-size: 2.2em;
+  font-size: 1.8em;
   -webkit-transform: scale(0.8, 2);
+  transform: scale(0.8, 2);
   font-weight: 700; }
-  #progress-ibutton:hover {
+  .progress-ibutton:hover {
     color: white; }
-  #progress-ibutton.selected {
+  .progress-ibutton.selected {
     color: #ffff66; }
-  #progress-ibutton.enabled {
+  .progress-ibutton.enabled {
     cursor: pointer; }
 
 .close-x-button {
-  position: absolute !important;
   top: 15px;
   right: 15px;
+  background: url(../assets/images/ui/icons.png) no-repeat;
+  background-position: calc(51px * -10) 0px;
+  width: 30px;
+  height: 30px;
   cursor: pointer;
-  pointer-events: all; }
+  position: absolute !important;
+  cursor: pointer; }
+  .close-x-button.enabled {
+    pointer-events: all !important; }
+  .close-x-button:hover.enabled {
+    background-position: calc(51px * -10) -51px; }
+  .close-x-button.selected {
+    cursor: pointer;
+    background-position: calc(51px * -10) -102px; }
+  .close-x-button.selected:hover {
+    cursor: pointer;
+    background-position: calc(51px * -10) -102px; }
   .close-x-button.disabled {
     cursor: default;
     pointer-events: none;
@@ -635,13 +659,25 @@ body {
 .nav-button {
   position: relative;
   margin-top: 5px;
-  margin-left: 10px;
+  margin-left: 8px;
   float: left;
   pointer-events: all; }
-  .nav-button#info-ibutton {
+  .nav-button.info-ibutton {
     float: right;
     margin-left: 0px;
-    margin-right: 10px; }
+    margin-right: 8px; }
+
+.nav-tooltip {
+  position: absolute;
+  top: 40px;
+  background: rgba(0, 0, 0, 0.5);
+  -moz-border-radius: 6px;
+  -webkit-border-radius: 6px;
+  border-radius: 6px; }
+  .nav-tooltip p {
+    font-size: 1.6em;
+    font-weight: bold;
+    padding: 2px 8px; }
 
 .overlay-title {
   position: absolute;
@@ -649,8 +685,18 @@ body {
   -webkit-transform: translateX(-50%);
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
-  font-size: 30px;
-  top: 50px; }
+  font-size: 6.2em;
+  top: 100px; }
+  .overlay-title .title-icon {
+    width: 45px;
+    height: 45px;
+    background: url(../assets/images/ui/title-icons.png) no-repeat;
+    left: -55px;
+    top: 4px;
+    cursor: default;
+    position: absolute; }
+  .overlay-title .resources-ititle {
+    background-position: 0px -45px; }
 
 .nav-slideout-container {
   position: absolute;
@@ -672,23 +718,66 @@ body {
   left: 0px;
   right: 0px;
   background: rgba(0, 0, 0, 0.6); }
-  .nav-info-container .sketch-box-solid {
-    top: 20%;
-    position: absolute;
+  .nav-info-container .nav-info-popup {
+    top: 50%;
     left: 50%;
-    -webkit-transform: translateX(-50%);
-    -ms-transform: translateX(-50%);
-    transform: translateX(-50%);
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    position: absolute;
     width: 600px;
-    box-sizing: border-box; }
-    .nav-info-container .sketch-box-solid .content {
-      padding: 25px; }
-      .nav-info-container .sketch-box-solid .content h1 {
-        color: #333; }
-    .nav-info-container .sketch-box-solid .popup-button {
-      position: relative;
-      width: 125px;
-      margin: 0 30px 30px; }
+    background: rgba(255, 255, 255, 0.8);
+    -moz-border-radius: 12px;
+    -webkit-border-radius: 12px;
+    border-radius: 12px; }
+    .nav-info-container .nav-info-popup .content {
+      padding: 20px;
+      margin-bottom: 25px; }
+      .nav-info-container .nav-info-popup .content p, .nav-info-container .nav-info-popup .content li {
+        color: black;
+        font-size: 1.8em; }
+    .nav-info-container .nav-info-popup h1 {
+      color: #663366;
+      font-size: 3.0em; }
+    .nav-info-container .nav-info-popup .popup-button {
+      box-sizing: border-box;
+      min-width: 120px;
+      height: 36px;
+      padding: 8px 15px;
+      color: white;
+      font-size: 2em;
+      font-weight: 700;
+      font-family: "Work+Sans", sans-serif;
+      background: #663366;
+      text-align: center;
+      -moz-border-radius: 6px;
+      -webkit-border-radius: 6px;
+      border-radius: 6px;
+      pointer-events: all;
+      transition: all 0.3s;
+      cursor: pointer;
+      position: absolute;
+      bottom: 25px;
+      right: 25px; }
+      .nav-info-container .nav-info-popup .popup-button:hover {
+        color: #fefefe;
+        -webkit-transform: scale(1.1, 1.1);
+        transform: scale(1.1, 1.1); }
+      .nav-info-container .nav-info-popup .popup-button:active {
+        -webkit-transform: scale(1, 1);
+        transform: scale(1, 1); }
+      .nav-info-container .nav-info-popup .popup-button.disabled {
+        cursor: default;
+        pointer-events: none;
+        opacity: 0.4; }
+      .nav-info-container .nav-info-popup .popup-button::before {
+        position: absolute;
+        width: 141px;
+        height: 98px;
+        background: url(../assets/images/ui/buttons/button-663366.png) no-repeat;
+        content: '';
+        left: -23px;
+        top: -25px;
+        z-index: -1; }
 
 #menu-view {
   position: absolute;
@@ -1015,58 +1104,62 @@ body {
         font-size: 20px;
         border: 1px solid #ccc; }
 
-#badge-view {
-  background: url(../assets/images/badges/badges-banner.png) no-repeat top center;
-  padding-top: 80px; }
-  #badge-view .badge-holder {
-    position: relative;
+#badge-view .badge-box {
+  width: 1200px;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  position: absolute; }
+#badge-view .badge-holder {
+  position: relative;
+  width: 400px;
+  height: 280px;
+  float: left;
+  margin: -10px 0px 0px 0px;
+  -webkit-transform: scale(0.7, 0.7);
+  transform: scale(0.7, 0.7); }
+  #badge-view .badge-holder .badge-ghost {
+    position: absolute;
+    display: block;
     width: 400px;
     height: 280px;
-    float: left;
-    margin: -10px 0px 0px 0px;
-    -webkit-transform: scale(0.7, 0.7);
-    transform: scale(0.7, 0.7); }
-    #badge-view .badge-holder .badge-ghost {
-      position: absolute;
-      display: block;
-      width: 400px;
-      height: 280px;
-      top: 0px;
-      left: 50%;
-      margin-left: -200px;
-      background: url(../assets/images/badges/badge-ghost.png) no-repeat; }
-    #badge-view .badge-holder .badge {
-      position: absolute;
-      display: block;
-      width: 400px;
-      height: 280px;
-      top: 0px;
-      left: 50%;
-      margin-left: -200px; }
-    #badge-view .badge-holder .badge-banner {
-      background: url(../assets/images/badges/badge-bg.png) no-repeat top center;
-      position: absolute;
-      display: block;
-      bottom: -100px;
-      left: 50%;
-      margin-left: -200px;
-      width: 400px;
-      height: 85px; }
-      #badge-view .badge-holder .badge-banner h1 {
-        font-size: 3.6em;
-        text-align: center;
-        margin-top: 30px;
-        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); }
-    #badge-view .badge-holder:nth-of-type(2) .badge-banner {
-      background-position: 0 -85px; }
-    #badge-view .badge-holder:nth-of-type(3) .badge-banner {
-      background-position: 0 -170px; }
-    #badge-view .badge-holder:nth-of-type(4) .badge-banner {
-      background-position: 0 -255px; }
-    #badge-view .badge-holder:nth-of-type(5) .badge-banner {
-      background-position: 0 -340px; }
-    #badge-view .badge-holder:nth-of-type(6) .badge-banner {
-      background-position: 0 -425px; }
+    top: 0px;
+    left: 50%;
+    margin-left: -200px;
+    background: url(../assets/images/badges/badge-ghost.png) no-repeat; }
+  #badge-view .badge-holder .badge {
+    position: absolute;
+    display: block;
+    width: 400px;
+    height: 280px;
+    top: 0px;
+    left: 50%;
+    margin-left: -200px; }
+  #badge-view .badge-holder .badge-banner {
+    background: url(../assets/images/badges/badge-bg.png) no-repeat top center;
+    position: absolute;
+    display: block;
+    bottom: -100px;
+    left: 50%;
+    margin-left: -200px;
+    width: 400px;
+    height: 85px; }
+    #badge-view .badge-holder .badge-banner h1 {
+      font-size: 3.6em;
+      text-align: center;
+      margin-top: 30px;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); }
+  #badge-view .badge-holder:nth-of-type(2) .badge-banner {
+    background-position: 0 -85px; }
+  #badge-view .badge-holder:nth-of-type(3) .badge-banner {
+    background-position: 0 -170px; }
+  #badge-view .badge-holder:nth-of-type(4) .badge-banner {
+    background-position: 0 -255px; }
+  #badge-view .badge-holder:nth-of-type(5) .badge-banner {
+    background-position: 0 -340px; }
+  #badge-view .badge-holder:nth-of-type(6) .badge-banner {
+    background-position: 0 -425px; }
 
 .progress-text {
   font-size: 150px;
@@ -1107,10 +1200,8 @@ body {
   position: absolute; }
 
 #resources-view {
-  width: 1200px;
-  height: 540px;
-  padding-top: 80px;
-  top: 5%;
+  width: 100vw;
+  height: 100vh;
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
