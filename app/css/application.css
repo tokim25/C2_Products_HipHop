@@ -730,8 +730,7 @@ body {
     -webkit-border-radius: 12px;
     border-radius: 12px; }
     .nav-info-container .nav-info-popup .content {
-      padding: 20px;
-      margin-bottom: 25px; }
+      padding: 20px; }
       .nav-info-container .nav-info-popup .content p, .nav-info-container .nav-info-popup .content li {
         color: black;
         font-size: 1.8em; }
