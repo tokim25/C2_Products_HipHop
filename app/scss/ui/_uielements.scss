@@ -25,7 +25,7 @@
 .module-title {
   @include horizontal-align();
 
-  width: 600px;
+  width: 800px;
   height: 40px;
   top: 2%;
   @extend %unselectable;
