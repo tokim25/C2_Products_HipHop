@@ -12,6 +12,7 @@
   background: white;
 }
 
+
 .spreadsheet-zoom-container {
   position: absolute;
   left: 0px;
@@ -225,7 +226,7 @@
     top: 60px;
     & .ratecard-q {
       margin-left: -40px;
-      margin-top: 10px;
+      margin-top: -2px;
       color: white;
       font-family: $font-h1;
       font-size: 3.8em;
@@ -244,11 +245,15 @@
 
 }
 
+.proto-fill-in, .proto-choice {
+  display: none !important;
+}
+
 .ratecard-answer-box {
   position: absolute;
   left: 140px;
   & .content {
-    width: 700px;
+    width: 730px;
     position: absolute;
   }
   & .ratecard-answer-letter {
@@ -263,8 +268,10 @@
     box-sizing: border-box;
     position: relative;
     float: left;
-    width: 330px;
+    width: 340px;
     margin: 0 15px 8px 0;
+    padding: 5px 0px 0px 10px;
+    background: rgba(255,255,255,0.2);
 
     cursor: pointer;
 
@@ -284,6 +291,7 @@
         text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
 
       }
+      background: rgba(255,255,255,0.4);
     }
 
     &.disabled {
@@ -291,6 +299,7 @@
 
       cursor: default;
     }
+
 
   }
 
@@ -305,7 +314,10 @@
     box-sizing: border-box;
     padding: 0 10px;
     margin-top: 20px;
+
   }
+
+
 
 
 

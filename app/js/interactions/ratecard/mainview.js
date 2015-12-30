@@ -188,7 +188,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratec
                 if (type === 'choice') {
                     _.each(curQuestion.choices, function (choice, index) {
                         $choice = $proto.clone();
-                        $choice.removeClass(protoClass);
+                        $choice.removeClass(protoClass).addClass('enabled');
                         $choice.html('<span class="ratecard-answer-letter">' + letters[index] +'</span><p>' + choice.text + '</p>')
                         $choice.data('choice', choice);
                         $choice.data('index', index);
@@ -203,20 +203,39 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratec
                     setTimeout(function () {$choice.focus(); trace('focusChoice: ', 4); trace($choice, 4)}, 500);
                 }
 
+                // set custom zoom level
+                if (curQuestion.zoomlevel != undefined) {
+                    this.startZoom = curQuestion.zoomlevel;
+                } else if (this.model.get('zoomlevel') != undefined) {
+                    this.startZoom = this.model.get('zoomlevel');
+                } else {
+                    this.startZoom = 50;
+                }
+
+                TweenMax.set(this.ui.questionBox, {rotationX: '-180deg'});
 
                 setTimeout(function () {
                     TweenMax.set(this.ui.questionBox, {autoAlpha: 1.0});
-                    var heightOffset = this.ui.questionBox.find('.content').height() + this.ui.questionBox.position().top;
+                    var heightOffset = this.ui.questionBox.find('.content').height() + this.ui.questionBox.position().top,
+                        maxHeight = 0;
                     TweenMax.set(this.ui.questionBox, {autoAlpha: 0.0});
 
-                    //TweenMax.set(this.ui.answerChoice, {autoAlpha: 0.0});
+                    // Ensure all the answer choices are of the same height
+                    TweenMax.set(this.ui.answerChoice, {autoAlpha: 1.0});
+                    this.$('.ratecard-answer.enabled').each(function () {
+                        maxHeight = Math.max(maxHeight, $(this).height());
+                    });
+
+                    this.$('.ratecard-answer.enabled').height(maxHeight);
+
+                    TweenMax.set(this.ui.answerChoice, {autoAlpha: 0.0});
 
 
                     this.ui.answerBox.css('top', heightOffset + 25 + 'px');
-                    TweenMax.set(this.ui.questionBox, {rotationX: '-=180deg'});
+
 
                     var tl = new TimelineMax();
-                    tl.add(TweenMax.to(this.ui.questionBox, 0.5, {rotationX: '+=180deg', autoAlpha: 1.0}))
+                    tl.add(TweenMax.to(this.ui.questionBox, 0.5, {rotationX: '0deg', autoAlpha: 1.0}))
                         .add(TweenMax.staggerTo('.ratecard-answer', 1.0, {delay: 0.3, autoAlpha: 1.0}, 0.4));
 
                     var yPos = this.ui.spreadsheetFixed.height(),
@@ -317,7 +336,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratec
 
             resetZoom: function () {
                 this.ui.zoomControl.slider( 'value', this.startZoom);
-                this.setZoom(this.startZoom / 100);
+                this.setZoom(this.startZoom / 100, 0);
             },
 
             setZoom: function (zoom, duration) {

@@ -251,13 +251,14 @@
   & .popup-body {
     p, ul, li, b, a {
       color: inherit;
+      line-height: 130%;
+      font-size: 17px;
+      font-weight: 400;
     }
     p {
       position: relative;
       font-family: $font-body;
-      line-height: 130%;
-      font-size: 17px;
-      font-weight: 400;
+
       margin-bottom: 10px;
       color: inherit;
     }

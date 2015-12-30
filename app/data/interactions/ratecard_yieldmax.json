@@ -17,6 +17,8 @@
 
     "randomize": true,
 
+    "zoomlevel": 47,
+
     "text": {
         "splash": {
             "header": "Directions",
@@ -38,7 +40,7 @@
                 "scrolling": "yieldmax-bg-scrolling"
             },
             "type": "choice",
-            "text": "Each sales channel is approved to sell from a specific selection of Pandora products. Of the five product categories, the Performance team focuses on three. Can you locate the three performance product categories?",
+            "text": "Each sales channel is approved to sell from a specific selection of Pandora products. Of the five product categories, the Performance team focuses on three. What are they?",
             "pattern": 0,
             "highlights": {
                 "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
@@ -49,7 +51,7 @@
                     "text": "Display, Audio and Video",
                     "result": "correct",
                     "feedback": {
-                        "title": "I see you shaking that thang!",
+                        "title": "You got it!",
                         "body": "The Performance team sells Web, mobile and tablet versions of our display ad products. Audio products fetch premium rates for performance campaigns. That's because there's a smaller supply of them in our non-guaranteed impression bucket. And just like audio, video products are high attention-grabbing products in Pandora’s catalog. That means we have a limited supply and a high demand."
                     }
                 },
@@ -70,7 +72,7 @@
                     }
                 },
                 {
-                    "text": "Display Everywhere, Video Everywhere and Audio Everywhere",
+                    "text": "Display Everywhere, Video<br>Everywhere and Audio Everywhere",
                     "result": "wrong",
                     "feedback": {
                         "title": "Nah, homey.",
@@ -96,7 +98,7 @@
                     "text": "$1.85",
                     "result": "correct",
                     "feedback": {
-                        "title": "You got it!",
+                        "title": "I see you shaking that thang!",
                         "body": "This Value CPM will run for the first 7 days or 100,000 impressions."
                     }
                 },

@@ -163,20 +163,27 @@ define(["marionette",
 
                 this.numWrong = 0;
 
+                TweenMax.set(this.ui.questionBox, {rotationX: '-180deg'});
 
                 setTimeout(function () {
                     TweenMax.set(this.ui.questionBox, {autoAlpha: 1.0});
-                    var heightOffset = this.ui.questionBox.find('.content').height() + this.ui.questionBox.position().top;
+                    var heightOffset = this.ui.questionBox.find('.content').height() + this.ui.questionBox.position().top,
+                        maxHeight = 0;
                     TweenMax.set(this.ui.questionBox, {autoAlpha: 0.0});
 
-                    //TweenMax.set(this.ui.answerChoice, {autoAlpha: 0.0});
+                    // Ensure all the answer choices are of the same height
+                    TweenMax.set(this.ui.answerChoice, {autoAlpha: 1.0});
+                    this.$('.gofish-answer.enabled p').each(function () {
+                        maxHeight = Math.max(maxHeight, $(this).height());
+                    });
+
+                    this.$('.gofish-answer.enabled p').height(maxHeight);
 
 
                     this.ui.answerBox.css('top', heightOffset + 25 + 'px');
-                    TweenMax.set(this.ui.questionBox, {rotationX: '-=180deg'});
 
                     var tl = new TimelineMax();
-                    tl.add(TweenMax.to(this.ui.questionBox, 0.5, {rotationX: '+=180deg', autoAlpha: 1.0}))
+                    tl.add(TweenMax.to(this.ui.questionBox, 0.5, {rotationX: '0deg', autoAlpha: 1.0}))
                         .add(TweenMax.staggerTo('.gofish-answer', 1.0, {delay: 0.3, autoAlpha: 1.0}, 0.4));
                 }.bind(this), 100);
 

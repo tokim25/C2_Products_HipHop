@@ -331,7 +331,7 @@
                     }
                 },
                 {
-                    "text": "Increased advocacy for a brand",
+                    "text": "Increased advocacy<br>for a brand",
                     "result": "wrong",
                     "feedback": {
                         "title": "Try again, homey!",
@@ -339,7 +339,7 @@
                     }
                 },
                 {
-                    "text": "Emotional attachment between the listener and the brand",
+                    "text": "Listener's emotional attachment to the brand",
                     "result": "wrong",
                     "feedback": {
                         "title": "Not quite!",
@@ -347,7 +347,7 @@
                     }
                 },
                 {
-                    "text": "Increased brand awareness",
+                    "text": "Increased brand<br>awareness",
                     "result": "wrong",
                     "feedback": {
                         "title": "Ouch, not quite.",

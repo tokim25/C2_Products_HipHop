@@ -88,12 +88,12 @@
   position: absolute;
   left: 50%;
   width: 600px;
-  margin-left: -350px;
-  top: 230px;
+  margin-left: -360px;
+  top: 190px;
 
   & .gofish-question-box{
     position: absolute;
-    width: 500px;
+    width: 550px;
 
     & .gofish-q {
       margin-left: -35px;
@@ -118,9 +118,9 @@
 
 .gofish-answer-box {
   position: absolute;
-  left: 25px;
+  left: 15px;
   & .content {
-    width: 500px;
+    width: 550px;
     position: absolute;
   }
   & .gofish-answer-letter {
@@ -135,8 +135,10 @@
     box-sizing: border-box;
     position: relative;
     float: left;
-    width: 230px;
+    width: 255px;
     margin: 0 15px 8px 0;
+    padding: 5px 0px 0px 10px;
+    background: rgba(255,255,255,0.3);
 
     cursor: pointer;
 
@@ -147,15 +149,16 @@
     &.selected, &:hover.enabled {
       & p {
         color: #56e7f5;
-        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
 
-        font-weight: 700
+        //font-weight: 700
       }
       & .gofish-answer-letter {
         color: #56e7f5;
         text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
 
       }
+      background: rgba(255,255,255,0.1);
     }
 
     &.disabled {

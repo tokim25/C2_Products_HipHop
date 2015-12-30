@@ -1675,13 +1675,13 @@ body {
   .splash-text-container .popup-body {
     position: relative; }
     .splash-text-container .popup-body p, .splash-text-container .popup-body ul, .splash-text-container .popup-body li, .splash-text-container .popup-body b, .splash-text-container .popup-body a {
-      color: inherit; }
+      color: inherit;
+      line-height: 130%;
+      font-size: 17px;
+      font-weight: 400; }
     .splash-text-container .popup-body p {
       position: relative;
       font-family: "Avenir", sans-serif;
-      line-height: 130%;
-      font-size: 17px;
-      font-weight: 400;
       margin-bottom: 10px;
       color: inherit; }
     .splash-text-container .popup-body a {
@@ -2572,7 +2572,7 @@ body {
     top: 60px; }
     .ratecard-qa-container .ratecard-question-box .ratecard-q {
       margin-left: -40px;
-      margin-top: 10px;
+      margin-top: -2px;
       color: white;
       font-family: "Rammetto One", cursive;
       font-size: 3.8em; }
@@ -2586,11 +2586,14 @@ body {
       line-height: 120%;
       font-weight: 400; }
 
+.proto-fill-in, .proto-choice {
+  display: none !important; }
+
 .ratecard-answer-box {
   position: absolute;
   left: 140px; }
   .ratecard-answer-box .content {
-    width: 700px;
+    width: 730px;
     position: absolute; }
   .ratecard-answer-box .ratecard-answer-letter {
     color: white;
@@ -2602,18 +2605,22 @@ body {
     box-sizing: border-box;
     position: relative;
     float: left;
-    width: 330px;
+    width: 340px;
     margin: 0 15px 8px 0;
+    padding: 5px 0px 0px 10px;
+    background: rgba(255, 255, 255, 0.2);
     cursor: pointer; }
     .ratecard-answer-box .ratecard-answer-choice .content {
       padding: 20px; }
-    .ratecard-answer-box .ratecard-answer-choice.selected p, .ratecard-answer-box .ratecard-answer-choice:hover.enabled p {
-      color: #ff6;
-      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
-      font-weight: 700; }
-    .ratecard-answer-box .ratecard-answer-choice.selected .ratecard-answer-letter, .ratecard-answer-box .ratecard-answer-choice:hover.enabled .ratecard-answer-letter {
-      color: #ff6;
-      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2); }
+    .ratecard-answer-box .ratecard-answer-choice.selected, .ratecard-answer-box .ratecard-answer-choice:hover.enabled {
+      background: rgba(255, 255, 255, 0.4); }
+      .ratecard-answer-box .ratecard-answer-choice.selected p, .ratecard-answer-box .ratecard-answer-choice:hover.enabled p {
+        color: #ff6;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        font-weight: 700; }
+      .ratecard-answer-box .ratecard-answer-choice.selected .ratecard-answer-letter, .ratecard-answer-box .ratecard-answer-choice:hover.enabled .ratecard-answer-letter {
+        color: #ff6;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2); }
     .ratecard-answer-box .ratecard-answer-choice.disabled {
       opacity: 0.4 !important;
       cursor: default; }
@@ -2806,11 +2813,11 @@ body {
   position: absolute;
   left: 50%;
   width: 600px;
-  margin-left: -350px;
-  top: 230px; }
+  margin-left: -360px;
+  top: 190px; }
   .gofish-qa-container .gofish-question-box {
     position: absolute;
-    width: 500px; }
+    width: 550px; }
     .gofish-qa-container .gofish-question-box .gofish-q {
       margin-left: -35px;
       margin-top: 5px;
@@ -2828,9 +2835,9 @@ body {
 
 .gofish-answer-box {
   position: absolute;
-  left: 25px; }
+  left: 15px; }
   .gofish-answer-box .content {
-    width: 500px;
+    width: 550px;
     position: absolute; }
   .gofish-answer-box .gofish-answer-letter {
     color: #ffa;
@@ -2842,18 +2849,21 @@ body {
     box-sizing: border-box;
     position: relative;
     float: left;
-    width: 230px;
+    width: 255px;
     margin: 0 15px 8px 0;
+    padding: 5px 0px 0px 10px;
+    background: rgba(255, 255, 255, 0.3);
     cursor: pointer; }
     .gofish-answer-box .gofish-answer-choice .content {
       padding: 20px; }
-    .gofish-answer-box .gofish-answer-choice.selected p, .gofish-answer-box .gofish-answer-choice:hover.enabled p {
-      color: #56e7f5;
-      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
-      font-weight: 700; }
-    .gofish-answer-box .gofish-answer-choice.selected .gofish-answer-letter, .gofish-answer-box .gofish-answer-choice:hover.enabled .gofish-answer-letter {
-      color: #56e7f5;
-      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2); }
+    .gofish-answer-box .gofish-answer-choice.selected, .gofish-answer-box .gofish-answer-choice:hover.enabled {
+      background: rgba(255, 255, 255, 0.1); }
+      .gofish-answer-box .gofish-answer-choice.selected p, .gofish-answer-box .gofish-answer-choice:hover.enabled p {
+        color: #56e7f5;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); }
+      .gofish-answer-box .gofish-answer-choice.selected .gofish-answer-letter, .gofish-answer-box .gofish-answer-choice:hover.enabled .gofish-answer-letter {
+        color: #56e7f5;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2); }
     .gofish-answer-box .gofish-answer-choice.disabled {
       opacity: 0.4 !important;
       cursor: default; }

@@ -17,6 +17,8 @@
 
     "randomize": true,
 
+    "zoomlevel": 45,
+
     "text": {
         "splash": {
             "header": "Directions",
