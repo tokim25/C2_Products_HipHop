@@ -10,7 +10,7 @@
     "alwaysShowIntro": true,
     "roleType": "",
     "lockingMode": "open",
-    "setAllComplete": false,
+    "setAllComplete": true,
     "returnToMenuAfterInteraction": true,
     "returnToMenuAfterLastSubModule": true,
     "viewInteractionAtCourseStart": false,
