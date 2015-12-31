@@ -29,7 +29,8 @@ require.config({
         soundjs: 'lib/createjs/soundjs-0.6.0.min',
         ScrollMagic: 'lib/ScrollMagic',
         'ScrollMagic.debug': 'lib/plugins/debug.addIndicators',
-        'animation.gsap': 'lib/plugins/animation.gsap'
+        'animation.gsap': 'lib/plugins/animation.gsap',
+        'jquery.winFocus': 'lib/plugins/winfocus'
     },
     shim : {
         jquery : {

@@ -143,6 +143,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/mixro
                 $button.addClass('enabled button-reveal').removeClass('disabled');
                 setTimeout(function () {
                     $button.removeClass('button-reveal');
+
                 }.bind(this), 1600)
             } else {
                 $button.removeClass('enabled').addClass('disabled');

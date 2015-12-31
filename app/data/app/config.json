@@ -29,6 +29,11 @@
             "url": "data/app/preloads.json"
         },
         {
+            "name": "Winfocus",
+            "path": "app/windowfocus/windowfocusmodule",
+            "url": ""
+        },
+        {
             "name": "Soundmap",
             "path": "app/soundmap/soundmapmodule",
             "url": "data/app/soundmap.json"

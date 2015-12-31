@@ -137,6 +137,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
         buttonEnable: function ($button, enable) {
             if(enable) {
                 $button.addClass('enabled button-reveal').removeClass('disabled');
+
                 setTimeout(function () {
                     $button.removeClass('button-reveal');
                 }.bind(this), 1600)
