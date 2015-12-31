@@ -1463,18 +1463,20 @@ body {
   position: absolute;
   top: 0px; }
 
-.splash-view .popup-button {
-  position: absolute;
-  bottom: 5%;
-  right: 5%;
-  -webkit-transform: scale(1.2, 1.2);
-  transform: scale(1.2, 1.2); }
-  .splash-view .popup-button:hover {
-    -webkit-transform: scale(1.3, 1.3);
-    transform: scale(1.3, 1.3); }
-  .splash-view .popup-button:active {
+.splash-view {
+  position: absolute; }
+  .splash-view .popup-button {
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
     -webkit-transform: scale(1.2, 1.2);
     transform: scale(1.2, 1.2); }
+    .splash-view .popup-button:hover {
+      -webkit-transform: scale(1.3, 1.3);
+      transform: scale(1.3, 1.3); }
+    .splash-view .popup-button:active {
+      -webkit-transform: scale(1.2, 1.2);
+      transform: scale(1.2, 1.2); }
 
 .splash-bg-elements {
   position: absolute;

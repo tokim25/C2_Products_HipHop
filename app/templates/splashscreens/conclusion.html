@@ -6,16 +6,25 @@
         <div class="splash-bg-elements bg-<%= modulename %>"></div>
 
 
+        <% if (badge != null) { %>
         <div class="conclusion-image-container color-<%= modulename %>">
-            <% if (badge != null) { %>
             <h1 class="conclusion-title" style="color:<%= colors.highlightColor %>;">Earned Badge</h1>
             <img class="conclusion-badge" src="assets/images/badges/<%= badge.id %>.png"/>
             <div class="conclusion-badge-title" ><h1 style="color:<%= colors.highlightColor %>;"><%= badge.name %></h1></div>
             <% } else { %>
             <div class="splash-image "  style="background-image: url(assets/images/splashpages/<%= modulename %>.png);"></div>
             <div class="splash-title" style="color:<%= colors.highlightColor %>;"><%= name %></div>
-            <% } %>
         </div>
+        <% } %>
+        <% trace("NAME: " + name, 4) %>
+        <% if (badge == null) { %>
+        <div class="splash-title-bg"></div>
+
+        <div class="splash-image-container color-<%= modulename %>">
+            <div class="splash-image "  style="background-image: url(assets/images/splashpages/<%= modulename %>.png);"></div>
+            <div class="splash-title" style="color:<%= colors.highlightColor %>;"><%= name %></div>
+        </div>
+        <% } %>
 
 
         <hr class="splash-hr"  style="background-color:<%= colors.accentColor %>;" />

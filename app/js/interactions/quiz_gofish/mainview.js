@@ -83,6 +83,7 @@ define(["marionette",
 
                 conclModel.colors = this.model.get('colors');
                 conclModel.badge = this.model.get('menuModel').get('badge');
+                conclModel.name = this.model.get('name');
                 conclModel.modulename = this.model.get('menuModel').get('moduleName').toLowerCase();
                 conclObj = {
                     'template': conclusiontext,
