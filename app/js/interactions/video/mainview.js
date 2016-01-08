@@ -27,6 +27,11 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/video
             trace('mainview: initialize()');
             this.model = options.model;
 
+            this.listenTo(vent, 'window:lose-focus', this.loseFocus);
+            this.listenTo(vent, 'window:resume-clicked', this.getFocus);
+
+            this.videoPlaying = false;
+            this.resumeVideo = false;
         },
 
         onRender: function() {
@@ -134,6 +139,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/video
 
         onVideoComplete: function () {
             this.ui.continueButton.addClass('enabled').removeClass('disabled');
+            this.videoPlaying = false;
         },
 
         onButtonClicked: function (e) {
@@ -154,6 +160,16 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/video
                 this.onVideoComplete();
             }.bind(this));
 
+            this.ui.video.bind("pause", function() {
+                this.videoPlaying = false;
+                trace("video PAUSE", 4);
+            }.bind(this));
+
+            this.ui.video.bind("play", function() {
+                this.videoPlaying = true;
+                trace("video PLAY", 4);
+            }.bind(this));
+
             this.ui.video.hide();
             var videoFile = this.model.get('videoPath'),
                 //markup = "<source src='"+videoFile+".mp4' type='video/mp4'><source src='"+videoFile+".webm' type='video/webm'>";
@@ -161,6 +177,21 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/video
             this.ui.video.html(markup);
             this.ui.video[0].load();
         },
+
+        loseFocus: function () {
+              if(this.videoPlaying) {
+                  this.ui.video[0].pause();
+                  this.resumeVideo = true;
+              }
+        },
+
+        getFocus: function () {
+            if(this.resumeVideo) {
+                this.ui.video[0].play();
+            }
+            this.resumeVideo = false;
+        },
+
 
         showConclusion: function () {
             //this.conclusion.$el.fadeIn();
