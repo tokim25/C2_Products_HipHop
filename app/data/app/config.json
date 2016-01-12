@@ -55,6 +55,18 @@
         }
     ],
 
+    "roleChooser": {
+        "label": "Hey Rocker! To get started, choose your role and enter your name:",
+        "roles": [
+            {"id": "national", "title": "National"},
+            {"id": "local", "title": "Local"},
+            {"id": "inside", "title": "Inside"},
+            {"id": "performance", "title": "Performance"},
+            {"id": "anz", "title": "ANZ"}
+        ]
+    },
+
+
     "modules--": [
         {
             "name": "Tracking",

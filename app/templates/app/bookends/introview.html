@@ -7,7 +7,7 @@
            <div class="intro-title"></div>
 
             <div class="intro-rolechooser-container">
-                <h2 class="intro-rolechooser-title"><%= text.roleChooser.label %></h2>
+                <h2 class="intro-rolechooser-title"><%= roleChooser.label %></h2>
                 <div class="intro-rolechooser-input">
                     <div class="input-item">
                         <div class="input-label">name</div>
@@ -16,7 +16,7 @@
                     <div class="input-item">
                         <div class="input-label">role</div>
                         <select id="intro-user-role" class="styled-select" name="foo">
-                            <% _.each(text.roleChooser.roles, function(role){ %>
+                            <% _.each(roleChooser.roles, function(role){ %>
                             <option value="<%= _.escape(role.id)%>">
                                 <%= _.escape(role.title) %>
                             </option>
