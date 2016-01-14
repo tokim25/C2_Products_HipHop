@@ -25,6 +25,11 @@
             "url": ""
         },
         {
+            "name": "Jira",
+            "path": "app/jira/jira",
+            "url": "data/app/jira.json"
+        },
+        {
             "name": "Preloads",
             "path": "app/preloads/preloadmodule",
             "url": "data/app/preloads.json"
@@ -59,11 +64,17 @@
     "roleChooser": {
         "label": "Hey Rocker! To get started, choose your role and enter your name:",
         "roles": [
-            {"id": "national", "title": "National"},
-            {"id": "local", "title": "Local"},
-            {"id": "inside", "title": "Inside"},
-            {"id": "performance", "title": "Performance"},
-            {"id": "anz", "title": "ANZ"}
+            {"id": "national", "title": "National Account Strategist"},
+            {"id": "national", "title": "Local Account Strategist"},
+            {"id": "national", "title": "National Campaign Specialist"},
+            {"id": "local", "title": "Local Campaign Specialist"},
+            {"id": "inside", "title": "Inside Campaign Specialist"},
+            {"id": "national", "title": "National Associate Campaign Specialist"},
+            {"id": "local", "title": "Local Associate Campaign Specialist"},
+            {"id": "inside", "title": "Inside Associate Campaign Specialist"},
+            {"id": "performance", "title": "Performance Account Manager"},
+            {"id": "performance", "title": "Performance Sales Planner"},
+            {"id": "national", "title": "ANZ Account Manager"}
         ]
     },
 
