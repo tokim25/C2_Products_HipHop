@@ -63,7 +63,7 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
 
             }
 
-            vent.trigger('update-jira', {'jiraItem':'question: ' + this.curIndex});
+            vent.trigger('update-jira', {'item':'question: ' + this.curIndex});
 
         },
 
