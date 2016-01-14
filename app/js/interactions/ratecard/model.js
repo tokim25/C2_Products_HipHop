@@ -62,6 +62,8 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
 
             }
 
+            vent.trigger('update-jira', {'jiraItem':'question: ' + this.curIndex});
+
         },
 
         updateChoice: function (index) {

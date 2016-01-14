@@ -42,6 +42,7 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
         setID: function (dragID) {
             if(this.descriptions[dragID] == undefined) {
                 this.numCompleted = this.numCompleted + 1;
+                vent.trigger('update-jira', {'jiraItem':'numCompleted: ' + this.numCompleted});
             }
             this.descriptions[dragID] = true;
 

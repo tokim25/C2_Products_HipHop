@@ -40,6 +40,7 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
 
         updateChoice: function (dataID) {
             this.curChoice = this.ctas.get(dataID);
+            vent.trigger('update-jira', {'jiraItem':'cta: ' + dataID});
         },
 
         isCorrect: function () {

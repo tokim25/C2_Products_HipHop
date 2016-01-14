@@ -1,6 +1,6 @@
 {
     "projectTitle": "The School of Hip Hop: Intro to Products",
-    "JIRAEnabled": false,
+    "JIRAEnabled": true,
     "inLMS": false,
     "LMSType": "SCORM",
     "hasIntro": true,
