@@ -10,7 +10,15 @@
   }
 }
 
-.intro-rolechooser-container {
+.intro-elements {
+  @extend %view;
+}
+
+.intro-element {
+  position: absolute;
+}
+
+#intro-rolechooser-container {
   @include horizontal-align;
   width: 500px;
   top: 50%;
@@ -56,6 +64,22 @@
       }
     }
   }
+}
+
+.intro-text {
+  font-family: $font-body;
+  text-transform: uppercase;
+  font-size: 3em;
+  color: white;
+  position: relative;
+  margin: 0px auto;
+  text-align: center;
+  font-weight: 600;
+}
+
+#img-intro-record img{
+  position: absolute;
+  display: block;
 }
 
 

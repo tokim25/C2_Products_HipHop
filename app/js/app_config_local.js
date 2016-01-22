@@ -1,6 +1,6 @@
 /**
  * Created with IntelliJ IDEA.
- * User: SamBrick
+ * User: John Hoffsis
  * Date: 25/02/2015
  * Time: 13:12
  * To change this template use File | Settings | File Templates.
@@ -17,6 +17,7 @@ require.config({
         tweenmax: 'lib/greensock/TweenMax',
         drawsvgplugin: 'lib/greensock/plugins/DrawSVGPlugin',
         scrolltoplugin: 'lib/greensock/plugins/ScrollToPlugin',
+        splittext: 'lib/greensock/utils/SplitText',
         backbone : 'lib/backbone',
         'backbone.wreqr' : 'lib/backbone.wreqr',
         'backbone.babysitter' : 'lib/backbone.babysitter',
@@ -49,6 +50,10 @@ require.config({
         drawsvgplugin: {
             deps: ['tweenmax'],
             exports: 'DrawSVGPlugin'
+        },
+        splittext: {
+            deps: ['tweenmax'],
+            exports: 'SplitText'
         },
         scrolltoplugin: {
             deps: ['tweenmax'],
@@ -104,6 +109,7 @@ require(
         'ScrollMagic.debug',
         "animation.gsap",
         "drawsvgplugin",
+        "splittext",
         "scrolltoplugin",
         "utils/global",
         "json2",
@@ -120,17 +126,17 @@ require(
             academy.start();
 
             /*window.addEventListener("scroll", function (e) {
-                document.body.scrollLeft = 0;
-                //trace("listening for scroll...", 3)
-            })*/
+             document.body.scrollLeft = 0;
+             //trace("listening for scroll...", 3)
+             })*/
 
             /*var $body = $(document);
-            $body.bind('scroll', function() {
-                // "Disable" the horizontal scroll.
-                if ($body.scrollLeft() !== 0) {
-                    $body.scrollLeft(0);
-                }
-            });*/
+             $body.bind('scroll', function() {
+             // "Disable" the horizontal scroll.
+             if ($body.scrollLeft() !== 0) {
+             $body.scrollLeft(0);
+             }
+             });*/
 
         });
     }

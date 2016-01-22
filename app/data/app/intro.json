@@ -2,22 +2,310 @@
     "name": "School of Hip Hop",
 
     "assetManifest": [
-
+        {"id": "intro-pandora-logo", "src": "assets/images/intro/intro-pandora-logo.png"},
+        {"id": "intro-rote-logo", "src": "assets/images/intro/intro-rote-logo.png"},
+        {"id": "intro-banner", "src": "assets/images/intro/intro-banner.png"},
+        {"id": "intro-record-light", "src": "assets/images/intro/intro-record-light.png"},
+        {"id": "intro-record", "src": "assets/images/intro/intro-record.png"}
     ],
 
     "modulename": "intro",
 
-    "colors": {"backgroundColor": "#336699"},
+    "backgroundColor": "#084364",
 
-    "text": {
+    "roleChooserLabel": "Enter your name and select your role.",
 
-        "splash": {
-            "header": "Welcome",
-            "body": [
-                "<p>Welcome 1...</p>",
-                "<p>Welcome 2...</p>",
-                "<p>Welcome 3...</p>"
-            ]
+    "elements": [
+
+
+        {
+            "id": "txt-intro-welcome",
+            "class": "intro-text",
+            "el": "<h2>welcome to</h2>",
+            "props": {
+                "top": "200px",
+                "scale": 2
+            }
+        },
+
+        {
+            "id": "img-intro-banner",
+            "class": "",
+            "el": "<div><img src='assets/images/intro/intro-banner.png'/></div>",
+            "props": {
+                "width": "500px",
+                "height": "175px",
+                "position": "relative",
+                "margin": "0px auto",
+                "top": "130px",
+                "filter": "blur(6px)",
+                "-webkit-filter": "blur(6px)"
+            }
+        },
+
+        {
+            "id": "txt-intro-subhead",
+            "class": "intro-text",
+            "el": "<h2>introduction to revenue operations</h2>",
+            "props": {
+                "top": "170px"
+            }
+        },
+        {
+            "id": "img-intro-record",
+            "el": "<div><img id='img-intro-record-disc' src='assets/images/intro/intro-record.png'/><img src='assets/images/intro/intro-record-light.png'/></div>",
+            "props": {
+                "top": "35%",
+                "width": "900px",
+                "marginLeft": "-450px",
+                "left": "50%"
+            }
+        },
+        {
+            "id": "img-pandora-logo",
+            "el": "<img src='assets/images/intro/intro-pandora-logo.png'/>",
+            "props": {
+                "right": "25px",
+                "marginRight": "0px",
+                "top": "25px"
+            }
+        },
+
+        {
+            "id": "img-rote-logo",
+            "el": "<img src='assets/images/intro/intro-rote-logo.png'/>",
+            "props": {
+                "bottom": "200px",
+                "left": "50%",
+                "marginLeft": "-112px"
+            }
         }
-    }
+    ],
+
+
+    "enter": [
+        {
+            "id": "img-rote-logo",
+            "type": "from",
+            "duration": 4,
+            "startTime": 2,
+            "props": {
+                "autoAlpha": 0
+            }
+        },
+        {
+            "type": "group",
+            "tweens": [
+                {
+                    "id": "img-pandora-logo",
+                    "type": "from",
+                    "duration": 2,
+                    "props": {
+                        "top": "300px",
+                        "right": "50%",
+                        "marginRight": "-70px",
+                        "ease": "Circ.easeOut"
+                    }
+                },
+                {
+                    "id": "img-rote-logo",
+                    "type": "to",
+                    "duration": 2,
+                    "props": {
+                        "bottom": "0px",
+                        "left": "0%",
+                        "marginLeft": "0px",
+                        "ease": "Circ.easeOut"
+                    }
+                }
+            ]
+        },
+
+        {
+            "id": "txt-intro-welcome",
+            "type": "splitText",
+            "splitConfig": {"type": "chars", "position": "absolute"},
+            "tweenProps": {
+                "type": "staggerFromTo",
+                "duration": 1.4,
+                "startTime": 1.3,
+                "staggerOffset": 0.06,
+                "props1": {
+                    "transformOrigin": "center bottom'",
+                    "scaleY": 0.0,
+                    "scaleX": 1.2
+                },
+                "props2": {
+                    "autoAlpha": 1.0,
+                    "scale": 1,
+                    "ease": "Elastic.easeOut"
+                }
+            }
+
+        },
+        {
+            "id": "txt-intro-welcome",
+            "type": "to",
+            "duration": 0.6,
+            "props": {
+                "alpha": 0.4,
+                "scale": 1,
+                "ease": "Back.easeOut",
+                "y": "-=100"
+            }
+
+        },
+        {
+            "id": "img-intro-banner",
+            "type": "fromTo",
+            "duration": 0.5,
+            "props1": {
+                "alpha": 0.0,
+                "scaleY": 0.3,
+                "scaleX": 0.2,
+                "rotation": "-600deg",
+                "transformOrigin": "center center",
+                "ease": "Circ.easeOut"
+            },
+            "props2": {
+                "scaleY": 0.75,
+                "scaleX": 0.75,
+                "alpha": 0.3,
+                "rotation": "10deg",
+                "transformOrigin": "center center"
+            }
+        },
+        {
+            "id": "img-intro-banner",
+            "type": "to",
+            "duration": 0.9,
+            "props": {
+                "scaleY": 1.1,
+                "scaleX": 1.1,
+                "skewX": -10,
+                "rotation": "-5deg",
+                "alpha": 0.7,
+                "filter": "blur(2px)",
+                "-webkit-filter": "blur(2px)",
+                "ease": "Quad.easeIn"
+            }
+        },
+        {
+            "id": "img-intro-banner",
+            "type": "to",
+            "duration": 0.5,
+            "props": {
+                "scale": 1,
+                "skewX": 0,
+                "rotation": "0deg",
+                "alpha": 1,
+                "filter": "blur(0px)",
+                "-webkit-filter": "blur(0px)",
+                "ease": "Elastic.easeOut"
+            }
+        },
+        {
+            "id": "txt-intro-subhead",
+            "type": "splitText",
+            "splitConfig": {"type": "chars", "position": "absolute"},
+            "tweenProps": {
+                "type": "staggerFrom",
+                "duration": 0.7,
+                "startTime": "+=1.3",
+                "staggerOffset": 0.06,
+                "props": {
+                    "scale": 5,
+                    "transformOrigin": "center center",
+                    "autoAlpha": 0.0,
+                    "ease": "Elastic.easeIn"
+                }
+            }
+
+        },
+        {
+            "id": "txt-intro-welcome",
+            "type": "to",
+            "duration": 0.5,
+            "startTime": "+=1.5",
+            "props": {
+                "scale": 0.6,
+                "ease": "Circ.easeOut",
+                "y": "-=50"
+            }
+
+        },
+        {
+            "id": "img-intro-banner",
+            "type": "to",
+            "duration": 0.5,
+            "startTime": "-=.3",
+            "props": {
+                "scale": 0.8,
+                "ease": "Circ.easeOut",
+                "y": "-=100"
+            }
+        },
+        {
+            "id": "txt-intro-subhead",
+            "type": "to",
+            "duration": 0.5,
+            "startTime": "-=.3",
+            "props": {
+                "scale": 0.6,
+                "alpha": 0.7,
+                "transformOrigin": "center center",
+                "ease": "Circ.easeOut",
+                "y": "-=140"
+            }
+        },
+        {
+            "id": "img-intro-record",
+            "type": "from",
+            "duration": 1.5,
+            "props": {
+                "autoAlpha": 0,
+                "scale": 1.5,
+                "transformOrigin": "center center",
+                "ease": "Circ.easeOut"
+            }
+        },
+        {
+            "id": "",
+            "startTime": "+=1",
+            "type": "callback",
+            "callback": "playLoop"
+        },
+
+        {
+            "id": "intro-rolechooser-container",
+            "type": "from",
+            "duration": 3,
+            "startTime": "+=2",
+            "props": {
+                "autoAlpha": 0.0,
+                "ease": "Linear.easeOut"
+            }
+        },
+        {
+            "id": "intro-continue-button",
+            "type": "from",
+            "duration": 0.5,
+            "props": {
+                "autoAlpha": 0.0
+            }
+        }
+
+    ],
+    "leave": [
+        {
+            "id": "img-intro-banner",
+            "type": "to",
+            "duration": 0.5,
+            "startTime": 0.3,
+            "props": {
+                "autoAlpha": 0.0
+            }
+        }
+    ]
 }
+

@@ -185,7 +185,7 @@ body {
   position: fixed;
   overflow: hidden; }
 
-.nav-slideout-container, #intro-view, .intro-container, #badge-view, #progress-view, #winfocus-container, .splash-view, .splash-bg-elements, #video-view, #cassette-view, .cassette-bg-elements, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view, #coregame-view {
+.nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #winfocus-container, .splash-view, .splash-bg-elements, #video-view, #cassette-view, .cassette-bg-elements, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view, #coregame-view {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -996,7 +996,10 @@ body {
   transform: translateX(-50%);
   top: 5%; }
 
-.intro-rolechooser-container {
+.intro-element {
+  position: absolute; }
+
+#intro-rolechooser-container {
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
@@ -1004,37 +1007,51 @@ body {
   transform: translateX(-50%);
   width: 500px;
   top: 50%; }
-  .intro-rolechooser-container .intro-rolechooser-title {
+  #intro-rolechooser-container .intro-rolechooser-title {
     text-align: center; }
-  .intro-rolechooser-container .intro-rolechooser-input {
+  #intro-rolechooser-container .intro-rolechooser-input {
     text-align: left; }
-    .intro-rolechooser-container .intro-rolechooser-input input[type="text"] {
+    #intro-rolechooser-container .intro-rolechooser-input input[type="text"] {
       font-family: "Avenir", sans-serif;
       font-size: 20px;
       height: 28px;
       width: 300px;
       padding-left: 10px; }
-    .intro-rolechooser-container .intro-rolechooser-input .input-item {
+    #intro-rolechooser-container .intro-rolechooser-input .input-item {
       position: relative;
       width: 500px;
       height: 40px;
       margin: 20px 0px; }
-      .intro-rolechooser-container .intro-rolechooser-input .input-item .input-label {
+      #intro-rolechooser-container .intro-rolechooser-input .input-item .input-label {
         font-family: "Avenir", sans-serif;
         text-align: right;
         width: 85px;
         float: left;
         font-size: 20px;
         padding: 9px; }
-      .intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-name, .intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-role {
+      #intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-name, #intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-role {
         float: left; }
-      .intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-role {
+      #intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-role {
         width: 310px;
         height: 34px;
         overflow: hidden;
         background-color: white;
         font-size: 20px;
         border: 1px solid #ccc; }
+
+.intro-text {
+  font-family: "Avenir", sans-serif;
+  text-transform: uppercase;
+  font-size: 3em;
+  color: white;
+  position: relative;
+  margin: 0px auto;
+  text-align: center;
+  font-weight: 600; }
+
+#img-intro-record img {
+  position: absolute;
+  display: block; }
 
 #badge-view .badge-box {
   width: 1200px;
