@@ -11,7 +11,9 @@
 
     "modulename": "intro",
 
-    "backgroundColor": "#084364",
+    "colors": {
+        "backgroundColor": "#683c7c"
+    },
 
     "roleChooserLabel": "Enter your name and select your role.",
 

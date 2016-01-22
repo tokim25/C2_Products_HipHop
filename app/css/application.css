@@ -550,7 +550,7 @@ body {
   max-height: 900px;
   overflow: hidden;
   position: relative;
-  background-color: #1183c3;
+  background-color: #683c7c;
   text-align: center; }
 
 #load-holder {
@@ -709,7 +709,7 @@ body {
     height: 100vh;
     width: 100vw;
     overflow: hidden;
-    background: #0b5883; }
+    background: #683c7c; }
 
 #menu-view {
   position: absolute;
