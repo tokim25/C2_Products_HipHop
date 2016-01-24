@@ -999,6 +999,44 @@ body {
 .intro-element {
   position: absolute; }
 
+#intro-continue-button {
+  box-sizing: border-box;
+  min-width: 120px;
+  height: 36px;
+  padding: 8px 15px;
+  color: white;
+  font-size: 2em;
+  font-weight: 700;
+  font-family: "Work+Sans", sans-serif;
+  background: #1fb7e7;
+  text-align: center;
+  -moz-border-radius: 6px;
+  -webkit-border-radius: 6px;
+  border-radius: 6px;
+  pointer-events: all;
+  transition: all 0.3s;
+  cursor: pointer; }
+  #intro-continue-button:hover {
+    color: #fefefe;
+    -webkit-transform: scale(1.1, 1.1);
+    transform: scale(1.1, 1.1); }
+  #intro-continue-button:active {
+    -webkit-transform: scale(1, 1);
+    transform: scale(1, 1); }
+  #intro-continue-button.disabled {
+    cursor: default;
+    pointer-events: none;
+    opacity: 0.4; }
+  #intro-continue-button::before {
+    position: absolute;
+    width: 141px;
+    height: 98px;
+    background: url(../assets/images/ui/buttons/button-1fb7e7.png) no-repeat;
+    content: '';
+    left: -23px;
+    top: -25px;
+    z-index: -1; }
+
 #intro-rolechooser-container {
   position: absolute;
   left: 50%;
@@ -1047,7 +1085,8 @@ body {
   position: relative;
   margin: 0px auto;
   text-align: center;
-  font-weight: 600; }
+  font-weight: 900;
+  text-shadow: 0px 0px 6px rgba(0, 0, 0, 0.8); }
 
 #img-intro-record img {
   position: absolute;

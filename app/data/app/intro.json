@@ -36,21 +36,19 @@
             "el": "<div><img src='assets/images/intro/intro-banner.png'/></div>",
             "props": {
                 "width": "500px",
-                "height": "175px",
+                "height": "241px",
                 "position": "relative",
                 "margin": "0px auto",
-                "top": "130px",
-                "filter": "blur(6px)",
-                "-webkit-filter": "blur(6px)"
+                "top": "100px"
             }
         },
 
         {
             "id": "txt-intro-subhead",
             "class": "intro-text",
-            "el": "<h2>introduction to revenue operations</h2>",
+            "el": "<h2>introduction to products</h2>",
             "props": {
-                "top": "170px"
+                "top": "150px"
             }
         },
         {
@@ -163,9 +161,8 @@
             "duration": 0.5,
             "props1": {
                 "alpha": 0.0,
-                "scaleY": 0.3,
-                "scaleX": 0.2,
-                "rotation": "-600deg",
+                "scaleY": 0.0,
+                "scaleX": 0.0,
                 "transformOrigin": "center center",
                 "ease": "Circ.easeOut"
             },
@@ -173,7 +170,6 @@
                 "scaleY": 0.75,
                 "scaleX": 0.75,
                 "alpha": 0.3,
-                "rotation": "10deg",
                 "transformOrigin": "center center"
             }
         },
@@ -182,13 +178,10 @@
             "type": "to",
             "duration": 0.9,
             "props": {
-                "scaleY": 1.1,
-                "scaleX": 1.1,
-                "skewX": -10,
-                "rotation": "-5deg",
+                "scaleY": 1.5,
+                "scaleX": 1.5,
                 "alpha": 0.7,
-                "filter": "blur(2px)",
-                "-webkit-filter": "blur(2px)",
+                "transformOrigin": "center center",
                 "ease": "Quad.easeIn"
             }
         },
@@ -198,11 +191,8 @@
             "duration": 0.5,
             "props": {
                 "scale": 1,
-                "skewX": 0,
-                "rotation": "0deg",
                 "alpha": 1,
-                "filter": "blur(0px)",
-                "-webkit-filter": "blur(0px)",
+                "transformOrigin": "center center",
                 "ease": "Elastic.easeOut"
             }
         },
@@ -225,40 +215,44 @@
 
         },
         {
-            "id": "txt-intro-welcome",
-            "type": "to",
-            "duration": 0.5,
+            "type": "group",
             "startTime": "+=1.5",
-            "props": {
-                "scale": 0.6,
-                "ease": "Circ.easeOut",
-                "y": "-=50"
-            }
+            "tweens": [
+                {
+                    "id": "txt-intro-welcome",
+                    "type": "to",
+                    "duration": 0.5,
 
-        },
-        {
-            "id": "img-intro-banner",
-            "type": "to",
-            "duration": 0.5,
-            "startTime": "-=.3",
-            "props": {
-                "scale": 0.8,
-                "ease": "Circ.easeOut",
-                "y": "-=100"
-            }
-        },
-        {
-            "id": "txt-intro-subhead",
-            "type": "to",
-            "duration": 0.5,
-            "startTime": "-=.3",
-            "props": {
-                "scale": 0.6,
-                "alpha": 0.7,
-                "transformOrigin": "center center",
-                "ease": "Circ.easeOut",
-                "y": "-=140"
-            }
+                    "props": {
+                        "scale": 0.6,
+                        "ease": "Circ.easeOut",
+                        "y": "-=50"
+                    }
+
+                },
+                {
+                    "id": "img-intro-banner",
+                    "type": "to",
+                    "duration": 0.5,
+                    "props": {
+                        "scale": 0.8,
+                        "ease": "Circ.easeOut",
+                        "y": "-=100"
+                    }
+                },
+                {
+                    "id": "txt-intro-subhead",
+                    "type": "to",
+                    "duration": 0.5,
+                    "props": {
+                        "scale": 0.6,
+                        "alpha": 0.7,
+                        "transformOrigin": "center center",
+                        "ease": "Circ.easeOut",
+                        "y": "-=170"
+                    }
+                }
+            ]
         },
         {
             "id": "img-intro-record",

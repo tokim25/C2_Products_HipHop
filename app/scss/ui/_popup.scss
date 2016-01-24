@@ -82,6 +82,7 @@
 
   & .popup-button {
     @include standard-button(white, 2.0em, #663366, '663366');
+
     position: absolute;
     right: 250px;
     bottom: 300px;
