@@ -173,6 +173,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
 
             _.each(slots, function(slot, i) {
                 var $slot = $('<div class="audio2-ad-slot" data-id="' + i + '"><div class="audio2-ad-slot-label"></div></div>');
+                $slot.data('data-id', '');
                 $slotContainer.append($slot);
             }.bind(this));
 
@@ -197,21 +198,18 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
             }
             this.ui.counterPlatform.html('X ' + curQuestion.platform);
 
-            setTimeout(function () {
-                var self = this;
 
-                this.$('.audio2-ad-slot').droppable({
-                    drop: function (e, ui) {
-                        var $drag = ui.draggable
+            this.$('.audio2-ad-slot').droppable({
+                drop: function (e, ui) {
+                    var $drag = ui.draggable
 
-                        self.doDrop($drag, $(this));
+                    self.doDrop($drag, $(this));
 
-                    },
-                    tolerance: 'intersect',
-                    hoverClass: 'over',
-                    accept: '.audio2-ad'
-                });
-            }.bind(this), 500)
+                },
+                tolerance: 'intersect',
+                hoverClass: 'over',
+                accept: '.audio2-ad'
+            });
 
 
             this.$('.audio2-ad').draggable({
@@ -224,8 +222,6 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
                         self.undoDrop($this);
                         return true;
                     }
-
-                    trace('drag.REVERT', 4);
 
                     return !isValid;
                 },
@@ -240,7 +236,40 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
                     $this.removeClass('dragging');
                     self.updateInventory();
                 }
-            }).css('position', 'absolute')
+            }).css('position', 'absolute');
+
+            // now fill in any pre-filled items
+
+            this.$('.audio2-ad-slot').each(function (index, drop) {
+                var slot = slots[index],
+                    id = slot.prefilled, label,
+                    $drop = $(drop),
+                    $drag;
+
+                if (id != undefined) {
+                    label = id === 'platform' ? 'Platform Specific' : 'Audio Everywhere';
+                    $drag = $('<div class="disabled audio2-ad ad-' + id + '" data-id="' + id + '"></div>');
+                    $drop.append($drag);
+                    $drop.find('.audio2-ad-slot-label').html(label);
+
+                    $drag.css(
+                        {
+                            'top': 0,
+                            'left': 0,
+                            'position': 'relative'
+                        }
+                    );
+
+                    $drop.addClass('disabled');
+
+                }
+
+
+            }.bind(this));
+
+            setTimeout(function () {
+                this.$('.audio2-ad-slot.disabled').droppable('disable');
+            }.bind(this), 1000);
 
         },
 
@@ -320,6 +349,8 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
                 }
             );
 
+            if($drop) $drop.data('data-id', '');
+
             $adholder.append($drag);
         },
 
@@ -328,8 +359,10 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
                 numplatform = curQuestion.platform,
                 numeverywhere = curQuestion.everywhere;
 
-            this.$('.audio2-ad-slot').each(function (index, drop) {
-                var id = '', $drop = $(drop), label = '';
+            var slotInventory = [];
+
+            this.$('.audio2-ad-slot').not('.disabled').each(function (index, drop) {
+                var id = undefined, $drop = $(drop), label = '';
                 if ($drop.find('.audio2-ad')) {
                     id = $drop.find('.audio2-ad').attr('data-id'), label = '';
                     if (id == 'platform') {
@@ -340,10 +373,19 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
                         numeverywhere --;
                         label = 'Audio Everywhere'
                     }
+                    $drop.find('.audio2-ad-slot-label').html(label);
+
+
                 }
-                $drop.find('.audio2-ad-slot-label').html(label);
+
+                trace("nSlots: ", 4);
+
                 $drop.data('data-id', id);
+                slotInventory.push(id);
+                /*$drop.find('.audio2-ad-slot-label').html(label);
+                $drop.data('data-id', id);*/
             }.bind(this));
+
 
             this.buttonEnable(this.ui.submitButton, (numeverywhere == 0 && numplatform == 0) );
 
@@ -352,15 +394,15 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
         },
         
         isCorrect: function () {
-            var slots = this.model.get('slots'), slot,
+            var slots = this.model.curQuestion.slots, slot,
                 $slot, dataID,
                 allCorrect = true;
-            this.ui.droppables.each(function (index, el) {
+            this.$('.audio2-ad-slot').each(function (index, el) {
                 $slot = $(el);
                 dataID = $slot.data('data-id');
                 slot = slots[index].accept;
                 
-                if (slot.indexOf(dataID) < 0) {
+                if (dataID != '' && slot.indexOf(dataID) < 0) {
                     allCorrect = false;
                     return;
                 }
@@ -371,19 +413,20 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
         },
 
         resetIncorrectAnswers: function () {
-            var slots = this.model.get('slots'), slot,
+            var slots = this.model.curQuestion.slots, slot,
                 $slot, dataID, $drag;
-            this.ui.droppables.each(function (index, el) {
+            this.$('.audio2-ad-slot').each(function (index, el) {
                 $slot = $(el);
                 dataID = $slot.data('data-id');
                 slot = slots[index].accept;
 
-                if (slot.indexOf(dataID) < 0) {
+                if (dataID != '' && slot.indexOf(dataID) < 0) {
                     $drag = $slot.find('.audio2-ad');
 
                     if ($drag.length) {
                         this.undoDrop($drag);
                     }
+                    $slot.data('data-id', '');
                 }
 
             }.bind(this));

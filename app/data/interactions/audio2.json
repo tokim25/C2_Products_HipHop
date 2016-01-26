@@ -104,9 +104,6 @@
                 {
                     "accept": [
                         "everywhere"
-                    ],
-                    "prefilled": [
-                        "everywhere"
                     ]
                 },
                 {
@@ -118,9 +115,6 @@
                 {
                     "accept": [
                         "everywhere"
-                    ],
-                    "prefilled": [
-                        "platform"
                     ]
                 },
                 {
@@ -161,7 +155,8 @@
                 {
                     "accept": [
                         "everywhere"
-                    ]
+                    ],
+                    "prefilled": "everywhere"
                 },
                 {
                     "accept": [
@@ -178,7 +173,8 @@
                     "accept": [
                         "everywhere",
                         "platform"
-                    ]
+                    ],
+                    "prefilled": "platform"
                 },
                 {
                     "accept": [
