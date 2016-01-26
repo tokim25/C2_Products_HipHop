@@ -11,6 +11,14 @@
                     "url": "data/interactions/intro_podcast.json",
                     "status": 0,
                     "points": 10
+                },
+                {
+                    "title": "Quiz - Product Recommendations",
+                    "moduleName": "IntroQuiz",
+                    "path": "interactions/quiz_intro/module",
+                    "url": "data/interactions/qz_intro.json",
+                    "status": 0,
+                    "points": 10
                 }
             ]
 
