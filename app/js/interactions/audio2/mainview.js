@@ -382,8 +382,6 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
 
                 $drop.data('data-id', id);
                 slotInventory.push(id);
-                /*$drop.find('.audio2-ad-slot-label').html(label);
-                $drop.data('data-id', id);*/
             }.bind(this));
 
 
