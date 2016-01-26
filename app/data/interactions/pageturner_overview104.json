@@ -7,6 +7,8 @@
         {"id": "bg2", "src": "assets/images/pt_overview104/bg2.png"},
         {"id": "bg3", "src": "assets/images/pt_overview104/bg3.png"},
         {"id": "cap", "src": "assets/images/pt_overview104/cap.png"},
+        {"id": "bg4A", "src": "assets/images/pt_overview104/bg4A.png"},
+        {"id": "bg4B", "src": "assets/images/pt_overview104/bg4B.png"},
         {"id": "boombox", "src": "assets/images/pt_overview104/boombox.png"}
     ],
     "colors": {
@@ -70,6 +72,22 @@
             "el": "<img src='assets/images/pt_overview104/cap.png'/>",
             "props": {
                 "left": "60%"
+            }
+        },
+        {
+            "id": "img-bg4A",
+            "el": "<img src='assets/images/pt_overview104/bg4A.png'/>",
+            "props": {
+                "right": "0px",
+                "top": "0px"
+            }
+        },
+        {
+            "id": "img-bg4B",
+            "el": "<img src='assets/images/pt_overview104/bg4B.png'/>",
+            "props": {
+                "left": "0px",
+                "bottom": "0px"
             }
         }
     ],
@@ -218,6 +236,55 @@
                 },
                 {
                     "id": "img-boombox",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ]
+        },
+        {
+            "id": "whatmean",
+            "bg_color": "#5bbcc8",
+            "text": {
+                "header": "What Does It Mean?",
+                "body": "<p>But what did this mean for audio products like audio everywhere or platform-specific audio? Whether clients bought one or the other, the benefits were pretty much the same. </p><p>Let's say you're listening to Pandora on their iPhone. You would always get an audio ad, tile <b>and companion banner</b> in every island slot. Even though the audio everywhere companion banner is non-guaranteed. </p><p>So what, right? Why does that matter?</p><p>Let's make it simple. We weren't delivering audio ads to make platform-specific audio's features more valuable. The features and benefits were too close between audio everywhere and platform-specific audio. The only difference was that audio everywhere worked on all platforms. Although, this meant some platforms couldn't show the audio everywhere display banner, like fridges. </p>",
+                "class": "align-center-wide"
+            },
+            "enter": [
+                {
+                    "id": "img-bg4A",
+                    "type": "from",
+                    "duration": 0.3,
+                    "startTime": 0.0,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-bg4B",
+                    "type": "from",
+                    "duration": 0.3,
+                    "startTime": 0.0,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "img-bg4A",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-bg4B",
                     "type": "to",
                     "duration": 0.5,
                     "startTime": 0.3,

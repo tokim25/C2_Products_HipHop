@@ -149,6 +149,8 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
         onModelUpdate: function (complete) {
 
             var curQuestion = this.model.curQuestion,
+                slots = curQuestion.slots,
+                $slotContainer = this.$('.audio2-ad-slots'),
                 i, $draggable, $adholder,
                 self = this;
 
@@ -156,7 +158,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
             this.$('audo2-ad').draggable('destroy');
 
             //clear droppables of labels and dragged items
-            this.ui.droppables.each(function (index, drop) {
+            this.$('.audio2-ad-slot').each(function (index, drop) {
                 var $drop = $(drop),
                     $drag = $drop.find('.audio2-ad');
 
@@ -166,6 +168,12 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
 
                 $drop.find('.audio2-ad-slot-label').html('');
                 $drop.data('data-id', '');
+                $drop.remove();
+            }.bind(this));
+
+            _.each(slots, function(slot, i) {
+                var $slot = $('<div class="audio2-ad-slot" data-id="' + i + '"><div class="audio2-ad-slot-label"></div></div>');
+                $slotContainer.append($slot);
             }.bind(this));
 
             //fill question
@@ -188,6 +196,23 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
                 $adholder.append($draggable);
             }
             this.ui.counterPlatform.html('X ' + curQuestion.platform);
+
+            setTimeout(function () {
+                var self = this;
+
+                this.$('.audio2-ad-slot').droppable({
+                    drop: function (e, ui) {
+                        var $drag = ui.draggable
+
+                        self.doDrop($drag, $(this));
+
+                    },
+                    tolerance: 'intersect',
+                    hoverClass: 'over',
+                    accept: '.audio2-ad'
+                });
+            }.bind(this), 500)
+
 
             this.$('.audio2-ad').draggable({
                 revert: function (isValid) {
@@ -303,7 +328,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
                 numplatform = curQuestion.platform,
                 numeverywhere = curQuestion.everywhere;
 
-            this.ui.droppables.each(function (index, drop) {
+            this.$('.audio2-ad-slot').each(function (index, drop) {
                 var id = '', $drop = $(drop), label = '';
                 if ($drop.find('.audio2-ad')) {
                     id = $drop.find('.audio2-ad').attr('data-id'), label = '';
@@ -368,7 +393,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
 
         checkAnswers: function () {
             var allCorrect = this.isCorrect(),
-                feedback = this.model.get('text').feedback,
+                feedback = this.model.curQuestion.feedback,
                 feedbackObj = allCorrect ? feedback.correct : feedback.wrong;
 
             this.showFeedback(feedbackObj);
@@ -386,19 +411,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/audio
         },
 
         constructInteraction: function () {
-            var self = this;
 
-            this.ui.droppables.droppable({
-                drop: function (e, ui) {
-                    var $drag = ui.draggable
-
-                    self.doDrop($drag, $(this));
-
-                },
-                tolerance: 'intersect',
-                hoverClass: 'over',
-                accept: '.audio2-ad'
-            });
         },
 
         endInteraction: function () {
