@@ -86,7 +86,7 @@ require(
         "marionette",
         "scrollmagic",
         "app/app",
-        "utils/global",
+        "app/utils/global",
         "json2",
         "app/tracking/apiwrapper",
         "easeljs",

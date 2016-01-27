@@ -111,7 +111,7 @@ require(
         "drawsvgplugin",
         "splittext",
         "scrolltoplugin",
-        "utils/global",
+        "app/utils/global",
         "json2",
         "app/tracking/apiwrapper",
         "soundjs",
