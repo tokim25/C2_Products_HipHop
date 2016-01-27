@@ -170,13 +170,13 @@ body {
 
 #content-container {
   max-width: 1500px;
-  max-height: 900px; }
+  max-height: 100vh; }
 
 #nav-container {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 900px;
+  max-height: 100vh;
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
@@ -191,7 +191,7 @@ body {
   overflow: hidden;
   position: relative;
   max-width: 1500px;
-  max-height: 900px; }
+  max-height: 100vh; }
 
 .container {
   width: 100%;
@@ -547,7 +547,7 @@ body {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 900px;
+  max-height: 100vh;
   overflow: hidden;
   position: relative;
   background-color: #683c7c;
@@ -2056,14 +2056,14 @@ body {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 900px;
+  max-height: 100vh;
   overflow-x: hidden; }
 
 #pt-main-view {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 900px;
+  max-height: 100vh;
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
@@ -2111,14 +2111,14 @@ body {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 900px;
+  max-height: 100vh;
   overflow: hidden; }
 
 .pt-progress-container {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 900px;
+  max-height: 100vh;
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
@@ -2131,7 +2131,7 @@ body {
   width: 55px;
   width: 55px;
   height: 100vh;
-  max-height: 900px;
+  max-height: 100vh;
   position: absolute;
   top: 0px;
   right: 0px;
@@ -2539,7 +2539,7 @@ body {
   right: 52%;
   width: 600px;
   height: 100vh;
-  max-height: 900px;
+  max-height: 100vh;
   top: 0px; }
   .cassette-container .cassette-door-bg, .cassette-container .cassette-door {
     position: absolute;
@@ -3312,7 +3312,7 @@ body {
   right: 0px;
   width: 1500px;
   height: 100vh;
-  max-height: 900px; }
+  max-height: 100vh; }
   .mr-container .mr-mixroom-bg {
     position: absolute;
     top: 0px;
