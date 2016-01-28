@@ -145,11 +145,11 @@ b {
   font-weight: bold; }
 
 html {
-  height: 100%;
+  height: 100vh;
   margin: 0; }
 
 body {
-  height: 100%;
+  height: 100vh;
   margin: 0;
   background-color: #aaa;
   max-width: 1500px;
@@ -159,7 +159,7 @@ body {
   position: absolute;
   width: 100vw;
   height: 100vw;
-  max-height: 800px; }
+  max-height: 700px; }
 
 #app-container {
   width: 100vw;
@@ -170,13 +170,13 @@ body {
 
 #content-container {
   max-width: 1500px;
-  max-height: 100vh; }
+  max-height: 900px; }
 
 #nav-container {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 100vh;
+  max-height: 900px;
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
@@ -191,7 +191,7 @@ body {
   overflow: hidden;
   position: relative;
   max-width: 1500px;
-  max-height: 100vh; }
+  max-height: 900px; }
 
 .container {
   width: 100%;
@@ -547,7 +547,7 @@ body {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 100vh;
+  max-height: 900px;
   overflow: hidden;
   position: relative;
   background-color: #683c7c;
@@ -654,7 +654,8 @@ body {
     top: 0px;
     left: 0px;
     width: 100vw;
-    height: 38px; }
+    height: 38px;
+    max-width: 1500px; }
 
 .nav-button {
   position: relative;
@@ -1044,7 +1045,8 @@ body {
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
   width: 500px;
-  top: 50%; }
+  top: 50%;
+  margin-top: -50px; }
   #intro-rolechooser-container .intro-rolechooser-title {
     text-align: center; }
   #intro-rolechooser-container .intro-rolechooser-input {
@@ -1089,6 +1091,45 @@ body {
   text-shadow: 0px 0px 6px rgba(0, 0, 0, 0.8); }
 
 #img-intro-record img {
+  position: absolute;
+  display: block; }
+
+.conclusion-record-container {
+  position: absolute;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%);
+  position: relative;
+  margin: 50px 0px;
+  padding: 20px 0px 30px 30px;
+  width: 400px;
+  height: 300px;
+  border: 2px white solid; }
+
+.conclusion-record {
+  background: url(../assets/images/conclusion/conclusion-record.png) no-repeat;
+  background-size: cover;
+  width: 330px;
+  height: 330px;
+  position: absolute;
+  left: 20px;
+  display: block; }
+
+.conclusion-record-light {
+  background: url(../assets/images/conclusion/conclusion-record-light.png) no-repeat;
+  background-size: cover;
+  width: 330px;
+  height: 330px;
+  position: absolute;
+  left: 20px;
+  display: block; }
+
+.conclusion-record-arm {
+  background: url(../assets/images/conclusion/conclusion-record-arm.png) no-repeat;
+  width: 224px;
+  height: 300px;
+  right: 0px;
   position: absolute;
   display: block; }
 
@@ -2056,14 +2097,14 @@ body {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 100vh;
+  max-height: 900px;
   overflow-x: hidden; }
 
 #pt-main-view {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 100vh;
+  max-height: 900px;
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
@@ -2111,14 +2152,14 @@ body {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 100vh;
+  max-height: 900px;
   overflow: hidden; }
 
 .pt-progress-container {
   width: 100vw;
   height: 100vh;
   max-width: 1500px;
-  max-height: 100vh;
+  max-height: 900px;
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
@@ -2131,7 +2172,7 @@ body {
   width: 55px;
   width: 55px;
   height: 100vh;
-  max-height: 100vh;
+  max-height: 900px;
   position: absolute;
   top: 0px;
   right: 0px;
@@ -2539,7 +2580,7 @@ body {
   right: 52%;
   width: 600px;
   height: 100vh;
-  max-height: 100vh;
+  max-height: 900px;
   top: 0px; }
   .cassette-container .cassette-door-bg, .cassette-container .cassette-door {
     position: absolute;
@@ -3312,7 +3353,7 @@ body {
   right: 0px;
   width: 1500px;
   height: 100vh;
-  max-height: 100vh; }
+  max-height: 900px; }
   .mr-container .mr-mixroom-bg {
     position: absolute;
     top: 0px;

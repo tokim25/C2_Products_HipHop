@@ -58,7 +58,7 @@
             "el": "<img src='assets/images/intro/intro-record-bg.png'/>",
             "props": {
                 "top": "50%",
-                "marginTop": "-100px",
+                "marginTop": "-130px",
                 "width": "790px",
                 "marginLeft": "-395px",
                 "left": "50%"
@@ -69,7 +69,7 @@
             "el": "<div><img id='img-intro-record-disc' src='assets/images/intro/intro-record.png'/><img src='assets/images/intro/intro-record-light.png'/></div>",
             "props": {
                 "top": "50%",
-                "marginTop": "-150px",
+                "marginTop": "-180px",
                 "width": "900px",
                 "marginLeft": "-450px",
                 "left": "50%"
@@ -80,7 +80,7 @@
             "el": "<img src='assets/images/intro/intro-record-arm.png'/>",
             "props": {
                 "top": "50%",
-                "marginTop": "-150px",
+                "marginTop": "-180px",
                 "marginLeft": "250px",
                 "left": "50%"
             }
@@ -99,9 +99,10 @@
             "id": "img-rote-logo",
             "el": "<img src='assets/images/intro/intro-rote-logo.png'/>",
             "props": {
-                "bottom": "200px",
+                "bottom": "150px",
                 "left": "50%",
-                "marginLeft": "-112px"
+                "marginLeft": "-112px",
+                "scale": 1.4
             }
         }
     ],
@@ -139,6 +140,7 @@
                         "bottom": "0px",
                         "left": "0%",
                         "marginLeft": "0px",
+                        "scale": 1,
                         "ease": "Circ.easeOut"
                     }
                 }
@@ -182,26 +184,15 @@
         {
             "id": "img-intro-banner",
             "type": "fromTo",
-            "duration": 0.5,
+            "duration": 0.9,
             "props1": {
                 "alpha": 0.0,
                 "scaleY": 0.0,
                 "scaleX": 0.0,
                 "transformOrigin": "center center",
-                "ease": "Circ.easeOut"
+                "ease": "Quad.easeIn"
             },
             "props2": {
-                "scaleY": 0.75,
-                "scaleX": 0.75,
-                "alpha": 0.3,
-                "transformOrigin": "center center"
-            }
-        },
-        {
-            "id": "img-intro-banner",
-            "type": "to",
-            "duration": 0.9,
-            "props": {
                 "scaleY": 1.5,
                 "scaleX": 1.5,
                 "alpha": 0.7,
@@ -209,6 +200,7 @@
                 "ease": "Quad.easeIn"
             }
         },
+
         {
             "id": "img-intro-banner",
             "type": "to",
@@ -248,9 +240,9 @@
                     "duration": 0.5,
 
                     "props": {
-                        "scale": 0.6,
+                        "scale": 0.5,
                         "ease": "Circ.easeOut",
-                        "y": "-=50"
+                        "y": "-=60"
                     }
 
                 },
@@ -259,9 +251,9 @@
                     "type": "to",
                     "duration": 0.5,
                     "props": {
-                        "scale": 0.8,
+                        "scale": 0.7,
                         "ease": "Circ.easeOut",
-                        "y": "-=100"
+                        "y": "-=140"
                     }
                 },
                 {
@@ -269,11 +261,11 @@
                     "type": "to",
                     "duration": 0.5,
                     "props": {
-                        "scale": 0.6,
+                        "scale": 0.5,
                         "alpha": 0.7,
                         "transformOrigin": "center center",
                         "ease": "Circ.easeOut",
-                        "y": "-=170"
+                        "y": "-=230"
                     }
                 }
             ]
@@ -310,7 +302,7 @@
             "props": {
                 "autoAlpha": 0,
                 "scale": 1.5,
-                "transformOrigin": "center center",
+                "transformOrigin": "center bottom",
                 "ease": "Circ.easeOut"
             }
         },

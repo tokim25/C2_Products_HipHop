@@ -27,6 +27,7 @@
   @include horizontal-align;
   width: 500px;
   top: 50%;
+  margin-top: -50px;
 
   & .intro-rolechooser-title {
     text-align: center;

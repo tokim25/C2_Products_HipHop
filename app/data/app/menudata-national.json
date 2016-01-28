@@ -19,6 +19,14 @@
                     "url": "data/interactions/qz_intro.json",
                     "status": 0,
                     "points": 10
+                },
+                {
+                    "title": "Conclusion",
+                    "moduleName": "Conclusion",
+                    "path": "app/conclusion/conclusionmodule",
+                    "url": "data/app/conclusion.json",
+                    "status": 0,
+                    "points": 10
                 }
             ]
 
