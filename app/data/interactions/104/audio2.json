@@ -1,5 +1,5 @@
 {
-    "name": "Audio 2.0: Name change...",
+    "name": "Audio 2.0",
 
     "assetManifest": [
         {"id": "audio2-bg-bl", "src": "assets/images/splashpages/audio2-bg-bl.png"},
@@ -28,71 +28,165 @@
             "header": "Conclusion",
             "body": ["<p>In an audio ad pod, specific audio ad products have priority over the <b>first slot</b> and the <b>second slot</b>:</p><ul><li><b>Platform-specific audio</b> has priority for the second slot and island slots</li><li><b>Audio Everywhere</b> has priority over the first slot, and can serve in any open slot</li></ul>"]
         },
-        "feedback": {
-            "correct": {
-                "header": "That's right!",
-                "body": ["<p>This is the correct feedback...</p>"]
-            },
-            "wrong": {
-                "header": "Try again.",
-                "body": ["<p>This is the incorrect feedback...</p>"]
-            }
-        },
+
         "question": "<p>Drag the ad products the the slots where they fit best. Remember to keep track of your inventory</p>"
     },
-
-    "slots": [
-        {
-            "accept": [
-                "everywhere",
-                "platform"
-            ]
-        },
-        {
-            "accept": [
-                "everywhere"
-            ]
-        },
-        {
-            "accept": [
-                "everywhere",
-                "platform"
-            ]
-        },
-        {
-            "accept": [
-                "everywhere"
-            ]
-        },
-        {
-            "accept": [
-                "everywhere",
-                "platform"
-            ]
-        },
-        {
-            "accept": [
-                "everywhere",
-                "platform"
-            ]
-        }
-    ],
 
     "questions": [
         {
             "question": "<p><b>Round 1</b></p><p>Drag the 2 Audio Everywhere and 4 Platform-Specific ad products to the slots where they fit best. Remember to keep track of your inventory.</p>",
-            "platform": 4,
-            "everywhere": 2
+            "platform": 0,
+            "everywhere": 6,
+            "feedback": {
+                "correct": {
+                    "header": "That's right!",
+                    "body": ["<p>This is the correct feedback...</p>"]
+                },
+                "wrong": {
+                    "header": "Try again.",
+                    "body": ["<p>This is the incorrect feedback...</p>"]
+                }
+            },
+            "slots": [
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ]
+                }
+            ]
         },
         {
             "question": "<p><b>Round 2</b></p><p>Now that you’ve got the hang of it, let’s mix up the ad inventory a little bit. Drag the audio products to the slots where they fit best.</p>",
-            "platform": 3,
-            "everywhere": 3
+            "platform": 4,
+            "everywhere": 0,
+            "feedback": {
+                "correct": {
+                    "header": "That's right!",
+                    "body": ["<p>This is the correct feedback...</p>"]
+                },
+                "wrong": {
+                    "header": "Try again.",
+                    "body": ["<p>This is the incorrect feedback...</p>"]
+                }
+            },
+            "slots": [
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ]
+                }
+            ]
         },
         {
             "question": "<p><b>Round 3</b></p><p>Good job, Sir Mix-A-Lot! You got those ads where they need to be. Let’s mix up the inventory one more time. Drag the ad products to the slots where they fit best.</p>",
             "platform": 2,
-            "everywhere": 4
+            "everywhere": 2,
+            "feedback": {
+                "correct": {
+                    "header": "That's right!",
+                    "body": ["<p>This is the correct feedback...</p>"]
+                },
+                "wrong": {
+                    "header": "Try again.",
+                    "body": ["<p>This is the incorrect feedback...</p>"]
+                }
+            },
+            "slots": [
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere"
+                    ],
+                    "prefilled": "everywhere"
+                },
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere"
+                    ]
+                },
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ],
+                    "prefilled": "platform"
+                },
+                {
+                    "accept": [
+                        "everywhere",
+                        "platform"
+                    ]
+                }
+            ]
         }
     ]
 }

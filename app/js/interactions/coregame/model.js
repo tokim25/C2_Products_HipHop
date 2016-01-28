@@ -63,6 +63,8 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
 
             }
 
+            vent.trigger('update-jira', {'item':'question: ' + this.curIndex});
+
         },
 
         getnOFnString: function () {

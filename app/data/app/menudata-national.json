@@ -11,6 +11,22 @@
                     "url": "data/interactions/intro_podcast.json",
                     "status": 0,
                     "points": 10
+                },
+                {
+                    "title": "Quiz - Product Recommendations",
+                    "moduleName": "IntroQuiz",
+                    "path": "interactions/quiz_intro/module",
+                    "url": "data/interactions/qz_intro.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Conclusion",
+                    "moduleName": "Conclusion",
+                    "path": "app/conclusion/conclusionmodule",
+                    "url": "data/app/conclusion.json",
+                    "status": 0,
+                    "points": 10
                 }
             ]
 
@@ -198,6 +214,14 @@
             "name": "Core Ad Products",
             "id": "106",
             "modules": [
+                {
+                    "title": "Overview - Club Core",
+                    "moduleName": "Core106",
+                    "path": "interactions/pageturner/module",
+                    "url": "data/interactions/pageturner_core.json",
+                    "status": 0,
+                    "points": 10
+                },
                 {
                     "title": "Audio Mixing Room",
                     "moduleName": "CoreAudio",

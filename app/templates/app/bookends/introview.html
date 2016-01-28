@@ -3,11 +3,12 @@
     <div id="intro-view" style="background-color:<%= colors.backgroundColor %>;">
         <div class="bg-texture"></div>
 
-       <div class="intro-container">
-           <div class="intro-title"></div>
 
-            <div class="intro-rolechooser-container">
-                <h2 class="intro-rolechooser-title"><%= text.roleChooser.label %></h2>
+        <div class="intro-container">
+            <div class="intro-elements"></div>
+
+            <div id="intro-rolechooser-container">
+                <h2 class="intro-rolechooser-title"><%= roleChooserLabel %></h2>
                 <div class="intro-rolechooser-input">
                     <div class="input-item">
                         <div class="input-label">name</div>
@@ -16,7 +17,7 @@
                     <div class="input-item">
                         <div class="input-label">role</div>
                         <select id="intro-user-role" class="styled-select" name="foo">
-                            <% _.each(text.roleChooser.roles, function(role){ %>
+                            <% _.each(roleChooser.roles, function(role){ %>
                             <option value="<%= _.escape(role.id)%>">
                                 <%= _.escape(role.title) %>
                             </option>
@@ -25,10 +26,9 @@
                     </div>
                 </div>
             </div>
-            <div class="main-button continue-button" data-id="continue">Continue</div>
-       </div>
+            <div id="intro-continue-button" class="main-button continue-button" data-id="continue">Continue</div>
+        </div>
 
-        <div class="splash-container"></div>
 
     </div>
 

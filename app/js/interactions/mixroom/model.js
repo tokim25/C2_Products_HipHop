@@ -48,6 +48,7 @@ define(["backbone", "app/vent"], function (Backbone, vent) {
             if(this.completed[id + '_' + type] == undefined) {
                 this.numCompleted = this.numCompleted + 1;
                 this.completed[id + '_' + type] = true;
+                vent.trigger('update-jira', {'item':'numCompleted: ' + this.numCompleted});
             }
             this.trigger('model:update')
         }

@@ -82,6 +82,7 @@
 
   & .popup-button {
     @include standard-button(white, 2.0em, #663366, '663366');
+
     position: absolute;
     right: 250px;
     bottom: 300px;
@@ -132,8 +133,22 @@
   & .popup-button {
     @include standard-button(white, 2.0em, #663366, '663366');
     position: absolute;
-    right: 250px;
-    bottom: 300px;
+    right: 50px;
+    bottom: 50px;
+  }
+
+  &.correct {
+    & h1 {
+      color: #ff61bd;
+    }
+    & {
+      .popup-button {
+        @include standard-button(white, 2.0em, #ff61bd, 'ff61bd');
+        position: absolute;
+        right: 50px;
+        bottom: 50px;
+      }
+    }
   }
 
 
@@ -167,6 +182,25 @@
   }
 
 }
+
+.blob4-popup {
+  @extend %color-blob;
+  background: url(../assets/images/ui/popup/blob_box/blob-bg-4.png) 0px 0px;
+
+
+  & h1 {
+    color: #663366;
+    //text-align: center;
+    font-size: 3.0em;
+  }
+
+  &.correct {
+    background-position: 0px -564px;
+  }
+
+}
+
+
 
 
 

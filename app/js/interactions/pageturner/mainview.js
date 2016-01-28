@@ -568,6 +568,7 @@ define(["marionette", "app/vent", "text!templates/interactions/pageturner/mainvi
             }
 
             this.index = newIndex;
+            vent.trigger('update-jira', {'item':'scene: ' + this.index});
             this.goTo(this.index);
         },
 

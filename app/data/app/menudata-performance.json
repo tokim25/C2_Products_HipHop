@@ -199,6 +199,14 @@
             "id": "106",
             "modules": [
                 {
+                    "title": "Overview - Club Core",
+                    "moduleName": "Core106",
+                    "path": "interactions/pageturner/module",
+                    "url": "data/interactions/pageturner_core.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
                     "title": "Audio Mixing Room",
                     "moduleName": "CoreAudio",
                     "path": "interactions/mixroom/module",
