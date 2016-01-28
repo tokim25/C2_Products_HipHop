@@ -9,6 +9,8 @@
         {"id": "cap", "src": "assets/images/pt_overview104/cap.png"},
         {"id": "bg4A", "src": "assets/images/pt_overview104/bg4A.png"},
         {"id": "bg4B", "src": "assets/images/pt_overview104/bg4B.png"},
+        {"id": "bg5", "src": "assets/images/pt_overview104/bg5.png"},
+        {"id": "dice", "src": "assets/images/pt_overview104/dice.png"},
         {"id": "boombox", "src": "assets/images/pt_overview104/boombox.png"}
     ],
     "colors": {
@@ -72,6 +74,22 @@
             "el": "<img src='assets/images/pt_overview104/cap.png'/>",
             "props": {
                 "left": "60%"
+            }
+        },
+        {
+            "id": "img-bg5",
+            "el": "<img src='assets/images/pt_overview104/bg5.png'/>",
+            "props": {
+                "right": "0px",
+                "bottom": "0px"
+            }
+        },
+        {
+            "id": "img-dice",
+            "class": "vertical-center",
+            "el": "<img src='assets/images/pt_overview104/dice.png'/>",
+            "props": {
+                "right": "5%"
             }
         },
         {
@@ -246,16 +264,16 @@
             ]
         },
         {
-            "id": "multispot",
+            "id": "multispot2",
             "bg_color": "#2178ca",
             "text": {
                 "header": "Multi-Spot Audio Delivery System",
                 "body": "<p>Let's say you're listening to Pandora on their iPhone. You would always get an audio ad, tile and companion banner in every island slot. Even though the audio everywhere companion banner is non-guaranteed.</p><p>So what, right? Why does that matter?</p><p>Let's make it simple. We weren't delivering audio ads to make platform-specific audio's features more valuable. The features and benefits were too close between audio everywhere and platform-specific audio. The only difference was that audio everywhere worked on all platforms. Although, this meant some platforms couldn't show the audio everywhere display banner, like fridges.</p>",
-                "class": "align-right"
+                "class": "align-left"
             },
             "enter": [
                 {
-                    "id": "img-bg2",
+                    "id": "img-bg5",
                     "type": "from",
                     "duration": 0.5,
                     "startTime": 0.3,
@@ -264,20 +282,20 @@
                     }
                 },
                 {
-                    "id": "img-boombox",
+                    "id": "img-dice",
                     "type": "from",
                     "duration": 0.5,
                     "startTime": 0.3,
                     "props": {
                         "autoAlpha": 0.0,
-                        "rotation": "-30deg",
+                        "right": "-100%",
                         "ease": "Back.easeOut"
                     }
                 }
             ],
             "leave": [
                 {
-                    "id": "img-bg2",
+                    "id": "img-bg5",
                     "type": "to",
                     "duration": 0.5,
                     "startTime": 0.3,
@@ -286,7 +304,7 @@
                     }
                 },
                 {
-                    "id": "img-boombox",
+                    "id": "img-dice",
                     "type": "to",
                     "duration": 0.5,
                     "startTime": 0.3,

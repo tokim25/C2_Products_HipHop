@@ -8,26 +8,20 @@
                     "title": "Intro to Products",
                     "moduleName": "IntroPodcast",
                     "path": "interactions/video/module",
-                    "url": "data/interactions/intro_podcast.json",
+                    "url": "data/interactions/101/intro_podcast.json",
                     "status": 0,
                     "points": 10
                 },
                 {
-                    "title": "Quiz - Product Recommendations",
-                    "moduleName": "IntroQuiz",
-                    "path": "interactions/quiz_intro/module",
-                    "url": "data/interactions/qz_intro.json",
-                    "status": 0,
-                    "points": 10
-                },
-                {
-                    "title": "Conclusion",
-                    "moduleName": "Conclusion",
-                    "path": "app/conclusion/conclusionmodule",
-                    "url": "data/app/conclusion.json",
+                    "title": "Quiz - Go Fish",
+                    "moduleName": "GoFish",
+                    "path": "interactions/quiz_gofish/module",
+                    "url": "data/interactions/101/qz_gofish.json",
+                    "badge": {"id":"badge1", "name": "The Concorde"},
                     "status": 0,
                     "points": 10
                 }
+
             ]
 
         },
@@ -39,7 +33,7 @@
                     "title": "Overview",
                     "moduleName": "Overview102",
                     "path": "interactions/pageturner/module",
-                    "url": "data/interactions/pageturner_overview102.json",
+                    "url": "data/interactions/102/pageturner_overview102_AS.json",
                     "status": 0,
                     "points": 10
                 },
@@ -47,7 +41,7 @@
                     "title": "Advertiser Objectives Matrix",
                     "moduleName": "ObjectivesMatrix",
                     "path": "interactions/ratecard/module",
-                    "url": "data/interactions/ratecard_objectivesmatrix.json",
+                    "url": "data/interactions/102/ratecard_objectivesmatrix_AS.json",
                     "status": 0,
                     "points": 10
                 },
@@ -55,7 +49,7 @@
                     "title": "CPM Rates",
                     "moduleName": "CPM",
                     "path": "interactions/ratecard/module",
-                    "url": "data/interactions/ratecard_cpm.json",
+                    "url": "data/interactions/102/ratecard_cpm_AS.json",
                     "status": 0,
                     "points": 10
                 },
@@ -63,7 +57,7 @@
                     "title": "Amplified Matrix",
                     "moduleName": "AmplifiedMatrix",
                     "path": "interactions/ratecard/module",
-                    "url": "data/interactions/ratecard_amplifiedmatrix.json",
+                    "url": "data/interactions/102/ratecard_amplifiedmatrix_AS.json",
                     "status": 0,
                     "points": 10
                 },
@@ -71,7 +65,7 @@
                     "title": "Sponsorships",
                     "moduleName": "Sponsorships",
                     "path": "interactions/ratecard/module",
-                    "url": "data/interactions/ratecard_sponsorships.json",
+                    "url": "data/interactions/102/ratecard_sponsorships_AS.json",
                     "status": 0,
                     "points": 10
                 },
@@ -79,7 +73,7 @@
                     "title": "Targeting Matrix",
                     "moduleName": "TargetingMatrix",
                     "path": "interactions/ratecard/module",
-                    "url": "data/interactions/ratecard_targetingmatrix.json",
+                    "url": "data/interactions/102/ratecard_targetingmatrix_AS.json",
                     "status": 0,
                     "points": 10
                 },
@@ -87,7 +81,7 @@
                     "title": "Audience Segments",
                     "moduleName": "AudienceSegments",
                     "path": "interactions/ratecard/module",
-                    "url": "data/interactions/ratecard_audiencesegments.json",
+                    "url": "data/interactions/102/ratecard_audiencesegments_AS.json",
                     "status": 0,
                     "points": 10
                 },
@@ -96,7 +90,7 @@
                     "title": "Max Creative Policy",
                     "moduleName": "MaxCreative",
                     "path": "interactions/ratecard/module",
-                    "url": "data/interactions/ratecard_maxcreative.json",
+                    "url": "data/interactions/102/ratecard_maxcreative_AS.json",
                     "status": 0,
                     "points": 10
                 },
@@ -104,20 +98,20 @@
                     "title": "Added Value Policy",
                     "moduleName": "AddedValuePolicy",
                     "path": "interactions/ratecard/module",
-                    "url": "data/interactions/ratecard_addedvaluepolicy.json",
+                    "url": "data/interactions/102/ratecard_addedvaluepolicy_AS.json",
                     "badge": {"id":"badge1", "name": "The Yeezy"},
                     "status": 0,
                     "points": 10
                 },
                 {
-                    "title": "Quiz - Go Fish",
-                    "moduleName": "GoFish",
-                    "path": "interactions/quiz_gofish/module",
-                    "url": "data/interactions/qz_gofish.json",
-                    "badge": {"id":"badge2", "name": "The Concorde"},
+                    "title": "Quiz - Product Recommendations",
+                    "moduleName": "IntroQuiz",
+                    "path": "interactions/quiz_intro/module",
+                    "url": "data/interactions/102/qz_intro.json",
                     "status": 0,
                     "points": 10
                 }
+
             ]
 
         },
@@ -129,7 +123,7 @@
                     "title": "3rd Party Served",
                     "moduleName": "Cassette103",
                     "path": "interactions/cassette/module",
-                    "url": "data/interactions/cassette.json",
+                    "url": "data/interactions/103/cassette.json",
                     "badge": {"id":"badge3", "name": "The Air Yeezy"},
                     "status": 0,
                     "points": 10
@@ -145,7 +139,7 @@
                     "title": "Audio 2.0 - Overview",
                     "moduleName": "Overview104",
                     "path": "interactions/pageturner/module",
-                    "url": "data/interactions/pageturner_overview104.json",
+                    "url": "data/interactions/104/pageturner_overview104.json",
                     "status": 0,
                     "points": 10
                 },
@@ -154,7 +148,7 @@
                     "title": "Audio 2.0",
                     "moduleName": "Audio2",
                     "path": "interactions/audio2/module",
-                    "url": "data/interactions/audio2.json",
+                    "url": "data/interactions/104/audio2.json",
                     "status": 0,
                     "points": 10
                 },
@@ -162,7 +156,7 @@
                     "title": "Audio 2.0 Listener Experience",
                     "moduleName": "ListExp104",
                     "path": "interactions/pageturner/module_listexp104",
-                    "url": "data/interactions/pageturner_listexp104.json",
+                    "url": "data/interactions/104/pageturner_listexp104.json",
                     "status": 0,
                     "points": 10
                 },
@@ -170,7 +164,7 @@
                     "title": "Audio 2.0 Creative Policies",
                     "moduleName": "CreativePolicies",
                     "path": "interactions/creativepolicies/module",
-                    "url": "data/interactions/creativepolicies.json",
+                    "url": "data/interactions/104/connectedcar.json",
                     "badge": {"id":"badge4", "name": "The Jordan I"},
                     "status": 0,
                     "points": 10
@@ -186,7 +180,7 @@
                     "title": "Overview - YieldMax Pricing Guidance",
                     "moduleName": "YieldMax105",
                     "path": "interactions/pageturner/module_yieldmax105",
-                    "url": "data/interactions/pageturner_yieldmax105.json",
+                    "url": "data/interactions/105/pageturner_yieldmax105.json",
                     "status": 0,
                     "points": 10
                 },
@@ -194,7 +188,7 @@
                     "title": "YieldMax Pricing Guidance",
                     "moduleName": "YieldMax",
                     "path": "interactions/ratecard/module",
-                    "url": "data/interactions/ratecard_yieldmax.json",
+                    "url": "data/interactions/105/ratecard_yieldmax.json",
                     "badge": {"id":"badge5", "name": "The Jordan IV"},
                     "status": 0,
                     "points": 10
@@ -203,7 +197,7 @@
                     "title": "YieldMax Price Guidance Tool",
                     "moduleName": "PriceGuide105",
                     "path": "interactions/pageturner/module_priceguide105",
-                    "url": "data/interactions/pageturner_priceguide105.json",
+                    "url": "data/interactions/105/pageturner_priceguide105.json",
                     "status": 0,
                     "points": 10
                 }
@@ -218,7 +212,7 @@
                     "title": "Overview - Club Core",
                     "moduleName": "Core106",
                     "path": "interactions/pageturner/module",
-                    "url": "data/interactions/pageturner_core.json",
+                    "url": "data/interactions/106/pageturner_core.json",
                     "status": 0,
                     "points": 10
                 },
@@ -226,7 +220,7 @@
                     "title": "Audio Mixing Room",
                     "moduleName": "CoreAudio",
                     "path": "interactions/mixroom/module",
-                    "url": "data/interactions/core_audio.json",
+                    "url": "data/interactions/106/core_audio.json",
                     "status": 0,
                     "points": 10
                 },
@@ -234,7 +228,7 @@
                     "title": "Display Mixing Room",
                     "moduleName": "CoreDisplay",
                     "path": "interactions/mixroom/module",
-                    "url": "data/interactions/core_display.json",
+                    "url": "data/interactions/106/core_display.json",
                     "status": 0,
                     "points": 10
                 },
@@ -242,7 +236,7 @@
                     "title": "Video Mixing Room",
                     "moduleName": "CoreVideo",
                     "path": "interactions/mixroom/module",
-                    "url": "data/interactions/core_video.json",
+                    "url": "data/interactions/106/core_video.json",
                     "status": 0,
                     "points": 10
                 },
@@ -250,7 +244,7 @@
                     "title": "Brand Stations Mixing Room",
                     "moduleName": "CoreBrandStations",
                     "path": "interactions/mixroom/module",
-                    "url": "data/interactions/core_brandstations.json",
+                    "url": "data/interactions/106/core_brandstations.json",
                     "status": 0,
                     "points": 10
                 },
@@ -258,7 +252,7 @@
                     "title": "Sponsorship Mixing Room",
                     "moduleName": "CoreSponsorship",
                     "path": "interactions/mixroom/module",
-                    "url": "data/interactions/core_sponsorship.json",
+                    "url": "data/interactions/106/core_sponsorship.json",
                     "status": 0,
                     "points": 10
                 },
@@ -266,7 +260,7 @@
                     "title": "Quiz: Choose Your Lyric",
                     "moduleName": "CoreGame",
                     "path": "interactions/coregame/module",
-                    "url": "data/interactions/core_game.json",
+                    "url": "data/interactions/106/core_game.json",
                     "badge": {"id":"badge6", "name": "The Adidas Wings"},
                     "status": 0,
                     "points": 10

@@ -304,8 +304,13 @@ define(["marionette",
             },
 
             onDestroy: function () {
-                this.tl_leave.kill();
-                this.tl_enter.kill();
+                if(this.tl_leave) {
+                    this.tl_leave.kill();
+                }
+                if(this.tl_enter) {
+                    this.tl_enter.kill();
+                }
+
             }
 
 
