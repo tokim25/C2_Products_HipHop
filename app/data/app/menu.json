@@ -1,40 +1,10 @@
 {
     "assetManifest": [
-        {"id": "school-of-rock", "src": "assets/images/menu/school-of-rock.png"},
-        {"id": "cloud-dark", "src": "assets/images/menu/cloud-dark.png"},
-        {"id": "cloud-bg", "src": "assets/images/menu/cloud-bg.png"},
-        {"id": "txt-hardcorecenter", "src": "assets/images/menu/txt-hardcorecenter.png"},
-        {"id": "txt-rrplanet", "src": "assets/images/menu/txt-rrplanet.png"},
-        {"id": "txt-scrolldown", "src": "assets/images/menu/txt-scrolldown.png"},
-        {"id": "menu-pick", "src": "assets/images/menu/menu-pick.png"},
-        {"id": "banner-welcome", "src": "assets/images/menu/banner-welcome.png"},
-        {"id": "record-stack", "src": "assets/images/menu/record-stack.png"},
-        {"id": "record-player", "src": "assets/images/menu/record-player.png"},
-        {"id": "record", "src": "assets/images/menu/record.png"},
-        {"id": "record-jacket", "src": "assets/images/menu/record-jacket.png"},
-        {"id": "record-arm", "src": "assets/images/menu/record-arm.png"},
-        {"id": "banner-pandora-story", "src": "assets/images/menu/banner-pandora-story.png"},
-        {"id": "tv", "src": "assets/images/menu/tv.png"},
-        {"id": "tv-screen", "src": "assets/images/menu/tv-screen.png"},
-        {"id": "rock-lives", "src": "assets/images/menu/rock-lives.png"},
-        {"id": "posters", "src": "assets/images/menu/posters.png"},
-        {"id": "banner-introcs", "src": "assets/images/menu/banner-introcs.png"},
-        {"id": "gretsch", "src": "assets/images/menu/gretsch.png"},
-        {"id": "dial-eleven", "src": "assets/images/menu/dial-eleven.png"},
-        {"id": "dial-eleven-bg", "src": "assets/images/menu/dial-eleven-bg.png"},
-        {"id": "banner-process", "src": "assets/images/menu/banner-process.png"},
-        {"id": "polaroid", "src": "assets/images/menu/polaroid.png"},
-        {"id": "snapshot", "src": "assets/images/menu/snapshot.png"},
-        {"id": "txt-shakeit", "src": "assets/images/menu/txt-shakeit.png"},
-        {"id": "vest", "src": "assets/images/menu/vest.png"},
-        {"id": "banner-workflow", "src": "assets/images/menu/banner-workflow.png"},
-        {"id": "guitar-amp", "src": "assets/images/menu/guitar-amp.png"},
-        {"id": "bus", "src": "assets/images/menu/bus.png"},
-        {"id": "pinwheel", "src": "assets/images/menu/pinwheel.png"},
-        {"id": "pedals", "src": "assets/images/menu/pedals.png"}
+        {"id": "school-of-rock", "src": "assets/images/menu/school-of-rock.png"}
+
     ],
 
-    "colors": {"backgroundColor": "#1183c3"},
+    "colors": {"backgroundColor": "#854c9e"},
 
     "elements": [
         {
