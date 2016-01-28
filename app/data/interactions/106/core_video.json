@@ -1,0 +1,57 @@
+{
+    "name": "Video Mixing Room",
+
+    "assetManifest": [
+        {"id": "corevideo-bg-bl", "src": "assets/images/splashpages/corevideo-bg-bl.png"},
+        {"id": "corevideo-bg-tr", "src": "assets/images/splashpages/corevideo-bg-tr.png"},
+        {"id": "corevideo", "src": "assets/images/splashpages/corevideo.png"},
+        {"id": "mixer-bg", "src": "assets/images/core/mixer-bg.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record-arm.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record_video.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#362f2d",
+        "highlightColor": "#ffff66",
+        "accentColor": "#d97cd2"
+    },
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": ["<p>Body text...</p>",
+            "<p>Welcome to the <b>video</b> mixing room!</p><p>Video ads reach three of our platforms. <b>Video</b> ads are a part of the \"lean-in\" experience on Pandora. That's because they take the center stage in an audio environment. Listeners only receive full-screen <b>video</b> ads after an interaction, or direct response, on Pandora.</p><p>Let's learn about our core <b>video</b> ad products, and how to position them to clients!</p>",
+            "<p><b>The Ideal Client</b></p><p>How do you know whether my client is a good fit for <b>a video ad product</b>? The best way to know is to probe your client to understand their needs. Once you uncover their advertising objectives, you recommend the best solution.</p><p>We design our ad products with an <b>intended client</b> in mind.</p><p>The intended clients for our video products are:</p><ul><li>advertisers who seek high impact with an unexpected video ad</li><li>clients that want to leverage existing TV spots</li><li>advertisers want to connect with a \"leaned-in\" audience</li></ul>",
+            "<p>Now that you know the intended client, how do you talk to them about the product? Selling products to clients can be easy, as long as you know what's going to pique their interest.</p><p>This is called positioning. <b>Positioning</b> a product means telling the client <b>what the product is</b> and <b>why it matters to them</b>. Another way to put it is this: tell the client the features and the benefits of the product.</p>",
+            "<p>We position video products to clients like this:</p><p>\"Video takes the center stage in an audio environment. That's what makes Pandora an effective place to play video. Your video will stand out as a full-screen experience in a clean, clutter-free environment. And we'll weave it into the listener's music experience at the point of engagement.\"</p>",
+            "<span class='instrux'><p>Now that you know who we designed our <b>video</b> products for, let's drill down to the core products!</p><p>Discover more about this ad product by clicking on each of the buttons and levers on your controller.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Nice! You've mastered the video mixing room! There's so much more to these beats than what you discovered in this room. Take a look at some of these resources to find out more:</p><ol><li><a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000026fHz' target='_blank'>Video Product Guide</a></li><li><a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000027OFK' target='_blank'>Video Product Guide for ANZ</a></li></ol>"]
+        }
+    },
+
+    "platform": "video",
+
+    "products": [
+        {
+            "id": "platform",
+            "label": "Platform-Specific",
+            "specs": {
+                "features": "<ul><li>Guaranteed 15 or 30 second video ad</li><li>Guaranteed companion display banner in multiple ad sizes</li><li>Companion skin for Web only</li></ul> ",
+                "benefits": "<ul><li>Listeners don't expect video ads on an audio-driven environment</li><li>Videos only play when listener is looking at the screen</li><li>Videos trigger when listeners skip a song, change the station or return from timeout on the Web</li><li>Videos play full-screen while listeners anticipate the next song</li><li>Delivers in a clutter-free environment for greater brand impact</li></ul> "
+            }
+        },
+        {
+            "id": "everywhere",
+            "label": "Video Everywhere",
+            "specs": {
+                "features": "<ul><li>Guaranteed 15 or 30 second video ad</li><li>Guaranteed companion display banner in 300x250 only</li><li>Not for advertisers seeking reporting by platform, enhanced functionality or multiple ad sizes</li></ul> ",
+                "benefits": "<ul><li>Runs wherever inventory is available on Web, mobile and tablet</li><li>Cross-platform solution for advertisers seeking mass reach or targeted reach</li></ul> "
+            }
+        }
+
+    ]
+}

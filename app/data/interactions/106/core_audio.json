@@ -1,0 +1,72 @@
+{
+    "name": "Audio Mixing Room",
+
+    "assetManifest": [
+        {"id": "coreaudio-bg-bl", "src": "assets/images/splashpages/coreaudio-bg-bl.png"},
+        {"id": "coreaudio-bg-tr", "src": "assets/images/splashpages/coreaudio-bg-tr.png"},
+        {"id": "coreaudio", "src": "assets/images/splashpages/coreaudio.png"},
+        {"id": "mixer-bg", "src": "assets/images/core/mixer-bg.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record-arm.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record_audio.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#600f51",
+        "highlightColor": "#ffff66",
+        "accentColor": "#d97cd2"
+    },
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": ["<p>Welcome to the audio mixing room!</p><p>Audio ads reach all five of our platforms. It’s also what makes us so appealing to traditional broadcast radio media buyers. We also have a limited supply of audio ads. And the demand for them are super high. Let's learn about our core audio ad products, and how to position them to clients!</p>",
+            "<p><b>The Ideal Client</b></p><p>How do you know whether my client is a good fit for <b>an audio ad product</b>? The best way to know is to probe your client to understand their needs. Once you uncover their advertising objectives, you recommend the best solution.</p><p>We design our ad products with an intended client in mind</p><p>The intended clients for our audio products are:</p><ul><li>advertisers that want high impact, attention-capturing ads that cut through the clutter</li><li>radio advertisers who want to use their existing audio spots on Pandora</li><li>radio advertisers who want more accountability in ad delivery with guaranteed impressions</li><li>digital advertisers who want audio to complement a visual ad</li></ul>",
+            "<p><b>Positioning</b></p><p>Now that you know the intended client, how do you talk to them about the product? Selling products to clients can be easy, as long as you know what's going to pique their interest.</p><p>This is called positioning. <b>Positioning</b> a product means telling the client <b>what the product is</b> and <b>why it matters to them</b>. Another way to put it is this: tell the client the features and the benefits of the product.</p>",
+            "<p>We position audio products to clients like this:</p><p>\"Audio captures attention in a world of multitasking and connected people. Pandora is a daily habit for millions. And people are highly receptive and tuned-in to audio ads. That's because they are so native to Pandora's music experience.\"</p>",
+            "<span class='instrux'><p>Now that you know who we designed our audio products for, let's drill down to the core products!</p><p>Discover more about this ad product by clicking on each of the buttons and levers on your controller.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Nice! You've mastered the audio mixing room! There's so much more to these beats than what you discovered in this room. Take a look at some of these resources to find out more:</p><ol><li><a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000026cKC' target='_blank'>Audio Product Guide</a></li><li><a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000027OBh' target='_blank'>Audio Product Guide for ANZ</a></li></ol>"]
+        }
+    },
+
+    "platform": "audio",
+
+    "products": [
+        {
+            "id": "platform",
+            "label": "Platform Specific",
+            "specs": {
+                "features": "<ul><li>15 or 30 second audio spot</li><li>Guaranteed companion tile</li><li>Guaranteed companion banner</li><li>Optional companion skin on Web only</li></ul> ",
+                "benefits": "<ul><li>Cuts through the clutter to engage listeners</li><li>Serves during brief commercial interruptions — one or two spots max</li><li>Accompanied by a clickable visual ad on Web, mobile or tablet</li><li>Various targeting options allow for reach to specific audiences</li></ul> "
+            }
+        },
+        {
+            "id": "home",
+            "label": "Connected Home",
+            "specs": {
+                "features": "<ul><li>15 or 30 second audio spot</li><li>Companion tile on most devices (not clickable)</li></ul>",
+                "benefits": "<ul><li>Connects with family members in a variety of household activities</li><li>Allows brands to integrate into a consumer's connected life at home</li><li>Reaches across more than 1,000 of Pandora's connected devices</li><li>Pandora use on home devices leans 58 percent male, and almost 70 percent are 35 and older.</li></ul> "
+            }
+        },
+        {
+            "id": "car",
+            "label": "Connected<br>Car",
+            "title": "Connected Car",
+            "specs": {
+                "features": "<ul><li>15 or 30 second audio spot</li><li>No companion tile or companion banner</li></ul>",
+                "benefits": "<ul><li>Pairs the personalization of Pandora with the power of in-car audio</li><li>Perfect for large brand advertisers with \"on-the-go\" messaging strategies</li><li>Available in more than 150 car models and 270 aftermarket devices</li></ul>"
+            }
+        },
+        {
+            "id": "everywhere",
+            "label": "Audio Everywhere",
+            "specs": {
+                "features": "<ul><li>15 or 30 second audio spot</li><li>Non-guaranteed companion tile</li><li>Non-guaranteed companion banner</li></ul> ",
+                "benefits": "<ul><li>Perfect radio solution that delivers mass reach at efficient rates</li><li>Easiest way to reach all Pandora's platforms — Web, mobile, tablet, Connected Home and Connected Car.</li></ul>"
+            }
+        }
+    ]
+}

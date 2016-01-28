@@ -1,0 +1,373 @@
+{
+    "name": "Choose Your Lyric",
+
+    "assetManifest": [
+        {"id": "coregame-bg-bl", "src": "assets/images/splashpages/coregame-bg-bl.png"},
+        {"id": "coregame-bg-tr", "src": "assets/images/splashpages/coregame-bg-tr.png"},
+        {"id": "coregame", "src": "assets/images/splashpages/coregame.png"},
+        {"id": "coregame-bg", "src": "assets/images/core/coregame-bg.png"},
+        {"id": "coregame-speech", "src": "assets/images/core/coregame-speech.png"},
+        {"id": "coregame-mic", "src": "assets/images/core/coregame-mic.png"},
+        {"id": "coregame-gauge", "src": "assets/images/core/coregame-gauge.png"},
+        {"id": "coregame-needle", "src": "assets/images/core/coregame-needle.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#984c9f",
+        "highlightColor": "#ffff66",
+        "accentColor": "#d97cd2"
+    },
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": ["<p>Who doesn’t love a good old-fashioned rap battle? It’s do or die, as you battle to become the rap god. Choose the best response to win!</p>",]
+        },
+        "conclusion": {
+            "header": "Credit where it's due",
+            "body": ["<p>Congratulations, you not only won the rap battle, but the client’s account! Started from the bottom now you’re here!</p>"]
+        },
+        "directions": "Drag the best lyric to the speech balloon."
+    },
+
+    "randomize": true,
+
+    "questions": [
+        {
+            "type": "choice",
+            "title": "Marketing Manger, Chain Restaurant",
+            "text": "We're promoting our appetizer and drink specials next quarter, and want to cater to the 21 - 25 year old college / post graduate student. We know these customers are on Facebook, checking in with friends between classes, and making plans to grab a bite and a beer. But they're getting barraged with messages all day - texts, Instagram photos, SnapChat, you name it. We need something new that cuts through the clutter, grabs their attention, and directs them to click for our nearest restaurant location. What do you recommend?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "AUDIO MOBILE/TABLET",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "You got it, dude!",
+                        "body": "Audio ads on Pandora cut through the clutter, and running them on Mobile/Tablet will reach this mobile-centric demographic while they're on-the-go and communicating with friends. Plus, we offer a Companion Banner that can prompt your customer to click and find your nearest restaurant."
+                    }
+                },
+                {
+                    "text": "AUDIO WEB",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again!",
+                        "body": "Audio ads on the Web will allow an advertiser to cut through the clutter, but isn't the best solution to prompt this on-the-go audience who is very mobile-centric."
+                    }
+                },
+                {
+                    "text": "AUDIO CONNECTED HOME",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nope!",
+                        "body": "Audio ads on Connected Home devices will allow an advertiser to cut through the clutter, but they do not include a click-through element that will allow your customer to find the nearest restaurant."
+                    }
+                },
+                {
+                    "text": "AUDIO CONNECTED CAR",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Not quite!",
+                        "body": "Audio ads on Connected Cars will allow an advertiser to cut through the clutter, but they do not include a click-through element that will allow your customer to find the nearest restaurant."
+                    }
+                },
+                {
+                    "text": "AUDIO EVERYWHERE",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way.",
+                        "body": "Audio Everywhere will allow an advertiser to cut through the clutter and will run occasionally while users are on-the-go, but isn't the best solution to reach listeners exclusively while on-the-go."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "title": "Agency Buyer, Electronics",
+            "text": "My client is announcing the launch of their newest home speaker system. They want to reach affluent homeowners or renters. We'd like to ensure their ads reach this audience when and where we'll get the most purchase consideration. What do you suggest we start with first?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "AUDIO CONNECTED HOME",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Hey ya! I think you got it!",
+                        "body": "Audio ads will appeal to listeners' ears, and by running the ads on Connected Home devices, your client's message will be delivered across 1000+ in-home consumer electronic devices. Plus, as you know, in-home devices are typically purchased by a more affluent audience. It's a perfect combination for your client."
+                    }
+                },
+                {
+                    "text": "AUDIO MOBILE/TABLET",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Ice Ice",
+                        "body": "Audio ads will certainly appeal to listeners' ears, but running the ads on Mobile/Tablet platforms isn't the best solution to reach listeners in-home."
+                    }
+                },
+                {
+                    "text": "AUDIO WEB",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Bad step.",
+                        "body": "Audio ads will certainly appeal to listeners' ears, but running the ads on the Web isn't the best solution to reach listeners in-home."
+                    }
+                },
+                {
+                    "text": "AUDIO CONNECTED CAR",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way no how",
+                        "body": "Audio ads will certainly appeal to listeners' ears, but running the ads on Connected Cars isn't the best solution to reach listeners in-home."
+                    }
+                },
+                {
+                    "text": "AUDIO EVERYWHERE",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nah",
+                        "body": "Audio Everywhere ads will certainly appeal to listeners' ears and will run occasionally on Connected Home devices, but isn't the best solution to reach listeners exclusively in-home."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "title": "Dealership Owner, Auto",
+            "text": "Everyone knows me from my local radio spots so I'm not interested in leaving radio, but as you know, the waste has always bothered me. Between spillover, and then having to guess how many people are now listening during drive-time, well, I can't help but think there's a more efficient way. No don't get me wrong - I am not interested in all this fancy, expensive internet mumbo-jumbo. If there is an easy way for me to buy Pandora at a good price -- AND you can eliminate spillover and  ensure the right people are actually hearing my ad -- I might be willing to try it.",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "AUDIO EVERYWHERE",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Great job!",
+                        "body": "Audio Everywhere is a solution for radio advertisers that will guarantee that your radio ads are delivered to your target audience only (eliminating waste) wherever and whenever they are tuned in to Pandora - on the Web, Mobile devices, Tablets, even Connected Home devices and now Connected Cars. It's our most efficient package; plus, we can price it out for you at a CPP."
+                    }
+                },
+                {
+                    "text": "AUDIO WEB",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "That's a negatory",
+                        "body": "Audio ads that run on the Web are guaranteed to deliver to the client's target audience only (eliminating waste); however, it is not the best solution for a radio buyer who is familiar with radio and wants low-cost/  maximum efficiency. It's better to recommend the Audio Web a la carte product to a client who is more focused on digital metrics and is willing to pay the premium for a platform-specific product."
+                    }
+                },
+                {
+                    "text": "AUDIO MOBILE/TABLET",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Ouch, not quite",
+                        "body": "Audio ads that run on Mobile/Tablet are guaranteed to deliver to the client's target audience only (eliminating waste); however, it is not the best solution for a radio buyer who is familiar with radio and wants low-cost/ maximum efficiency. It's better to recommend the Audio - Mobile/Tablet a la carte product to a client who is more focused on digital metrics and is willing to pay the premium for a platform-specific product."
+                    }
+                },
+                {
+                    "text": "AUDIO CONNECTED HOME",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Crickets",
+                        "body": "Audio ads that run on Connected Home devices are guaranteed to deliver to the client's target audience only (eliminating waste): however, it is not the best solution for a radio buyer who is familar with radio and wants low-cost/ maximum efficiency. It's better to recommend Audio - Connected Home a la carte product to a client who is more focused on digital metrics and is willing to pay the premium for a platform-specific product."
+                    }
+                },
+                {
+                    "text": "AUDIO CONNECTED CAR",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way!",
+                        "body": "Audio ads that run on Connected Cars are guaranteed to deliver to the client's target audience only (eliminating waste): however, it is not the best solution for a radio buyer who is familiar with radio and wants low-cost/ maximum efficiency. It's better to recommend the Audio Web a la carte product to a client who is more focused on digital metrics and is willing to pay the premium for a platform-specific product."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "title": "Marketing Director, Apparel",
+            "text": "I'm looking to create brand awareness for our new spring line by reaching engaged users. I want to showcase beautiful images of the clothing for maximum visual impact. What do you recommend?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "DISPLAY WEB",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Yes!",
+                        "body": "Because Web Display ads are only served upon interaction, you will reach an engaged user.  Specifically, Display ads on the Web will give you maximum real estate to showcase your clothing line. Web Display can also be paired with a Custom Skin that can incorporate your creative assets to maximize visual impact."
+                    }
+                },
+                {
+                    "text": "DISPLAY MOBILE/TABLET",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again, homey!",
+                        "body": "Mobile/Tablet Display will reach engaged users, but because of the smaller screen size, may not be the best solution to maximize visual impact for this particular client. But keep qualifying this client. You could uncover another reason to add Mobile/Tablet Display!"
+                    }
+                },
+                {
+                    "text": "DISPLAY EVERYWHERE",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way!",
+                        "body": "Display Everywhere will reach engaged users, but because of the smaller screen sizes (Mobile/Tablet), may not be the best solution to maximize visual impact for this particular client. But keep qualifying this client. You could uncover another reason to add Display Everywhere!"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "title": "Business Owner, Fitness",
+            "text": "I need to drive more people to my site to sign up for fitness memberships, but I am new to this whole internet advertising world. Until I know it \"works\", I don't want to spend too much. What is the most efficient way to ensure my ads are seen by my target audience?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "DISPLAY EVERYWHERE",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Boom shaka laka!",
+                        "body": "Display Everywhere can reach your audience at efficient rates. Plus, Pandora's Display ads only deliver when a user is clicking on their screen, so this is a fantastic \"no waste\" solution for you. Even better, Display Everywhere will deliver visual ads to your audience wherever they are listening to Pandora - on the Web, their mobile devices, and their tablets too."
+                    }
+                },
+                {
+                    "text": "DISPLAY WEB",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "What, no way!",
+                        "body": "Web Display can help drive user to the advertiser's website and provide platform-specific reporting, but will not give you the most efficient rates."
+                    }
+                },
+                {
+                    "text": "DISPLAY MOBILE/TABLET",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again, homey!",
+                        "body": "Web Display can help drive user to the advertiser's website and provide platform-specific reporting, but will not give you the most efficient rates."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "title": "Marketing Manager, Entertainment",
+            "text": "We just created a :30 second trailer for an upcoming video game. I want to make sure we can reach our audience with our video while they are on-the-go, so they can hear the state-of-the-art sound effects <span class='fb-emphasis'>and</span> see our amazing life-like graphics on a full screen. What avenue should we take?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "VIDEO MOBILE/TABLET",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Correctomundo!",
+                        "body": "Let's start with Mobile/Tablet Video as the basis for your media plan. It will reach listeners while they are on-the-go. Plus, Video on Pandora only serves upon a Skip, Change Station, or Resume The Music, which is a natural break in the music. That means your audience will be looking at their screen AND listening to the audio when your video automatically plays after that interaction."
+                    }
+                },
+                {
+                    "text": "VIDEO WEB",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Not quite!",
+                        "body": "While Pandora's Video ads on Web serve upon interaction, this platform does not reach listeners on-the-go and may not be the ideal starting place for this client. Consider the Video- Web product an incremental spend for secondary KPIs (key performance indicators)."
+                    }
+                },
+                {
+                    "text": "VIDEO EVERYWHERE",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Ouch, not quite",
+                        "body": "While Pandora's Video Everywhere package serves upon interaction, this package will deliver video ads across Web, Mobile/ Tablets. If having the largest canvas possible is important to this client, make Video on Web the basis for your media plan. The Video Everywhere package is more suitable to a price-conscious client who is platform-agnostic."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "title": "Agency Buyer, Political",
+            "text": "I'm buying advertising for a local congressional candidate, and Local TV is his sweet spot. He likes shooting the ads and likes seeing them - It's what he knows. But here's the thing: I need to get him and his message on the internet. He can't afford to miss these voters, but his campaign is running on a shoestring budget. Is there a way for me to run those same commercials on Pandora? I don't care where the commercial runs, as long as they are seen by his constituents.",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "VIDEO EVERYWHERE",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Swipe right",
+                        "body": "Video Everywhere will deliver :15 or :30 video ads across Web, Mobile, and Tablets to a desired audience at efficient rates. Plus, we can use the client's existing TV spots, making it easy to get started."
+                    }
+                },
+                {
+                    "text": "VIDEO WEB",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way, homey!",
+                        "body": "Video ads on the Web are served upon interaction and will give the client a prominent platform, but it is not the most cost efficient solution, especially if the client is platform-agnostic. "
+                    }
+                },
+                {
+                    "text": "VIDEO MOBILE/TABLET",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "That's a negatory.",
+                        "body": "Video ads on Mobile/Tablet are served upon interaction and will give the client a prominent platform, but it is not the most cost efficient solution, especially if the client is platform-agnostic. "
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "title": "Marketing Buyer, CPG",
+            "text": "We want to align with music that empowers our female target audience to promote our newest strengthening shampoo. How can I create a station consisting ONLY of female artists to create a positive correlation with our brand?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "BRAND STATIONS MIXTAPE",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "You got it!",
+                        "body": "A Mixtape allows an advertiser to create a station that consists only of specific artists/songs."
+                    }
+                },
+                {
+                    "text": "BRAND STATIONS GENOME",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Kanye out",
+                        "body": "A Genome Station allows an advertiser to align with music, but does not guarantee that only female artists will play."
+                    }
+                },
+                {
+                    "text": "BRAND STATIONS EVERYWHERE",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nope!",
+                        "body": "Mobile/Tablet Audio can include female voices in the Audio spot and help to increase awareness, but is not the best solution to align with music."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "choice",
+            "title": "Marketing Manager, Travel",
+            "text": "I want to generate awareness for a Summer Concert Series at my resort by aligning with music similar to the performing artists. I also want to build brand equity beyond the summer campaign. What is the easiest way for me to do that?",
+            "pattern": 0,
+            "choices": [
+                {
+                    "text": "BRAND STATIONS GENOME",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "You run this town!",
+                        "body": "Genome Stations allow an advertiser to create a station with a artist or song seed. The Pandora Music Genome takes over from there, making it easy for you. The station will live on beyond a campaign flight until a user decides to manually delete it."
+                    }
+                },
+                {
+                    "text": "BRAND STATIONS MIXTAPE",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "No way no how",
+                        "body": "Mixtape Stations allow an advertiser to align with music and engage with their audience, but is not the most affordable solution we offer that does so."
+                    }
+                },
+                {
+                    "text": "BRAND STATIONS EVERYWHERE",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Crickets",
+                        "body": "Display Everywhere can help to generate awareness for the Concert Series, but is not the best solution to build brand equity beyond the end of a campaign."
+                    }
+                }
+            ]
+        }
+    ]
+}

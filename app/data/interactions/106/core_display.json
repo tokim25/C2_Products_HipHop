@@ -1,0 +1,75 @@
+{
+    "name": "Display Mixing Room",
+
+    "assetManifest": [
+        {"id": "coredisplay-bg-bl", "src": "assets/images/splashpages/coredisplay-bg-bl.png"},
+        {"id": "coredisplay-bg-tr", "src": "assets/images/splashpages/coredisplay-bg-tr.png"},
+        {"id": "coredisplay", "src": "assets/images/splashpages/coredisplay.png"},
+        {"id": "mixer-bg", "src": "assets/images/core/mixer-bg.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record-arm.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record_display.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#605ca9",
+        "highlightColor": "#ffff66",
+        "accentColor": "#d97cd2"
+    },
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": ["<p>Welcome to the <b>display</b> mixing room!</p><p><b>Display</b> ads reach three of our platforms. What sets Pandora <b>display</b> ads apart from other publishers is the \"lean-in\" experience. Listeners only receive <b>display</b> ads after an interaction, or direct response, on Pandora. That's something like a thumbs up, thumbs down, or skip. We can even deliver <b>display</b> ads with enhanced functionality, like tap to register. Pretty cool, right?</p><p>Let's learn about our core display ad products, and how to position them to clients!</p>",
+            "<p><b>The Ideal Client</b></p><p>How do you know whether my client is a good fit for <b>a display ad product</b>? The best way to know is to probe your client to understand their needs. Once you uncover their advertising objectives, you recommend the best solution.</p><p>We design our ad products with an <b>intended client</b> in mind.</p><p>The intended clients for our <b>display</b> products are</p><ul><li>advertisers that want visual ad placements that stand out in a clutter-free environment</li><li>clients who want to reach \"leaned-in\" audiences with brand awareness or direct response goals</li><li>clients who want enhanced functionality or rich media solutions for their visual ads</li><li>advertisers who want to reach targeted audiences at scale</li>",
+            "<p><b>Positioning</b></p><p>Now that you know the intended client, how do you talk to them about the product? Selling products to clients can be easy, as long as you know what's going to pique their interest.</p><p>This is called positioning. Positioning a product means telling the client what the product is and why it matters to them. Another way to put it is this: tell the client the features and the benefits of the product.</p>",
+            "<p>We position display products to clients like this:</p><p>\"Your display ad appears when listeners engage with the product. That's how we know listeners is leaning in and looking at their screens. This drives effective advertising solutions, whether that's rich media experiences or direct response campaigns.\"</p>",
+            "<span class='instrux'><p>Now that you know who we designed our display products for, let's drill down to the core products!</p><p>Discover more about this ad product by clicking on each of the buttons and levers on your controller.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Nice! You've mastered the <b>display</b> mixing room! There's so much more to these beats than what you discovered in this room. Take a look at some of these resources to find out more:</p><ol><li><a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000026fIx' target='_blank'>Display Product Guide</a></li><li><a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000027OFP' target='_blank'>Display Product Guide for ANZ</a></li></ol>"]
+        }
+    },
+
+    "platform": "display",
+
+    "products": [
+        {
+            "id": "Web",
+            "label": "Web<br>Banner",
+            "title": "Standard Web Banner",
+            "specs": {
+                "features": "<ul><li>Guaranteed 300x250 or 300x600 display banner</li><li>Ad serves upon interaction</li><li>100 percent share of screen with one ad appearing at a time</li><li>Loads above the fold</li><li>Clicks to advertiser Web site</li></ul> ",
+                "benefits": "<ul><li>Increases brand awareness</li><li>Drives engagement for direct response or promotional campaigns</li><li>Organic integration in a clutter-free environment delivers mass reach</li></ul> "
+            }
+        },
+        {
+            "id": "webskin",
+            "label": "Web Banner<br>with Skin",
+            "title": "Standard Web Banner with Skin",
+            "specs": {
+                "features": "<ul><li>Guaranteed 300x250 or 300x600 display banner</li><li>Guaranteed custom skin or basic skin</li><li>Ad serves upon interaction</li><li>100 percent share of screen with one ad appearing at a time</li><li>Loads above the fold</li><li>Clicks to advertiser Web site</li></ul> ",
+                "benefits": "<ul><li>Custom skins are perfect for clients with larger budgets and ample creative assets</li><li>Basic skins are pre-built for clients with smaller budgets and fewer creative assets</li><li>Increases brand awareness</li><li>Drives engagement for direct response or promotional campaigns</li><li>Organic integration in a clutter-free environment delivers mass reach</li></ul> "
+            }
+        },
+        {
+            "id": "mobile",
+            "label": "Mobile/<br>Tablet",
+            "title": "Standard Mobile/Tablet Banner",
+            "specs": {
+                "features": "<ul><li>Guaranteed 300x250 display banner</li><li>Tap-To-Landing page functionality available</li><li>Tap-To-App functionality available</li><li>Tap-To-Call functionality available on Mobile only</li></ul> ",
+                "benefits": "<ul><li>Ad serves upon interaction</li><li>100 percent share of screen with one ad appearing at a time</li><li>Loads above the fold</li><li>Increases brand awareness</li><li>Drives engagement for direct response or promotional campaigns</li><li>Organic integration in a clutter-free environment delivers mass reach</li></ul> "
+            }
+        },
+        {
+            "id": "everywhere",
+            "label": "Display Everywhere",
+            "specs": {
+                "features": "<ul><li>Guaranteed 300x250 display banner</li><li>Static display banner only</li><li>Not for advertisers seeking reporting by platform, enhanced functionality or multiple ad sizes</li></ul> ",
+                "benefits": "<ul><li>Runs wherever inventory is available on Web, mobile and tablet</li><li>Cross-platform solution for advertisers seeking mass reach or targeted reach at efficient rates</li><li>Great solution to increase product mix or reduce plan eCPMs</li></ul> "
+            }
+        }
+
+    ]
+}
