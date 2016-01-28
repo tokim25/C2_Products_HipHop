@@ -1,0 +1,73 @@
+{
+    "name": "Sponsorship Mixing Room",
+
+    "assetManifest": [
+        {"id": "coresponsorship-bg-bl", "src": "assets/images/splashpages/coresponsorship-bg-bl.png"},
+        {"id": "coresponsorship-bg-tr", "src": "assets/images/splashpages/coresponsorship-bg-tr.png"},
+        {"id": "coresponsorship", "src": "assets/images/splashpages/coresponsorship.png"},
+        {"id": "mixer-bg", "src": "assets/images/core/mixer-bg.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record-arm.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record_sponsorship.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#28617e",
+        "highlightColor": "#ffff66",
+        "accentColor": "#d97cd2"
+    },
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": ["<p>Welcome to the <b>sponsorship</b> mixing room!</p><p><b>Sponsorships</b> are native ad product at Pandora. <b>Native ad products</b> are completely unique to Pandora. No other publisher can deliver these ad product types, since they are exclusive to us. Sponsorships provide clients the unique opportunity to sponsor a listener's experience on Pandora. Sponsorships range from Pandora One trials, genre sponsorships and Sponsored Listening.</p><p>Let's learn about our core <b>sponsorships</b> ad products, and how to position them to clients!</p>",
+            "<p><b>The Ideal Client</b></p><p>How do you know whether my client is a good fit for <b>a sponsorship ad product</b>? The best way to know is to probe your client to understand their needs. Once you uncover their advertising objectives, you recommend the best solution.</p><p>We design our ad products with an <b>intended client</b> in mind.</p><p>The intended clients for our <b>sponsorship</b> products are:</p><ul><li>advertisers who value native, organic brand experiences</li><li>clients who want to align with a highly regarded music destination</li><li>brands that seek engagement-based ad formats that drive time spent</li><li>clients who seek new products and non-standard ways to engage Pandora listeners, particularly millennials</li></ul></p>",
+            "<p><b>Positioning</b><p>Now that you know the intended client, how do you talk to them about the product? Selling products to clients can be easy, as long as you know what's going to pique their interest.</p><p>This is called positioning. <b>Positioning</b> a product means telling the client <b>what the product is</b> and <b>why it matters to them</b>. Another way to put it is this: tell the client the features and the benefits of the product.</p>",
+            "<p>We position <b>sponsorships</b> products to clients like this:</p><p>\"Pandora exists to allow brands to connect with listeners through music. Sponsorships solve your advertising need for active attention and engagement. Use sponsorships to engage listeners with native, organic brand experiences.\"</p>",
+            "<span class='instrux'><p>Now that you know who we designed our <b>sponsorship</b> products for, let's drill down to the core products!</p><p>Discover more about this ad product by clicking on each of the buttons and levers on your controller. You'll unlock the example knob after you click on all the others.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Nice! You've mastered the Sponsorship mixing room! There's so much more to these beats than what you discovered in this room. Take a look at some of these resources to find out more:</p><ol><li><a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000026eab' target='_blank'>Sponsored Listening Product Guide</a></li><li><a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000027m9Q' target='_blank'>Holiday Genre Sponsorships Product Guide</a></li></ol>"]
+        }
+    },
+
+    "platform": "sponsorship",
+
+    "products": [
+        {
+            "id": "one",
+            "label": "Pandora One Sponsorship",
+            "specs": {
+                "features": "<ul><li>Available on Web, Mobile and Tablet</li><li>Campaigns can last up to one month</li><li>Trials are for 7 days</li><li>Traffic-Driving Display Banners, or companion banners to audio or video ads</li><li>Web Post-Trial Banner</li><li>Web Backup Display Banner, if maximum trials are reached</li><li>Optional 15 or 30 second Pandora One Trial Video </li><li>Optional skin on Web only with clickable logo</li><li>In-Station Display Banner</li><li>In-Station Audio</li></ul> ",
+                "benefits": "<ul><li>Listeners receive an ad-free Pandora experience, thanks to the trial sponsor</li><li>Advertisers receive 100 percent share of voice during trial period</li><li>Includes sponsor branding while listeners enjoy the Pandora One experience</li><li>Advertisers can welcome listeners to the Pandora One trial offer with a video message</li></ul>"
+            }
+        },
+        {
+            "id": "genre",
+            "label": "Genre Sponsorship",
+            "specs": {
+                "features": "<ul><li>Traffic-Driver Banner, Station Listening Banner, Station Listening Audio and optional skin for Web</li><li>In-Station Audio, Display or Video</li></ul> ",
+                "benefits": "<ul><li>Aligns with marketing initiatives that are strongly related to the mood-based environments</li><li>Advertisers reach audiences that are already cultivated and highly engaged without building one themselves</li><li>Brands can “rent” proven listening experiences without creating their own</li><li>Advertiser has 100 percent share of voice with \"limited interruption\"</li><li>Time spent listening is on average four times of brand stations due to a highly engaged audience</li></ul>"
+            }
+        },
+        {
+            "id": "seasonal",
+            "label": "Seasonal Sponsorship",
+            "title": "Seasonal Genre Sponsorship",
+            "specs": {
+                "features": "<ul><li>Seasonal Genres include Thanksgiving, Holiday Comedy, Latin Holiday, and End of Year</li><li>Traffic-Driver Banner, Station Listening Banner, Station Listening Audio and optional skin for Web</li><li>In-Station Audio, Display and Logo</li></ul> ",
+                "benefits": "<ul><li>Aligns with marketing initiatives that are strongly related to the seasonal listening  </li><li>Advertisers reach audiences that are already cultivated and highly engaged without building one themselves </li><li>Brands can “rent” proven listening experiences without creating their own</li><li>Advertiser has 100 percent share of voice with \"limited interruption\"</li><li>Time spent listening is on average four times of brand stations due to a highly engaged audience </li></ul>"
+            }
+        },
+        {
+            "id": "sponsored",
+            "label": "Sponsored Listening",
+            "specs": {
+                "features": "<ul><li>Cost-Per-Engagement product</li><li>Mobile Display Banner to trigger sponsored listening</li><li>Activity delivered to listener as a video or interactive rich media </li><li>Advertiser rewards listeners with one hour of uninterrupted listening</li><li>Persistent status bar with a call-to-action throughout the hour of uninterrupted listening</li><li>First audio impression and companion display banner after the listener's reward</li></ul>",
+                "benefits": "<ul><li>Advertisers only pay when listeners engage with your ads for at least 15 seconds </li><li>Listeners must engage with the advertiser's ad for at least 15 seconds</li><li>Perfect for advertisers who have video completion as a key performance indicator</li><li>Perfect for brands seeking non-standard ways to engage Pandora listeners, particularly millennials </li><li>Capture listener attention with 15 seconds of engagement through a video or interactive display unit</li><li>Clients get 100 percent share of voice during the 60 minutes of uninterrupted listening</li></ul>"
+            }
+        }
+
+    ]
+}

@@ -1,0 +1,228 @@
+{
+    "name": "Advertiser Objectives Matrix",
+
+    "assetManifest": [
+        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/objectivesmatrix-bg-fixed.png"},
+        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/objectivesmatrix-bg-scrolling.png"},
+        {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
+        {"id": "objectivesmatrix-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
+        {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#77bdbd",
+        "highlightColor": "#6324bc",
+        "accentColor": "#ff61bd"
+    },
+
+    "randomize": true,
+
+    "zoomlevel": 45,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p>At Pandora, we have more than 250 ad products. Your pod needs to work together to match the client’s advertising objectives with the best ad products to meet their needs.</p>",
+                "<p>The Objectives Matrix helps you to connect the best products that meet your client’s business objectives. This matrix uses the traditional marketing funnel to connect the products and features that we have here at Pandora.</p>",
+                "<span class='instrux'><p>Now here’s your chance to try it too! Navigate through the Advertiser Objectives document that follows, then answer each question by clicking on the correct response.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>To learn more about the Advertiser Objectives Matrix and the marketing funnel, click <a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000026kLr' target='_blank'>here</a>. If you haven’t done so already, shadow your Account Executive to see how they use the marketing funnel.
+</p>"]
+        }
+    },
+
+    "questions": [
+        {
+            "image": {
+                "fixed": "objectivesmatrix-bg-fixed",
+                "scrolling": "objectivesmatrix-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "Your entertainment client is advertising their new TV show. They want to use a Mixtape ad product to create specific playlists that matches the personalities of each of their three main characters. Their KPI is to build a big social media hype before the series premiere. Which advertiser objective best fits the client’s KPI?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "Advocacy",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Great choice!",
+                        "body": "You know what they say: Word-of-mouth is the most valuable form of advertising! Mixtapes are a great way to make brand advocates!"
+                    }
+                },
+                {
+                    "text": "Brand Engagement",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nope!",
+                        "body": "Ad products like Audio Everywhere are great to build an emotional attachment between the listener and the brand, but this client wants to create social media hype through tweets, posts, likes and shares of their mixtape."
+                    }
+                },
+                {
+                    "text": "Brand Awareness",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nah, try again.",
+                        "body": "A Mobile Video to show the show’s trailer might be a great way to build awareness, but it doesn’t meet the client’s KPI."
+                    }
+                },
+                {
+                    "text": "Lead Generation",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Ouch, not quite.",
+                        "body": "An animated overlay is a great ad product to build lead generation, but it doesn’t generate the social media buzz this client is looking for."
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "objectivesmatrix-bg-fixed",
+                "scrolling": "objectivesmatrix-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "Your client is a hotel who wants to connect with Pandora listeners that are promoters of their experiences. Promoters pass on positive word-of-mouth that creates awareness, lead generation, and conversions. Which advertiser objective matches this client’s goal?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "Advocacy",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Boom shaka laka!",
+                        "body": "This is the smallest part of the marketing funnel that requires the most engagement and action out of your target audience. An example KPI for this objective might be an increase in referrals or social media posts."
+                    }
+                },
+                {
+                    "text": "Conversion",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Ehhh… almost!",
+                        "body": "Remember that your client’s objective is to create positive word-of-mouth that leads to conversions. The objective must be more fine-tuned than conversions."
+                    }
+                },
+                {
+                    "text": "Brand Engagement",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again, homeslice.",
+                        "body": "The listeners that this client reach will already have an emotional attachment to the brand. If the client is looking for these listeners to actively promote their brand, the objective must be something beyond passive engagement."
+                    }
+                },
+                {
+                    "text": "Brand Awareness",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nah, try again.",
+                        "body": "This objective is meant to establish consumer recognition, or build awareness. This client wants to reach listeners who already know their about their hotel and are willing to speak favorably about their experience."
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "objectivesmatrix-bg-fixed",
+                "scrolling": "objectivesmatrix-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "Your client thinks they can disrupt the hair comb industry with their new product, the Comb Phone. Since the product is just about to launch, they are looking to build an email reservation list for people who want to know when the comb releases. Which advertiser objective matches this client’s goal?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "Lead Generation",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "You’re heating up!",
+                        "body": "This client’s KPI might be to track the number of new signups to their reservation list, which is a part of the Lead Generation advertiser objective."
+                    }
+                },
+                {
+                    "text": "Brand Engagement",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nah, homey.",
+                        "body": "This client wants more than an emotional attachment from this campaign. Remember, they are looking to build consumer interest in a product that is about to drop."
+                    }
+                },
+                {
+                    "text": "Advocacy",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "What, no way!",
+                        "body": "They can’t have comb hypebeasts for their product if it hasn’t been released yet. Especially with a name like Comb Alone! Try again."
+                    }
+                },
+                {
+                    "text": "Conversion",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Ehhhhh. No.",
+                        "body": "After the comb releases, they can start tracking purchases. Until then, all they can do is build hype… and a reservation list!"
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "objectivesmatrix-bg-fixed",
+                "scrolling": "objectivesmatrix-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "It’s a holiday weekend and it’s time for hot dogs, beers and barbecue! A grocery store chain is looking to drive coupon downloads for the weekend and want our help targeting the right Pandora listeners with the right products. Which advertiser objective matches this client’s goal?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "Lead Generation",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "You’re on fire!",
+                        "body": "The purpose of lead generation is to build consumer interest into a product. An example KPI is coupon downloads. You’ll be eating burgers in no time!"
+                    }
+                },
+                {
+                    "text": "Brand Awareness",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nuh uh.",
+                        "body": "This grocery store wants to do more than just build an awareness of their brand! They want to track coupon downloads! Try again."
+                    }
+                },
+                {
+                    "text": "Advocacy",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again, homey.",
+                        "body": "Although the grocery store would love to create promoters out of this campaign, that isn’t the core objective of this campaign."
+                    }
+                },
+                {
+                    "text": "Brand Engagement",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again!",
+                        "body": "This client wants to do more than just create an emotional attachment to their brand. They want to make sure you download that coupon for your hot dogs!"
+                    }
+                }
+            ]
+        }
+    ]
+}
