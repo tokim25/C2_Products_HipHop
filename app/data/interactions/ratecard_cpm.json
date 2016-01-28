@@ -1,0 +1,227 @@
+{
+    "name": "CPM",
+
+    "assetManifest": [
+        {"id": "cpm-bg-fixed", "src": "assets/images/ratecard/cpm-bg-fixed.png"},
+        {"id": "cpm-bg-scrolling", "src": "assets/images/ratecard/cpm-bg-scrolling.png"},
+        {"id": "cpm-bg-bl", "src": "assets/images/splashpages/cpm-bg-bl.png"},
+        {"id": "cpm3-bg-tr", "src": "assets/images/splashpages/cpm-bg-tr.png"},
+        {"id": "cpm", "src": "assets/images/splashpages/cpm.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#3daedb",
+        "highlightColor": "#ff6",
+        "accentColor": "#1d539a"
+    },
+
+    "randomize": true,
+
+    "zoomlevel": 46,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p>The Rate Card table is a quick reference that lays out the standard CPM rates for all of our core and amplified ad products. The rates for each product is set by our Pricing & Yield Management team, also known as PYM. Updated versions of this document can be found on Salesforce.</p>",
+                "<p>This table will be critical for you to pull avails and build media plans that matches the client’s needs and budget goals.</p>",
+                "<span class='instrux'><p>Navigate through the Rate Card document shown below to uncover the right answer.<br>Note: The rates listed in this rate card may not be current or align with the rates in your channel. When you’re looking up the rates with actual campaigns, make sure you’re getting them from the most up-to-date rate card!</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Great job, now you've seen how to find and use standard CPM rates for all of our core and amplified ad products. In the next lessons, you'll explore more of the Rate Card table.</p>"]
+        }
+    },
+
+    "questions": [
+        {
+            "image": {
+                "fixed": "cpm-bg-fixed",
+                "scrolling": "cpm-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "What are the size specifications for a Display Everywhere ad product?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "300x250",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Boom Shaka Laka!",
+                        "body": "The size section of the rate card provides you basic specifications of our core ad products. You can find a much more detailed spec sheet in the Product Guides, which are located in the Salesforce Library."
+                    }
+                },
+                {
+                    "text": "300x600",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nah, homey!",
+                        "body": "This won’t fit on on our mobile and tablet platforms. Try again!"
+                    }
+                },
+                {
+                    "text": "970x250",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nope!",
+                        "body": "I don’t think Pandora on your iPhone can handle this! This size specification is for our Billboard ad product."
+                    }
+                },
+                {
+                    "text": "640x900",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Not quite!",
+                        "body": "This is the size specification for our mobile interstitials. Remember, we’re trying to find the size specification for our Display Everywhere product!"
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "cpm-bg-fixed",
+                "scrolling": "cpm-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "What is the maximum discount threshold that we can provide a client that is purchasing Video Everywhere without PYM’s approval?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "10 percent",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Hey ya! I think you got it!",
+                        "body": "When negotiating rates with the client, you and your Account Executive should always refer to rate card to discover what the discount thresholds are for each product you want to recommend. Products that you enter at rates below the discount threshold will have a negative effect on your overall <b>Deal Score</b>.<br><br>The Deal Score captures the difference between the expected revenue from your planned rates and the expected revenue from Discount Threshold rates. You can see this when you build your media plan using Slingshot, our proprietary order management system. If your Deal Score is negative, you will be required to submit the media plan to PYM for approval during the Pre-Sale phase. You’ll learn more about Deal Scores in the Media Plan course."
+                    }
+                },
+                {
+                    "text": "25 percent",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nope!",
+                        "body": "I know you like to think that this is right, but this is poo poo. Only Web Display, Tablet Display and Web Front-Door Display ad products have a 25 percent discount threshold."
+                    }
+                },
+                {
+                    "text": "27.5 percent",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Not quite!",
+                        "body": "Sorry Miss Jackson, you wrong. Only Connect Home audio has a discount threshold of 27.5 percent, and that’s only for certain demos. I am fo real."
+                    }
+                },
+                {
+                    "text": "30 percent",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Ice ice.",
+                        "body": "What’s cooler than cool? Ice cold! That’s how far away you are from the right answer. The only ad products with a 30 percent discount threshold are Mobile Interstitials and Audio Everywhere. Try again!"
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "cpm-bg-fixed",
+                "scrolling": "cpm-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "What is the cost per mille rate of a standard Display Everywhere campaign in this sample rate card?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "$6",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Swipe right!",
+                        "body": "Brush that dirt off your shoulder, homey. You’re right! The standard rates listed here are set by PYM, and may be updated when rate cards are updated in the Salesforce Library. If any audience segmentation or other targeting parameters have an uplift cost, you’ll need to add that amount to the standard rate of your ad product to accurately calculate the impression inventory."
+                    }
+                },
+                {
+                    "text": "$12",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Not quite!",
+                        "body": "All I need in this life of advertising, is me and my rate card. That being said, you might want to double check your answer!"
+                    }
+                },
+                {
+                    "text": "$8",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nope!",
+                        "body": "You got 99 answers, but this isn’t one of them. Try again, homey!"
+                    }
+                },
+                {
+                    "text": "$30",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Crickets!",
+                        "body": "Can I get an encore? Or… maybe a do-over, because this isn’t right."
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "cpm-bg-fixed",
+                "scrolling": "cpm-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "What is the minimum spend needed for a standard audio everywhere campaign?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "$1K",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "You got it!",
+                        "body": "Guys and girls, you know you better watch out, because you’re on a roll! Each ad product has a minimum spend amount in order for the client to be eligible to purchase it. Some products list out the minimum spend as a total amount, whereas other premium products will list out the minimum spend by day. Check this column of the Rate Card before media planning."
+                    }
+                },
+                {
+                    "text": "$25K",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nope!",
+                        "body": "Ready or not, here I come. You can’t hide, because… well… you’re wrong. Try again."
+                    }
+                },
+                {
+                    "text": "$5K",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Not quite!",
+                        "body": "You’re killing me softly... with the wrong answer! Try again."
+                    }
+                },
+                {
+                    "text": "$50K a day",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "You’re way off!",
+                        "body": "“Everything is everything” and this is way too high to be the minimum spend."
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+{
+    "name": "Brand Stations Mixing Room",
+
+    "assetManifest": [
+        {"id": "corebrandstations-bg-bl", "src": "assets/images/splashpages/corebrandstations-bg-bl.png"},
+        {"id": "corebrandstations-bg-tr", "src": "assets/images/splashpages/corebrandstations-bg-tr.png"},
+        {"id": "corebrandstations", "src": "assets/images/splashpages/corebrandstations.png"},
+        {"id": "mixer-bg", "src": "assets/images/core/mixer-bg.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record-arm.png"},
+        {"id": "mr-record-arm", "src": "assets/images/core/record_brandstations.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#9e005e",
+        "highlightColor": "#ffff66",
+        "accentColor": "#d97cd2"
+    },
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": ["<p>Body text...</p>"]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Body text..</p>"]
+        }
+    },
+
+    "platform": "brandstations",
+
+    "products": [
+        {
+            "id": "genome",
+            "label": "Genome Station",
+            "specs": {
+                "features": "<ul><li>Station with customizable name</li><li>Advertiser chooses at least 5 to 7 artist or song seeds</li><li>500x500 Station Tile</li><li>Station description</li><li>Genome station uses seeds to play similar songs</li><li>Clients have no control over which specific songs play; it's determined by the Genome </li><li>Audience Builders available as display banners or companion banners to audio or video ads</li><li>Optional skin on Web only</li><li>In-Station Display Banner</li><li>In-Station Audio</li></ul> ",
+                "benefits": "<ul><li>Leverages the power of the Music Genome Project to align music with the client's brand</li><li>Audience Builders can leverage the client's visual and audio creative to drive traffic</li><li>Genome stations appear on listeners' station list</li><li>In-Station Display Banners have a 100 percent share of voice during the campaign</li><li>In-Station Audio runs periodically during the campaign</li></ul> "
+            }
+        },
+        {
+            "id": "mixtape",
+            "label": "Mixtape",
+            "specs": {
+                "features": "<ul><li>Station with customizable name</li><li>Advertiser chooses a full list of songs</li><li>List must include at least 80 songs, 16 albums and 12 artists</li><li>500x500 Station Tile</li><li>Station description</li><li>Mixtape playlist consists only of selected songs</li><li>Clients have no control over the song order in the station</li><li>Audience Builders available as display banners or companion banners to audio or video ads</li><li>Optional skin on Web only</li><li>In-Station Display Banner</li><li>In-Station Audio</li></ul> ",
+                "benefits": "<ul><li>Leverages the power of Pandora's music selection to align music with the client's brand</li><li>Audience Builders can leverage the client's visual and audio creative to drive traffic</li><li>Mixtape stations appear on listeners' station list</li><li>In-Station Display Banners have a 100 percent share of voice during the campaign</li><li>In-Station Audio runs periodically during the campaign</li></ul> "
+            }
+        },
+        {
+            "id": "promoted",
+            "label": "Promoted Listing",
+            "specs": {
+                "features": "<ul><li>Bills using cost per engagement, or CPE</li><li>Pandora recommends the client's brand station product within a listener's station list</li><li>Clicking a Promoted Listing placement adds the brand station to the listener's station list </li></ul> ",
+                "benefits": "<ul><li>Allows advertisers to diversify and optimize their brand station platform media mix</li><li>Nested in a native placement within the user's station list</li><li>Delivers at the point of discover, when listeners are looking for the next station</li><li>Adds efficiencies to Brand Station media plans by allowing advertisers to pay only for the users who have added their Brand Station</li></ul> "
+            }
+        }
+    ]
+}

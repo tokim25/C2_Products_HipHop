@@ -1,0 +1,116 @@
+    {
+    "name": "Audience Segments",
+
+    "assetManifest": [
+        {"id": "audiencesegments-bg-fixed", "src": "assets/images/ratecard/audiencesegments-bg-fixed.png"},
+        {"id": "audiencesegments-bg-scrolling", "src": "assets/images/ratecard/audiencesegments-bg-scrolling.png"},
+        {"id": "audiencesegments-bg-bl", "src": "assets/images/splashpages/audiencesegments-bg-bl.png"},
+        {"id": "audiencesegments3-bg-tr", "src": "assets/images/splashpages/audiencesegments-bg-tr.png"},
+        {"id": "audiencesegments", "src": "assets/images/splashpages/audiencesegments.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#719fcf",
+        "highlightColor": "#ffff66",
+        "accentColor": "#2a54b3"
+    },
+
+    "randomize": true,
+
+    "zoomlevel": 47,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p>This section of the rate card zooms into the audience segment section of the targeting matrix. Audience segments are created by the Ad Product Strategy team. Sales and Client Services can use this section to identify which audience segments best fit the client’s business objectives.</p>",
+                "<p>This section identifies:</p><ul> <li>Audience segments</li><li>Audience segment descriptions</li><li>Advertising vertical fits</li></ul>",
+                "<span class='instrux'><p>Type in the appropriate Audience Segment that best fits the description listed.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": [
+                "<p>Congrats, you've finished exploring the Audience Segments section of the targeting matrix! With this document, you’ll now be able to:</p><ul><li>Explain the benefits of the Targeting Matrix>/li><li>Calculate an ad product uplift using an example</li> </ul>"
+            ]
+        }
+    },
+
+    "questions": [
+        {
+            "image": {
+                "fixed": "audiencesegments-bg-fixed",
+                "scrolling": "audiencesegments-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "Which audience segment would best reach the target audience for a campaign about a new Playstation game release?",
+            "pattern": "PlayStation Owners",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Not quite.",
+                    "body": "Try again! Remember to type exactly what is written in the type column."
+                },
+                "correct": {
+                    "title": "Yes!",
+                    "body": "You’re right!"
+                }
+                
+            }
+        },
+        {
+            "image": {
+                "fixed": "audiencesegments-bg-fixed",
+                "scrolling": "audiencesegments-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "Which audience segment would best reach the target audience for an advertisement about gluten-free cooking?",
+            "pattern": "Health Food Enthusiasts",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Not quite.",
+                    "body": "Try again! Remember to type exactly what is written in the type column."
+                },
+                "correct": {
+                    "title": "Good job!",
+                    "body": "You’re right!"
+                }
+
+            }
+        },
+        {
+            "image": {
+                "fixed": "audiencesegments-bg-fixed",
+                "scrolling": "audiencesegments-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "Which audience segment would best reach a Latino consumer base interested in the newest nail polish products?",
+            "pattern": "Hispanic Beauty Enthusiasts",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Not quite.",
+                    "body": "Try again! Remember to type exactly what is written in the type column."
+                },
+                "correct": {
+                    "title": "Great!",
+                    "body": "You’re right!"
+                }
+
+            }
+        }
+    ]
+}

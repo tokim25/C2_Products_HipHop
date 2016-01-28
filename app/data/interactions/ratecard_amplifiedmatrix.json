@@ -1,0 +1,116 @@
+{
+    "name": "Amplified Matrix",
+
+    "assetManifest": [
+        {"id": "amplifiedmatrix-bg-fixed", "src": "assets/images/ratecard/amplifiedmatrix-bg-fixed.png"},
+        {"id": "amplifiedmatrix-bg-scrolling", "src": "assets/images/ratecard/amplifiedmatrix-bg-scrolling.png"},
+        {"id": "amplifiedmatrix-bg-bl", "src": "assets/images/splashpages/amplifiedmatrix-bg-bl.png"},
+        {"id": "amplifiedmatrix3-bg-tr", "src": "assets/images/splashpages/amplifiedmatrix-bg-tr.png"},
+        {"id": "amplifiedmatrix", "src": "assets/images/splashpages/amplifiedmatrix.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#5693cf",
+        "highlightColor": "#ffff66",
+        "accentColor": "#2a54b3"
+    },
+
+    "randomize": true,
+
+    "zoomlevel": 48,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p>This handy-dandy reference will help you and your Account Executive determine the best amplified products to recommend to the client.</p><p>What differentiates Pandora’s amplified products from our core products is that amplified products have <b>rich</b> media features, such as the store locator, add to calendar, and animated overlay.</p><p>Additionally, our amplified products are not supported on all five of our platforms.</p>",
+                "<p>The amplified matrix lists out the following information for you:</p><ul><li>Descriptions of each amplified ad product</li><li>Supported platforms for each amplified ad product</li><li>Lead times needed by Pandora’s Design and Trafficking teams for production</li><li>Vendor lists that specify who produces the amplified ad product</li></ul>",
+                "<span class='instrux'><p>Navigate through the Amplified Matrix document that follows, then type in the answer to each question.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": [
+                "<p>Great job! Now that you know how to use this table, you’ll be able to:</p><ul><li>Identify which amplified products are supported on which platforms</li><li>Calculate an ad product cost using an example</li></ul>"
+            ]
+        }
+    },
+
+    "questions": [
+        {
+            "image": {
+                "fixed": "amplifiedmatrix-bg-fixed",
+                "scrolling": "amplifiedmatrix-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "This feature requires the longest lead time of all the features listed in the Amplified Matrix, and requires approval before pitching to the client.",
+            "pattern": "Sweepstakes",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Yo!",
+                    "body": "I’m really happy for you, and I’m gonna let you finish, but you’re wrong. Try again!"
+                },
+                "correct": {
+                    "title": "You got it!",
+                    "body": "Now I ain’t saying you’re a gold digger, but if the client wants their sweepstakes launched correctly, they’ll need to give us tons of time!"
+                }
+                
+            }
+        },
+        {
+            "image": {
+                "fixed": "amplifiedmatrix-bg-fixed",
+                "scrolling": "amplifiedmatrix-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "This feature prompts listeners to post a pre-populated message (140 characters max) to their personal Twitter account upon a banner click.",
+            "pattern": "Twitter Post",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Wrong!",
+                    "body": "She said she wanted some Marvin Gaye, some Luther Vandross, but she did not want this wrong answer. Try again!"
+                },
+                "correct": {
+                    "title": "Boom shaka laka!",
+                    "body": "No one man should have all that power, but every client is gonna want an expert like you owning their campaign!"
+                }
+
+            }
+        },
+        {
+            "image": {
+                "fixed": "amplifiedmatrix-bg-fixed",
+                "scrolling": "amplifiedmatrix-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "This feature offers listeners the ability to save a key date to their calendars.",
+            "pattern": "Add to Calendar",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Whoa!",
+                    "body": "I gotta testify, this answer isn’t looking extra fly. Try again!"
+                },
+                "correct": {
+                    "title": "You're right!",
+                    "body": "Did you realize that you were a champion (in your client’s eyes)?"
+                }
+
+            }
+        }
+    ]
+}
