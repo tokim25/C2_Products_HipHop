@@ -15,11 +15,60 @@
   //overflow: hidden;
 }
 
+.menu-scroll-container {
+  @include horizontal-align();
+  max-width: $max-width;
+  width: 100vw;
+  height: 5838px;
+}
+
 #menu-dev-bg {
   position: absolute;
   @include horizontal-align;
   top: 0px;
 
+}
+
+.menu-banner {
+  background: url(../assets/images/menu/banner-bg-blue.png);
+  width: 571px;
+  height: 264px;
+}
+
+#mod-1 {
+  background: url(../assets/images/menu/mod-bg-1.png);
+  width: 478px;
+  height: 174px;
+}
+#mod-2 {
+  background: url(../assets/images/menu/mod-bg-2.png);
+  width: 469px;
+  height: 497px;
+}
+#mod-3 {
+  background: url(../assets/images/menu/mod-bg-3.png);
+  width: 555px;
+  height: 195px;
+}
+#mod-4 {
+  background: url(../assets/images/menu/mod-bg-4.png);
+  width: 603px;
+  height: 257px;
+}
+#mod-5 {
+  background: url(../assets/images/menu/mod-bg-5.png);
+  width: 589px;
+  height: 263px;
+}
+#mod-6 {
+  background: url(../assets/images/menu/mod-bg-6.png);
+  width: 439px;
+  height: 459px;
+}
+#mod-7 {
+  background: url(../assets/images/menu/mod-bg-7.png);
+  width: 474px;
+  height: 170px;
 }
 
 #menu-dev-container0 {
@@ -140,10 +189,7 @@
 }
 
 
-.menu-scroll-container {
-  @include horizontal-align();
-  width: 1200px;
-}
+
 
 .menu-path {
   fill:none;

@@ -2,6 +2,7 @@
     "projectTitle": "The School of Hip Hop: Intro to Products",
     "projectID": "products",
     "version": "Alpha 1.0",
+    "schoolName": "Hip Hop",
     "JIRAEnabled": true,
     "inLMS": false,
     "LMSType": "SCORM",
@@ -47,7 +48,7 @@
         },
         {
             "name": "Menu",
-            "path": "app/menu/menumodule-dev",
+            "path": "app/menu/menumodule",
             "url": "data/app/menu.json"
         },
         {

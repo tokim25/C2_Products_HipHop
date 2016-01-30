@@ -157,7 +157,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratec
                 this.ui.spreadsheetFixed.attr('src', srcFixed);
                 this.ui.spreadsheetScrolling.attr('src', srcScrolling);
 
-                this.$('.spreadsheet-highlights').empty();
+                /*this.$('.spreadsheet-highlights').empty();
                 var $highlight, specs;
 
                 if(curQuestion.highlights != undefined) {
@@ -183,7 +183,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratec
                         });
                         this.ui.spreadsheetScrolling.parent().find('.spreadsheet-highlights').append($highlight);
                     }
-                }
+                }*/
                 $answerDiv.empty();
 
                 if (type === 'choice') {

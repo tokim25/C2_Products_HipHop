@@ -1,12 +1,477 @@
 {
     "assetManifest": [
-        {"id": "school-of-rock", "src": "assets/images/menu/school-of-rock.png"}
+        {"id": "graffiti1", "src": "assets/images/menu/graffiti1.png"},
+        {"id": "graffiti2", "src": "assets/images/menu/graffiti2.png"},
+        {"id": "wall", "src": "assets/images/menu/wall.png"},
+        {"id": "pattern1", "src": "assets/images/menu/pattern1.png"},
+        {"id": "pattern2", "src": "assets/images/menu/pattern2.png"},
+        {"id": "pattern3", "src": "assets/images/menu/pattern3.png"},
+        {"id": "boombox", "src": "assets/images/menu/boombox.png"},
+        {"id": "school-of-hiphop", "src": "assets/images/menu/school-of-hiphop.png"},
+        {"id": "scroll", "src": "assets/images/menu/scroll.png"},
+        {"id": "start", "src": "assets/images/menu/start.png"},
+        {"id": "cassette1", "src": "assets/images/menu/cassette1.png"},
+        {"id": "cassette2", "src": "assets/images/menu/cassette2.png"},
+        {"id": "cassette3", "src": "assets/images/menu/cassette3.png"},
+        {"id": "cassette4", "src": "assets/images/menu/cassette4.png"},
+        {"id": "cassette5", "src": "assets/images/menu/cassette5.png"},
+        {"id": "phones", "src": "assets/images/menu/phones.png"},
+        {"id": "spraycan1", "src": "assets/images/menu/spraycan1.png"},
+        {"id": "spraycan2", "src": "assets/images/menu/spraycan2.png"},
+        {"id": "spraycan3", "src": "assets/images/menu/spraycan3.png"},
+        {"id": "splatter1", "src": "assets/images/menu/splatter1.png"},
+        {"id": "splatter2", "src": "assets/images/menu/splatter2.png"},
+        {"id": "lace1", "src": "assets/images/menu/lace1.png"},
+        {"id": "lace2", "src": "assets/images/menu/lace2.png"},
+        {"id": "lace3", "src": "assets/images/menu/lace3.png"},
+        {"id": "lace4", "src": "assets/images/menu/lace4.png"},
+        {"id": "lace5", "src": "assets/images/menu/lace5.png"},
+        {"id": "drain", "src": "assets/images/menu/drain.png"},
+        {"id": "funky", "src": "assets/images/menu/funky.png"},
+        {"id": "skateboard", "src": "assets/images/menu/skateboard.png"},
+        {"id": "shades", "src": "assets/images/menu/shades.png"},
+        {"id": "mixer", "src": "assets/images/menu/mixer.png"},
+        {"id": "tv", "src": "assets/images/menu/tv.png"},
+        {"id": "mod-bg-1", "src": "assets/images/menu/mod-bg-1.png"},
+        {"id": "mod-bg-2", "src": "assets/images/menu/mod-bg-2.png"},
+        {"id": "mod-bg-3", "src": "assets/images/menu/mod-bg-3.png"},
+        {"id": "mod-bg-4", "src": "assets/images/menu/mod-bg-4.png"},
+        {"id": "mod-bg-5", "src": "assets/images/menu/mod-bg-5.png"},
+        {"id": "mod-bg-6", "src": "assets/images/menu/mod-bg-6.png"},
+        {"id": "mod-bg-7", "src": "assets/images/menu/mod-bg-7.png"}
 
     ],
-
     "colors": {"backgroundColor": "#854c9e"},
 
     "elements": [
+        {
+            "id": "banner-1",
+            "class": "menu-banner",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-441px",
+                "top": "866px"
+            }
+        },
+        {
+            "id": "banner-2",
+            "class": "menu-banner",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "20px",
+                "top": "1736px"
+            }
+        },
+        {
+            "id": "banner-3",
+            "class": "menu-banner",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-725px",
+                "top": "2405px"
+            }
+        },
+        {
+            "id": "banner-4",
+            "class": "menu-banner",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-444px",
+                "top": "3165px"
+            }
+        },
+        {
+            "id": "banner-5",
+            "class": "menu-banner",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-100px",
+                "top": "3846px"
+            }
+        },
+        {
+            "id": "banner-6",
+            "class": "menu-banner",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-744px",
+                "top": "4323px"
+            }
+        },
+        {
+            "id": "banner-7",
+            "class": "menu-banner",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "78px",
+                "top": "5317px"
+            }
+        },
+        {
+            "id": "mod-1",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-315px",
+                "top": "1061px",
+                "rotation": "-2deg"
+            }
+        },
+        {
+            "id": "mod-2",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "175px",
+                "top": "1937px",
+                "rotation": "3deg"
+            }
+        },
+        {
+            "id": "mod-3",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-640px",
+                "top": "2582px",
+                "rotation": "-8deg"
+            }
+        },
+        {
+            "id": "mod-4",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-410px",
+                "top": "3365px",
+                "rotation": "3deg"
+            }
+        },
+        {
+            "id": "mod-5",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "50px",
+                "top": "4046px",
+                "rotation": "-3deg"
+            }
+        },
+        {
+            "id": "mod-6",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-672px",
+                "top": "4540px",
+                "rotation": "-4deg"
+            }
+        },
+        {
+            "id": "mod-7",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "115px",
+                "top": "5514px",
+                "rotation": "5deg"
+            }
+        },
+        {
+            "id": "graffiti1",
+            "class": "horizontal-center",
+            "el": "<img src='assets/images/menu/graffiti1.png' />",
+            "props": {
+                "top": "0px"
+            }
+        },
+        {
+            "id": "graffiti2",
+            "el": "<img src='assets/images/menu/graffiti2.png' />",
+            "props": {
+                "top": "3800px",
+                "right": "50%"
+            }
+        },
+        {
+            "id": "wall",
+            "el": "<img src='assets/images/menu/wall.png' />",
+            "props": {
+                "top": "3635",
+                "left": "50%",
+                "marginLeft": "-275px"
+            }
+        },
+        {
+            "id": "pattern1",
+            "el": "<img src='assets/images/menu/pattern1.png' />",
+            "props": {
+                "top": "1250px",
+                "right": "50%"
+            }
+        },
+        {
+            "id": "pattern2",
+            "el": "<img src='assets/images/menu/pattern2.png' />",
+            "props": {
+                "top": "2843px",
+                "left": "50%"
+            }
+        },
+        {
+            "id": "pattern3",
+            "el": "<img src='assets/images/menu/pattern3.png' />",
+            "props": {
+                "bottom": "0px",
+                "left": "0px"
+            }
+        },
+        {
+            "id": "boombox",
+            "class": "horizontal-center",
+            "el": "<img src='assets/images/menu/boombox.png' />",
+            "props": {
+                "top": "175px"
+            }
+        },
+        {
+            "id": "school-of-hiphop.png",
+            "el": "<img src='assets/images/menu/school-of-hiphop.png' />",
+            "props": {
+                "top": "66px",
+                "left": "50%",
+                "marginLeft": "-275px"
+            }
+        },
+        {
+            "id": "scroll.png",
+            "el": "<img src='assets/images/menu/scroll.png' />",
+            "props": {
+                "top": "607px",
+                "left": "50%",
+                "marginLeft": "-83px"
+            }
+        },
+        {
+            "id": "start.png",
+            "el": "<img src='assets/images/menu/start.png' />",
+            "props": {
+                "top": "936px",
+                "left": "50%",
+                "marginLeft": "175px"
+            }
+        },
+        {
+            "id": "cassette3.png",
+            "el": "<img src='assets/images/menu/cassette3.png' />",
+            "props": {
+                "top": "760px",
+                "right": "50%",
+                "marginRight": "300px"
+            }
+        },
+        {
+            "id": "cassette4.png",
+            "el": "<img src='assets/images/menu/cassette4.png' />",
+            "props": {
+                "top": "970px",
+                "right": "50%",
+                "marginRight": "414px"
+            }
+        },
+        {
+            "id": "cassette5.png",
+            "el": "<img src='assets/images/menu/cassette5.png' />",
+            "props": {
+                "top": "1192px",
+                "right": "50%",
+                "marginRight": "390px"
+            }
+        },
+        {
+            "id": "cassette1.png",
+            "el": "<img src='assets/images/menu/cassette1.png' />",
+            "props": {
+                "top": "735px",
+                "left": "50%",
+                "marginLeft": "350px"
+            }
+        },
+        {
+            "id": "cassette2.png",
+            "el": "<img src='assets/images/menu/cassette2.png' />",
+            "props": {
+                "top": "881px",
+                "left": "50%",
+                "marginLeft": "370px"
+            }
+        },
+        {
+            "id": "phones.png",
+            "el": "<img src='assets/images/menu/phones.png' />",
+            "props": {
+                "top": "1271px",
+                "left": "50%",
+                "marginLeft": "75px"
+            }
+        },
+        {
+            "id": "splatter1.png",
+            "el": "<img src='assets/images/menu/splatter1.png' />",
+            "props": {
+                "top": "1831px",
+                "right": "50%",
+                "marginRight": "186px"
+            }
+        },
+        {
+            "id": "splatter2.png",
+            "el": "<img src='assets/images/menu/splatter2.png' />",
+            "props": {
+                "top": "2083px",
+                "right": "50%",
+                "marginRight": "-55px"
+            }
+        },
+        {
+            "id": "spraycan1.png",
+            "el": "<img src='assets/images/menu/spraycan1.png' />",
+            "props": {
+                "top": "1562px",
+                "right": "50%",
+                "marginRight": "355px"
+            }
+        },
+        {
+            "id": "spraycan2.png",
+            "el": "<img src='assets/images/menu/spraycan2.png' />",
+            "props": {
+                "top": "1825px",
+                "right": "50%",
+                "marginRight": "500px"
+            }
+        },
+        {
+            "id": "spraycan3.png",
+            "el": "<img src='assets/images/menu/spraycan3.png' />",
+            "props": {
+                "top": "2091px",
+                "right": "50%",
+                "marginRight": "265px"
+            }
+        },
+        {
+            "id": "lace1.png",
+            "el": "<img src='assets/images/menu/lace1.png' />",
+            "props": {
+                "top": "2461px",
+                "right": "0%"
+            }
+        },
+        {
+            "id": "lace2.png",
+            "el": "<img src='assets/images/menu/lace2.png' />",
+            "props": {
+                "top": "2529px",
+                "right": "-50px"
+            }
+        },
+        {
+            "id": "lace3.png",
+            "el": "<img src='assets/images/menu/lace3.png' />",
+            "props": {
+                "top": "2606px",
+                "right": "-50px"
+            }
+        },
+        {
+            "id": "lace4.png",
+            "el": "<img src='assets/images/menu/lace4.png' />",
+            "props": {
+                "top": "2676px",
+                "right": "-50px"
+            }
+        },
+        {
+            "id": "lace5.png",
+            "el": "<img src='assets/images/menu/lace5.png' />",
+            "props": {
+                "top": "2742px",
+                "right": "-50px"
+            }
+        },
+        {
+            "id": "drain.png",
+            "el": "<img src='assets/images/menu/drain.png' />",
+            "props": {
+                "top": "2841px",
+                "right": "50%",
+                "marginRight": "25px"
+            }
+        },
+        {
+            "id": "funky.png",
+            "el": "<img src='assets/images/menu/funky.png' />",
+            "props": {
+                "top": "3079px",
+                "right": "75px"
+            }
+        },
+        {
+            "id": "skateboard.png",
+            "el": "<img src='assets/images/menu/skateboard.png' />",
+            "props": {
+                "top": "3321px",
+                "right": "50%",
+                "marginRight": "325px"
+            }
+        },
+        {
+            "id": "shades.png",
+            "el": "<img src='assets/images/menu/shades.png' />",
+            "props": {
+                "top": "4327px",
+                "left": "50%",
+                "marginLeft": "125px"
+            }
+        },
+        {
+            "id": "mixer.png",
+            "el": "<img src='assets/images/menu/mixer.png' />",
+            "props": {
+                "top": "4661px",
+                "left": "50%",
+                "marginLeft": "68px"
+            }
+        },
+        {
+            "id": "tv.png",
+            "el": "<div><img src='assets/images/menu/tv.png' /><div id='tv-screen'></div>' /></div>",
+            "props": {
+                "top": "5366px",
+                "right": "50%",
+                "marginRight": "100px"
+            }
+        }
+
+
+    ],
+
+    "elements___": [
         {
             "id": "school-of-rock",
             "class": "horizontal-center",
@@ -421,7 +886,7 @@
 
     ],
 
-    "scenes": [
+    "scenes__": [
 
         {
             "id": "intro",
