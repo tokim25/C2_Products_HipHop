@@ -8,7 +8,8 @@
         {"id": "loop_103", "src": "assets/sounds/loops/pyramiddeluxe.mp3"},
         {"id": "loop_104", "src": "assets/sounds/loops/sneakerheadz.mp3"},
         {"id": "loop_105", "src": "assets/sounds/loops/noequal.mp3"},
-        {"id": "loop_106", "src": "assets/sounds/loops/chilledout.mp3"}
+        {"id": "loop_106", "src": "assets/sounds/loops/chilledout.mp3"},
+        {"id": "loop_conclusion", "src": "assets/sounds/loops/morebank.mp3"}
     ],
     "modulename": "preloads"
 }

@@ -69,6 +69,12 @@ article, aside, details, figcaption, figure, footer, header, hgroup, main, menu,
   font-weight: normal;
   font-style: normal; }
 @font-face {
+  font-family: 'avenir-black';
+  src: url("../assets/fonts/avenirltstd-black-webfont.eot");
+  src: url("../assets/fonts/avenirltstd-black-webfont.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/avenirltstd-black-webfont.woff") format("woff"), url("../assets/fonts/avenirltstd-black-webfont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal; }
+@font-face {
   font-family: 'bebas_neuebold';
   src: url("../assets/fonts/bebasneue_bold-webfont.eot");
   src: url("../assets/fonts/bebasneue_bold-webfont.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/bebasneue_bold-webfont.woff2") format("woff2"), url("../assets/fonts/bebasneue_bold-webfont.woff") format("woff"), url("../assets/fonts/bebasneue_bold-webfont.ttf") format("truetype"), url("../assets/fonts/bebasneue_bold-webfont.svg#bebas_neuebold") format("svg");
@@ -727,6 +733,9 @@ body {
   max-width: 1500px;
   height: 5838px; }
 
+.menu-element {
+  position: absolute; }
+
 .menu-scroll-container {
   position: absolute;
   left: 50%;
@@ -746,20 +755,33 @@ body {
   transform: translateX(-50%);
   top: 0px; }
 
-.menu-banner {
-  background: url(../assets/images/menu/banner-bg-blue.png);
-  width: 571px;
-  height: 264px; }
+.menu-module .content {
+  position: absolute;
+  left: 50px;
+  top: 85px; }
 
 #mod-1 {
   background: url(../assets/images/menu/mod-bg-1.png);
   width: 478px;
   height: 174px; }
+  #mod-1 .content {
+    left: 50px;
+    top: 50px; }
 
 #mod-2 {
   background: url(../assets/images/menu/mod-bg-2.png);
   width: 469px;
   height: 497px; }
+  #mod-2 .content {
+    left: 30px;
+    top: 85px; }
+  #mod-2.performance {
+    background: url(../assets/images/menu/mod-bg-2-performance.png);
+    width: 474px;
+    height: 170px; }
+    #mod-2.performance .content {
+      left: 30px;
+      top: 70px; }
 
 #mod-3 {
   background: url(../assets/images/menu/mod-bg-3.png);
@@ -770,21 +792,29 @@ body {
   background: url(../assets/images/menu/mod-bg-4.png);
   width: 603px;
   height: 257px; }
+  #mod-4 .content {
+    left: 100px;
+    top: 50px; }
 
 #mod-5 {
   background: url(../assets/images/menu/mod-bg-5.png);
   width: 589px;
   height: 263px; }
+  #mod-5 .content {
+    top: 100px;
+    left: 40px; }
 
 #mod-6 {
   background: url(../assets/images/menu/mod-bg-6.png);
-  width: 439px;
-  height: 459px; }
+  width: 475px;
+  height: 425px; }
 
 #mod-7 {
   background: url(../assets/images/menu/mod-bg-7.png);
   width: 474px;
   height: 170px; }
+  #mod-7 .content {
+    top: 70px; }
 
 #menu-dev-container0 {
   position: absolute;
@@ -896,140 +926,27 @@ body {
   stroke: #fff;
   stroke-miterlimit: 10; }
 
-.menu-setlist {
-  min-width: 350px;
-  min-height: 200px; }
-
-.setlist-box#setlist-101 {
-  background: url(../assets/images/menu/setlist/101-bg.png) no-repeat;
-  width: 387px;
-  height: 205px; }
-  .setlist-box#setlist-101 .content {
-    left: 45px;
-    top: 30px; }
-.setlist-box#setlist-102 {
-  background: url(../assets/images/menu/setlist/102-bg.png) no-repeat;
-  width: 387px;
-  height: 214px; }
-  .setlist-box#setlist-102 .content {
-    left: 15px;
-    top: 30px; }
-.setlist-box#setlist-103 {
-  background: url(../assets/images/menu/setlist/103-bg.png) no-repeat;
-  width: 417px;
-  height: 228px; }
-  .setlist-box#setlist-103 .content {
-    left: 45px;
-    top: 40px; }
-.setlist-box#setlist-104 {
-  background: url(../assets/images/menu/setlist/104-bg.png) no-repeat;
-  width: 375px;
-  height: 328px; }
-  .setlist-box#setlist-104 .content {
-    left: 70px;
-    top: 90px; }
-.setlist-box#setlist-105 {
-  background: url(../assets/images/menu/setlist/105-bg.png) no-repeat;
-  width: 415px;
-  height: 335px; }
-  .setlist-box#setlist-105 .content {
-    left: 25px;
-    top: 65px; }
-.setlist-box#setlist-106 {
-  background: url(../assets/images/menu/setlist/106-bg.png) no-repeat;
-  width: 415px;
-  height: 335px; }
-  .setlist-box#setlist-106 .content {
-    left: 25px;
-    top: 65px; }
-.setlist-box .content {
-  position: relative;
-  box-sizing: border-box;
-  padding-left: 40px;
-  padding-top: 20px; }
-  .setlist-box .content h2 {
-    font-family: "Rammetto One", cursive;
-    font-size: 3.2em;
-    font-weight: 400;
-    margin-bottom: 15px;
-    color: #333; }
-  .setlist-box .content p, .setlist-box .content li, .setlist-box .content ul {
-    font-size: 2em;
-    color: #333;
-    font-family: "Avenir", sans-serif;
-    font-weight: bold;
-    margin-bottom: 10px; }
-  .setlist-box .content ul {
-    margin-left: 1em; }
-
 .menu-banner {
+  background: url(../assets/images/menu/banner-bg-blue.png);
+  width: 571px;
+  height: 264px;
   pointer-events: none; }
+  .menu-banner .content {
+    position: absolute;
+    top: 120px;
+    left: 120px; }
+  .menu-banner h2 {
+    font-family: 'avenir-black';
+    color: white;
+    text-shadow: 0px 0px 3px rgba(0, 0, 0, 0.9);
+    text-transform: uppercase;
+    margin: 0px; }
 
-#cloud-guitar2 {
-  width: 714px;
-  height: 620px; }
-  #cloud-guitar2 :first-child {
-    display: block;
-    position: absolute;
-    bottom: 0px;
-    position: absolute;
-    left: 50%;
-    -webkit-transform: translateX(-50%);
-    -ms-transform: translateX(-50%);
-    transform: translateX(-50%); }
-  #cloud-guitar2 :last-child {
-    display: block;
-    position: absolute;
-    top: 0px; }
+.course-title {
+  font-size: 16px; }
 
-#cloud-guitar1 {
-  width: 600px;
-  height: 520px; }
-  #cloud-guitar1 :first-child {
-    display: block;
-    position: absolute;
-    bottom: 0px;
-    position: absolute;
-    left: 50%;
-    -webkit-transform: translateX(-50%);
-    -ms-transform: translateX(-50%);
-    transform: translateX(-50%); }
-  #cloud-guitar1 :last-child {
-    display: block;
-    position: absolute;
-    top: 0px;
-    width: 600px;
-    height: auto;
-    -moz-transform: scaleX(-1);
-    -o-transform: scaleX(-1);
-    -webkit-transform: scaleX(-1);
-    transform: scaleX(-1); }
-
-#tv {
-  background: url(../assets/images/menu/tv.png);
-  width: 505px;
-  height: 629px; }
-  #tv #tv-screen {
-    background: url(../assets/images/menu/tv-screen.png) no-repeat;
-    position: absolute;
-    width: 204px;
-    height: 148px;
-    left: 110px;
-    top: 250px; }
-
-#dial-eleven {
-  width: 424px;
-  height: 184px;
-  background: url(../assets/images/menu/dial-eleven-bg.png); }
-  #dial-eleven img {
-    display: block;
-    top: 0px;
-    position: absolute; }
-
-#snapshot {
-  background: url(../assets/images/menu/snapshot.png) no-repeat;
-  width: 170px;
-  height: 196px; }
+.module-name {
+  font-size: 27px; }
 
 .intro-container .intro-title {
   position: absolute;

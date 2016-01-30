@@ -114,7 +114,7 @@
 
         },
         {
-            "name": "3rd Party Served Products",
+            "name": "3rd Party Served",
             "id": "103",
             "modules": [
                 {
@@ -255,11 +255,26 @@
                     "points": 10
                 },
                 {
-                    "title": "Quiz: Choose Your Lyric",
+                    "title": "Quiz - Choose Your Lyric",
                     "moduleName": "CoreGame",
                     "path": "interactions/coregame/module",
                     "url": "data/interactions/106/core_game.json",
                     "badge": {"id":"badge6", "name": "The Adidas Wings"},
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
+        },
+        {
+            "name": "Graduation",
+            "id": "107",
+            "modules": [
+                {
+                    "title": "Conclusion",
+                    "moduleName": "Conclusion",
+                    "path": "app/conclusion/conclusionmodule",
+                    "url": "data/app/conclusion.json",
                     "status": 0,
                     "points": 10
                 }

@@ -45,6 +45,31 @@
 
     "elements": [
         {
+            "id": "graffiti1",
+            "class": "horizontal-center",
+            "el": "<img src='assets/images/menu/graffiti1.png' />",
+            "props": {
+                "top": "0px"
+            }
+        },
+        {
+            "id": "graffiti2",
+            "el": "<img src='assets/images/menu/graffiti2.png' />",
+            "props": {
+                "top": "3800px",
+                "right": "50%"
+            }
+        },
+        {
+            "id": "wall",
+            "el": "<img src='assets/images/menu/wall.png' />",
+            "props": {
+                "top": "3635",
+                "left": "50%",
+                "marginLeft": "-275px"
+            }
+        },
+        {
             "id": "banner-1",
             "class": "menu-banner",
             "el": "<div><div class='content'></div></div>",
@@ -112,108 +137,6 @@
                 "left": "50%",
                 "marginLeft": "78px",
                 "top": "5317px"
-            }
-        },
-        {
-            "id": "mod-1",
-            "class": "menu-module",
-            "el": "<div><div class='content'></div></div>",
-            "props": {
-                "left": "50%",
-                "marginLeft": "-315px",
-                "top": "1061px",
-                "rotation": "-2deg"
-            }
-        },
-        {
-            "id": "mod-2",
-            "class": "menu-module",
-            "el": "<div><div class='content'></div></div>",
-            "props": {
-                "left": "50%",
-                "marginLeft": "175px",
-                "top": "1937px",
-                "rotation": "3deg"
-            }
-        },
-        {
-            "id": "mod-3",
-            "class": "menu-module",
-            "el": "<div><div class='content'></div></div>",
-            "props": {
-                "left": "50%",
-                "marginLeft": "-640px",
-                "top": "2582px",
-                "rotation": "-8deg"
-            }
-        },
-        {
-            "id": "mod-4",
-            "class": "menu-module",
-            "el": "<div><div class='content'></div></div>",
-            "props": {
-                "left": "50%",
-                "marginLeft": "-410px",
-                "top": "3365px",
-                "rotation": "3deg"
-            }
-        },
-        {
-            "id": "mod-5",
-            "class": "menu-module",
-            "el": "<div><div class='content'></div></div>",
-            "props": {
-                "left": "50%",
-                "marginLeft": "50px",
-                "top": "4046px",
-                "rotation": "-3deg"
-            }
-        },
-        {
-            "id": "mod-6",
-            "class": "menu-module",
-            "el": "<div><div class='content'></div></div>",
-            "props": {
-                "left": "50%",
-                "marginLeft": "-672px",
-                "top": "4540px",
-                "rotation": "-4deg"
-            }
-        },
-        {
-            "id": "mod-7",
-            "class": "menu-module",
-            "el": "<div><div class='content'></div></div>",
-            "props": {
-                "left": "50%",
-                "marginLeft": "115px",
-                "top": "5514px",
-                "rotation": "5deg"
-            }
-        },
-        {
-            "id": "graffiti1",
-            "class": "horizontal-center",
-            "el": "<img src='assets/images/menu/graffiti1.png' />",
-            "props": {
-                "top": "0px"
-            }
-        },
-        {
-            "id": "graffiti2",
-            "el": "<img src='assets/images/menu/graffiti2.png' />",
-            "props": {
-                "top": "3800px",
-                "right": "50%"
-            }
-        },
-        {
-            "id": "wall",
-            "el": "<img src='assets/images/menu/wall.png' />",
-            "props": {
-                "top": "3635",
-                "left": "50%",
-                "marginLeft": "-275px"
             }
         },
         {
@@ -466,425 +389,88 @@
                 "right": "50%",
                 "marginRight": "100px"
             }
-        }
-
-
-    ],
-
-    "elements___": [
-        {
-            "id": "school-of-rock",
-            "class": "horizontal-center",
-            "el": "<img src='assets/images/menu/school-of-rock.png' />",
-            "props": {
-                "top": "60"
-            }
         },
         {
-            "id": "cloud1-bg",
-            "class": "",
-            "el": "<img src='assets/images/menu/cloud-bg.png' />",
-            "props": {
-                "left": "685",
-                "top": "-10"
-            }
-        },
-        {
-            "id": "cloud2-bg",
-            "class": "",
-            "el": "<img src='assets/images/menu/cloud-bg.png' />",
-            "props": {
-                "left": "-115",
-                "top": "70"
-            }
-        },
-        {
-            "id": "txt-hardcorecenter",
-            "class": "",
-            "el": "<img src='assets/images/menu/txt-hardcorecenter.png' />",
-            "props": {
-                "left": "375",
-                "top": "280"
-            }
-        },
-        {
-            "id": "txt-rrplanet",
-            "class": "",
-            "el": "<img src='assets/images/menu/txt-rrplanet.png' />",
-            "props": {
-                "left": "600",
-                "top": "410"
-            }
-        },
-        {
-            "id": "cloud1",
-            "class": "",
-            "el": "<img src='assets/images/menu/cloud-dark.png' />",
-            "props": {
-                "left": "100",
-                "top": "160"
-            }
-        },
-        {
-            "id": "cloud2",
-            "class": "",
-            "el": "<img src='assets/images/menu/cloud-dark.png' />",
-            "props": {
-                "left": "500",
-                "top": "310",
-                "scaleX": -1
-
-            }
-        },
-        {
-            "id": "cloud-guitar1",
-            "class": "",
-            "el": "<div ><img src='assets/images/menu/cloud-guitar1.png'/><img src='assets/images/menu/cloud-dark.png'/></div>",
-            "props": {
-                "left": "-70",
-                "top": "400"
-            }
-        },
-        {
-            "id": "cloud-guitar2",
-            "class": "",
-            "el": "<div ><img src='assets/images/menu/cloud-guitar2.png'/><img src='assets/images/menu/cloud-dark.png'/></div>",
-            "props": {
-                "left": "550",
-                "top": "460",
-                "scale": 0.7
-            }
-        },
-        {
-            "id": "menu-pick",
-            "el": "<img src='assets/images/menu/menu-scroll-pick.png' />",
-            "props": {
-                "top": "572",
-                "left": "45.5%"
-            }
-        },
-        {
-            "id": "line-welcome",
-            "class": "menu-line",
-            "el": "<div><svg x='0' y='0' viewBox='0 0 118 650' enable-background='new 0 0 118 650'><polyline class='menu-path' points='118 0 118 650 0 650 '/></svg></div>",
-            "props": {
-                "left": "495",
-                "top": "709",
-                "width": "118",
-                "height": "650"
-            }
-        },
-        {
-            "id": "setlist-welcome",
-            "class": "menu-setlist setlist-box",
+            "id": "mod-1",
+            "class": "menu-module",
             "el": "<div><div class='content'></div></div>",
             "props": {
-                "left": "120",
-                "top": "1255",
-                "rotation": "-5deg"
+                "left": "50%",
+                "marginLeft": "-315px",
+                "top": "1061px",
+                "rotation": "-2deg"
             }
         },
         {
-            "id": "banner-welcome",
-            "class": "menu-banner",
-            "el": "<img src='assets/images/menu/banner-welcome.png' />",
-            "props": {
-                "left": "-30",
-                "top": "1170"
-            }
-        },
-        {
-            "id": "record-stack",
-            "class": "",
-            "el": "<img src='assets/images/menu/record-stack.png' />",
-            "props": {
-                "left": "680",
-                "top": "1175"
-            }
-        },
-        {
-            "id": "line-pandora-story",
-            "class": "menu-line",
-            "el": "<div><svg x='0' y='0' viewBox='0 0 345 797' enable-background='new 0 0 345.5 797.5'><polyline class='menu-path' points='0.5 0 0.5 252.7 99.1 252.7 99.1 541.9 250.5 541.9 250.5 797 345.5 797 '/></svg></div>",
-            "props": {
-                "left": "323",
-                "top": "1460",
-                "width": "345",
-                "height": "797"
-            }
-        },
-        {
-            "id": "record-player",
-            "class": "",
-            "el": "<img src='assets/images/menu/record-player.png' />",
-            "props": {
-                "left": "-170",
-                "top": "1550"
-            }
-        },
-        {
-            "id": "record",
-            "class": "",
-            "el": "<img src='assets/images/menu/record.png' />",
-            "props": {
-                "left": "582",
-                "top": "1492"
-            }
-        },
-        {
-            "id": "record-jacket",
-            "class": "",
-            "el": "<img src='assets/images/menu/record-jacket.png' />",
-            "props": {
-                "left": "560",
-                "top": "1469",
-                "rotation": "15deg"
-            }
-        },
-        {
-            "id": "record-arm",
-            "class": "",
-            "el": "<img src='assets/images/menu/record-arm.png' />",
-            "props": {
-                "left": "100",
-                "top": "1565",
-                "dr": "40 36"
-            }
-        },
-
-        {
-            "id": "setlist-pandora-story",
-            "class": "menu-setlist setlist-box",
+            "id": "mod-2",
+            "class": "menu-module",
             "el": "<div><div class='content'></div></div>",
             "props": {
-                "left": "670",
-                "top": "2155",
-                "rotation": "5deg"
-            }
-        },
-        {
-            "id": "banner-pandora-story",
-            "class": "menu-banner",
-            "el": "<img src='assets/images/menu/banner-pandora-story.png' />",
-            "props": {
-                "left": "755",
-                "top": "2054"
-            }
-        },
-        {
-            "id": "tv",
-            "class": "",
-            "el": "<div><div id='tv-screen'></div></div>",
-            "props": {
-                "left": "63",
-                "top": "2041"
-            }
-        },
-        {
-            "id": "rock-lives",
-            "class": "",
-            "el": "<img src='assets/images/menu/rock-lives.png' />",
-            "props": {
-                "left": "915",
-                "top": "2950"
-            }
-        },
-        {
-            "id": "posters",
-            "class": "",
-            "el": "<img src='assets/images/menu/posters.png' />",
-            "props": {
-                "left": "775",
-                "top": "2450"
-            }
-        },
-
-        {
-            "id": "line-introcs",
-            "class": "menu-line",
-            "el": "<div><svg x='0' y='0' viewBox='0 0 219 724.5' xml:space='preserve' enable-background='new 0 0 219 724.5'><polyline class='menu-path' points='210 0 210 85.1 0.5 85.1 0.5 505.4 218.5 505.4 218.5 724 149.1 724 '/></svg></div>",
-            "props": {
-                "left": "645",
-                "top": "2346",
-                "width": "219",
-                "height": "724"
-            }
-        },
-        {
-            "id": "setlist-introcs",
-            "class": "menu-setlist setlist-box",
-            "el": "<div><div class='content'></div></div>",
-            "props": {
-                "left": "370",
-                "top": "2950",
-                "rotation": "-5deg"
-            }
-        },
-        {
-            "id": "gretsch",
-            "class": "",
-            "el": "<img src='assets/images/menu/gretsch.png' />",
-            "props": {
-                "left": "66",
-                "top": "2748"
-            }
-        },
-        {
-            "id": "banner-introcs",
-            "class": "menu-banner",
-            "el": "<img src='assets/images/menu/banner-introcs.png' />",
-            "props": {
-                "left": "44",
-                "top": "2876"
-            }
-        },
-        {
-            "id": "dial-eleven",
-            "class": "",
-            "el": "<div><img id='dial-eleven-face' src='assets/images/menu/dial-eleven.png' /></div>",
-            "props": {
-                "left": "627",
-                "top": "3250"
-            }
-        },
-
-        {
-            "id": "line-process",
-            "class": "menu-line",
-            "el": "<div><svg x='0' y='0' viewBox='0 0 244.5 559' enable-background='new 0 0 244.5 559'><polyline class='menu-path' points='0.5 0 0.5 486.9 188.3 486.9 188.3 558.5 244.5 558.5 '/></svg></div>",
-            "props": {
-                "left": "565",
-                "top": "3185",
-                "width": "244",
-                "height": "559"
-            }
-        },
-        {
-            "id": "setlist-process",
-            "class": "menu-setlist setlist-box",
-            "el": "<div><div class='content'></div></div>",
-            "props": {
-                "left": "812",
-                "top": "3647",
-                "rotation": "10deg"
-            }
-        },
-        {
-            "id": "banner-process",
-            "class": "menu-banner",
-            "el": "<img src='assets/images/menu/banner-process.png' />",
-            "props": {
-                "left": "728",
-                "top": "3518"
-            }
-        },
-        {
-            "id": "polaroid",
-            "class": "",
-            "el": "<img src='assets/images/menu/polaroid.png' />",
-            "props": {
-                "left": "344",
-                "top": "3744"
-            }
-        },
-        {
-            "id": "snapshot",
-            "class": "",
-            "el": "<div></div>",
-            "props": {
-                "left": "520",
-                "top": "3992"
-            }
-        },
-        {
-            "id": "txt-shakeit",
-            "class": "",
-            "el": "<img src='assets/images/menu/txt-shakeit.png' />",
-            "props": {
-                "left": "722",
-                "top": "3984"
-            }
-        },
-        {
-            "id": "vest",
-            "class": "",
-            "el": "<img src='assets/images/menu/vest.png' />",
-            "props": {
-                "left": "-250",
-                "top": "3400"
-            }
-        },
-
-        {
-            "id": "line-workflow",
-            "class": "menu-line",
-            "el": "<div><svg x='0' y='0' viewBox='0 0 576 740' enable-background='new 0 0 576.2 740.5'><polyline class='menu-path' points='483.8 0 483.8 68.9 575.7 68.9 575.7 417.6 177 417.6 177 740 0 740 '/></svg></div>",
-            "props": {
-                "left": "500",
-                "top": "3990",
-                "width": "576",
-                "height": "740"
-            }
-        },
-        {
-            "id": "setlist-workflow",
-            "class": "menu-setlist setlist-box",
-            "el": "<div><div class='content'></div></div>",
-            "props": {
-                "left": "105",
-                "top": "4600",
+                "left": "50%",
+                "marginLeft": "175px",
+                "top": "1937px",
                 "rotation": "3deg"
             }
         },
         {
-            "id": "banner-workflow",
-            "class": "menu-banner",
-            "el": "<img src='assets/images/menu/banner-workflow.png' />",
+            "id": "mod-3",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
             "props": {
-                "left": "-40",
-                "top": "4500"
+                "left": "50%",
+                "marginLeft": "-640px",
+                "top": "2582px",
+                "rotation": "-8deg"
             }
         },
         {
-            "id": "bus",
-            "class": "",
-            "el": "<img src='assets/images/menu/bus.png' />",
+            "id": "mod-4",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
             "props": {
-                "left": "100",
-                "top": "5180"
+                "left": "50%",
+                "marginLeft": "-410px",
+                "top": "3365px",
+                "rotation": "3deg"
             }
         },
         {
-            "id": "guitar-amp",
-            "class": "",
-            "el": "<img src='assets/images/menu/guitar-amp.png' />",
+            "id": "mod-5",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
             "props": {
-                "left": "-132",
-                "top": "4518",
-                "pointerEvents": "none"
+                "left": "50%",
+                "marginLeft": "50px",
+                "top": "4046px",
+                "rotation": "-3deg"
             }
         },
         {
-            "id": "pinwheel",
-            "class": "",
-            "el": "<img src='assets/images/menu/pinwheel.png' />",
+            "id": "mod-6",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
             "props": {
-                "left": "920",
-                "top": "4700"
+                "left": "50%",
+                "marginLeft": "-672px",
+                "top": "4540px",
+                "rotation": "-4deg"
             }
         },
         {
-            "id": "pedals",
-            "class": "",
-            "el": "<img src='assets/images/menu/pedals.png' />",
+            "id": "mod-7",
+            "class": "menu-module",
+            "el": "<div><div class='content'></div></div>",
             "props": {
-                "left": "750",
-                "top": "4550"
+                "left": "50%",
+                "marginLeft": "115px",
+                "top": "5514px",
+                "rotation": "5deg"
             }
         }
 
 
     ],
+
 
     "scenes__": [
 
