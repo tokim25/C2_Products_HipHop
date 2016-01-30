@@ -32,7 +32,7 @@
                     "title": "Quiz - Product Recommendations",
                     "moduleName": "IntroQuiz",
                     "path": "interactions/quiz_intro/module",
-                    "url": "data/interactions/102/qz_intro.json",
+                    "url": "data/interactions/102/qz_intro_PM.json",
                     "status": 0,
                     "points": 10
                 }
