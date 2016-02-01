@@ -1169,10 +1169,10 @@
                 },
                 {
                     "el": "tv",
+                    "classToggle": "active",
                     "scene": {
                         "offset": -100,
-                        "triggerElement": "#banner-7",
-                        "classToggle": "active"
+                        "triggerElement": "#banner-7"
                     },
                     "tween": {
                         "type": "from",
