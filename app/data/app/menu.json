@@ -1171,7 +1171,8 @@
                     "el": "tv",
                     "scene": {
                         "offset": -100,
-                        "triggerElement": "#banner-7"
+                        "triggerElement": "#banner-7",
+                        "classToggle": "active"
                     },
                     "tween": {
                         "type": "from",
@@ -1179,24 +1180,6 @@
 
                         "props": {
                             "right": "100%"
-                        }
-                    }
-                },
-                {
-                    "el": "tv-screen",
-                    "scene": {
-                        "offset": -50,
-                        "triggerElement": "#banner-7",
-                        "duration": 300
-                    },
-                    "tween": {
-                        "type": "to",
-                        "duration": 0.7,
-                        "increments": 3,
-                        "props": {
-                            "backgroundPosition": "0px -1275px",
-                            "ease": "SteppedEase",
-                            "repeat": -1
                         }
                     }
                 }

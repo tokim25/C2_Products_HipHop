@@ -258,6 +258,8 @@
   font-size: 27px;
 }
 
+
+
 #tv {
   width: 646px;
   height: 425px;
@@ -268,7 +270,15 @@
     position: absolute;
     top: 0px;
     left: 0px;
+
   }
+  &.active #tv-screen {
+    animation: tvplay .6s steps(4) infinite;
+  }
+}
+
+@keyframes tvplay {
+  100% { background-position:0px -1700px; }
 }
 
 

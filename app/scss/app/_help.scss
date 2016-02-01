@@ -8,7 +8,7 @@
 
   & .role-selection-popup {
     @include center-align;
-    width: 600px;
+    width: 625px;
     background: rgba(255,255,255,0.8);
     @include border-radius(12px);
 
@@ -61,13 +61,18 @@
 
   & .help-popup {
     @include center-align;
-    width: 600px;
+    width: 625px;
     background: rgba(255,255,255,0.8);
     @include border-radius(12px);
 
+    & .popup-body {
+      max-height: 450px;
+      overflow-y: auto;
+      padding-right: 25px;
+    }
 
     & .content {
-      padding: 20px;
+      padding: 20px 10px 20px 20px;
       & p, li {
         color: black;
         font-size: 1.8em;

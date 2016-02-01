@@ -958,7 +958,12 @@ body {
     position: absolute;
     top: 0px;
     left: 0px; }
+  #tv.active #tv-screen {
+    animation: tvplay 0.6s steps(4) infinite; }
 
+@keyframes tvplay {
+  100% {
+    background-position: 0px -1700px; } }
 .intro-container .intro-title {
   position: absolute;
   left: 50%;
@@ -1307,7 +1312,7 @@ body {
     -webkit-transform: translate(-50%, -50%);
     transform: translate(-50%, -50%);
     position: absolute;
-    width: 600px;
+    width: 625px;
     background: rgba(255, 255, 255, 0.8);
     -moz-border-radius: 12px;
     -webkit-border-radius: 12px;
@@ -1384,13 +1389,17 @@ body {
     -webkit-transform: translate(-50%, -50%);
     transform: translate(-50%, -50%);
     position: absolute;
-    width: 600px;
+    width: 625px;
     background: rgba(255, 255, 255, 0.8);
     -moz-border-radius: 12px;
     -webkit-border-radius: 12px;
     border-radius: 12px; }
+    .nav-info-container .help-popup .popup-body {
+      max-height: 450px;
+      overflow-y: auto;
+      padding-right: 25px; }
     .nav-info-container .help-popup .content {
-      padding: 20px; }
+      padding: 20px 10px 20px 20px; }
       .nav-info-container .help-popup .content p, .nav-info-container .help-popup .content li {
         color: black;
         font-size: 1.8em; }

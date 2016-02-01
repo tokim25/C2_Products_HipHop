@@ -33,6 +33,16 @@
         },
 
         {
+            "id": "txt-intro-maximize-browser",
+            "class": "intro-text",
+            "el": "<h2>For the best experience, maximize your browser window!</h2>",
+            "props": {
+                "top": "200px"
+            }
+        },
+
+
+        {
             "id": "img-intro-banner",
             "class": "",
             "el": "<div><img src='assets/images/intro/intro-banner.png'/></div>",
@@ -343,13 +353,96 @@
 
     ],
     "leave": [
+        
         {
-            "id": "img-intro-banner",
-            "type": "to",
-            "duration": 0.5,
-            "startTime": 0.3,
+            "type": "group",
+            "startTime": "+=0.5",
+            "tweens": [
+                {
+                    "id": "img-intro-banner",
+                    "type": "to",
+                    "duration": 1.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "txt-intro-welcome",
+                    "type": "to",
+                    "duration": 1.5,
+                    "props": {
+                        "autoAlpha": 0
+                    }
+                },
+                {
+                    "id": "txt-intro-subhead",
+                    "type": "to",
+                    "duration": 1.5,
+                    "props": {
+                        "autoAlpha": 0
+                    }
+                },
+                {
+                    "id": "img-intro-record-bg",
+                    "type": "to",
+                    "duration": 1.5,
+                    "props": {
+                        "autoAlpha": 0
+                    }
+                },
+                {
+                    "id": "img-intro-record",
+                    "type": "to",
+                    "duration": 1.5,
+                    "props": {
+                        "autoAlpha": 0
+                    }
+                },
+                {
+                    "id": "img-intro-record-arm",
+                    "type": "to",
+                    "duration": 1.5,
+                    "props": {
+                        "autoAlpha": 0
+                    }
+                },
+                {
+                    "id": "intro-rolechooser-container",
+                    "type": "to",
+                    "duration": 0.5,
+                    "props": {
+                        "autoAlpha": 0
+                    }
+                },
+                {
+                    "id": "intro-continue-button",
+                    "type": "to",
+                    "duration": 0.5,
+                    "props": {
+                        "autoAlpha": 0
+                    }
+                }
+
+            ]
+        },
+        {
+            "id": "txt-intro-maximize-browser",
+            "type": "from",
+            "duration": 1.5,
             "props": {
-                "autoAlpha": 0.0
+                "autoAlpha": 0,
+                "marginTop": "100px",
+                "scale": 0.7
+            }
+        },
+        {
+            "id": "txt-intro-maximize-browser",
+            "type": "to",
+            "startTime": "+=4",
+            "duration": 0.5,
+            "props": {
+                "autoAlpha": 0
             }
         }
     ]
