@@ -32,6 +32,7 @@
         {"id": "shades", "src": "assets/images/menu/shades.png"},
         {"id": "mixer", "src": "assets/images/menu/mixer.png"},
         {"id": "tv", "src": "assets/images/menu/tv.png"},
+        {"id": "tv-screen", "src": "assets/images/menu/tv-screen.png"},
         {"id": "mod-bg-1", "src": "assets/images/menu/mod-bg-1.png"},
         {"id": "mod-bg-2", "src": "assets/images/menu/mod-bg-2.png"},
         {"id": "mod-bg-3", "src": "assets/images/menu/mod-bg-3.png"},
@@ -45,6 +46,90 @@
 
     "elements": [
         {
+            "id": "line-101",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 148 413.5'><polyline class='menu-path' points='0.5 0 0.5 131 145.2 131 145.2 413 127.1 413 '/></svg></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "20px",
+                "top": "735",
+                "width": "148",
+                "height": "413"
+            }
+        },
+        {
+            "id": "line-102",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 224.2 954.1'><polyline class='menu-path' points='0.5 0 0.5 146.4 82.3 146.4 82.3 468.4 22.5 468.4 22.5 800 221.2 800 '/></svg></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-63px",
+                "top": "1232",
+                "width": "224",
+                "height": "954"
+            }
+        },
+        {
+            "id": "line-103",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 478 507'><polyline class='menu-path' points='475 0 475 315 181 315 181 505 0 505 '/></svg></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-78px",
+                "top": "2134",
+                "width": "478",
+                "height": "507"
+            }
+        },
+        {
+            "id": "line-104",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 541.5 749.5'><polyline class='menu-path' points='0.5 0 0.5 30 365 30 365 263 454.2 263 454.2 597 537 597 537 749 513 749'/></svg></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-325px",
+                "top": "2776",
+                "width": "541",
+                "height": "749"
+            }
+        },
+        {
+            "id": "line-105",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 315 545'><polyline class='menu-path' points='160 0 160 213 75 213 75 545 315 545'/></svg></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-275px",
+                "top": "3633",
+                "width": "315",
+                "height": "545"
+            }
+        },
+        {
+            "id": "line-106",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 581 414.5'><polyline class='menu-path' points='580.5 0 580.5 29.6 331.4 29.6 331.4 414 0 414 '/></svg></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-207px",
+                "top": "4305",
+                "width": "581",
+                "height": "414"
+            }
+        },
+        {
+            "id": "line-107",
+            "class": "menu-line",
+            "el": "<div><svg viewBox='0 0 516 576'><polyline class='menu-path' points='0 0 0 251 415 251 415 576 516 576 '/></svg></div>",
+            "props": {
+                "left": "50%",
+                "marginLeft": "-421px",
+                "top": "4985",
+                "width": "516",
+                "height": "576"
+            }
+        },
+        {
             "id": "graffiti1",
             "class": "horizontal-center",
             "el": "<img src='assets/images/menu/graffiti1.png' />",
@@ -56,8 +141,8 @@
             "id": "graffiti2",
             "el": "<img src='assets/images/menu/graffiti2.png' />",
             "props": {
-                "top": "3800px",
-                "right": "50%"
+                "top": "3870px",
+                "right": "55%"
             }
         },
         {
@@ -65,7 +150,7 @@
             "el": "<img src='assets/images/menu/wall.png' />",
             "props": {
                 "top": "3635",
-                "left": "50%",
+                "left": "55%",
                 "marginLeft": "-275px"
             }
         },
@@ -106,7 +191,7 @@
             "props": {
                 "left": "50%",
                 "marginLeft": "-444px",
-                "top": "3165px"
+                "top": "3195px"
             }
         },
         {
@@ -172,7 +257,7 @@
             }
         },
         {
-            "id": "school-of-hiphop.png",
+            "id": "school-of-hiphop",
             "el": "<img src='assets/images/menu/school-of-hiphop.png' />",
             "props": {
                 "top": "66px",
@@ -181,7 +266,7 @@
             }
         },
         {
-            "id": "scroll.png",
+            "id": "scroll",
             "el": "<img src='assets/images/menu/scroll.png' />",
             "props": {
                 "top": "607px",
@@ -190,7 +275,7 @@
             }
         },
         {
-            "id": "start.png",
+            "id": "start",
             "el": "<img src='assets/images/menu/start.png' />",
             "props": {
                 "top": "936px",
@@ -199,7 +284,7 @@
             }
         },
         {
-            "id": "cassette3.png",
+            "id": "cassette3",
             "el": "<img src='assets/images/menu/cassette3.png' />",
             "props": {
                 "top": "760px",
@@ -208,7 +293,7 @@
             }
         },
         {
-            "id": "cassette4.png",
+            "id": "cassette4",
             "el": "<img src='assets/images/menu/cassette4.png' />",
             "props": {
                 "top": "970px",
@@ -217,7 +302,7 @@
             }
         },
         {
-            "id": "cassette5.png",
+            "id": "cassette5",
             "el": "<img src='assets/images/menu/cassette5.png' />",
             "props": {
                 "top": "1192px",
@@ -226,7 +311,7 @@
             }
         },
         {
-            "id": "cassette1.png",
+            "id": "cassette1",
             "el": "<img src='assets/images/menu/cassette1.png' />",
             "props": {
                 "top": "735px",
@@ -235,7 +320,7 @@
             }
         },
         {
-            "id": "cassette2.png",
+            "id": "cassette2",
             "el": "<img src='assets/images/menu/cassette2.png' />",
             "props": {
                 "top": "881px",
@@ -244,7 +329,7 @@
             }
         },
         {
-            "id": "phones.png",
+            "id": "phones",
             "el": "<img src='assets/images/menu/phones.png' />",
             "props": {
                 "top": "1271px",
@@ -253,7 +338,7 @@
             }
         },
         {
-            "id": "splatter1.png",
+            "id": "splatter1",
             "el": "<img src='assets/images/menu/splatter1.png' />",
             "props": {
                 "top": "1831px",
@@ -262,7 +347,7 @@
             }
         },
         {
-            "id": "splatter2.png",
+            "id": "splatter2",
             "el": "<img src='assets/images/menu/splatter2.png' />",
             "props": {
                 "top": "2083px",
@@ -271,7 +356,7 @@
             }
         },
         {
-            "id": "spraycan1.png",
+            "id": "spraycan1",
             "el": "<img src='assets/images/menu/spraycan1.png' />",
             "props": {
                 "top": "1562px",
@@ -280,7 +365,7 @@
             }
         },
         {
-            "id": "spraycan2.png",
+            "id": "spraycan2",
             "el": "<img src='assets/images/menu/spraycan2.png' />",
             "props": {
                 "top": "1825px",
@@ -289,7 +374,7 @@
             }
         },
         {
-            "id": "spraycan3.png",
+            "id": "spraycan3",
             "el": "<img src='assets/images/menu/spraycan3.png' />",
             "props": {
                 "top": "2091px",
@@ -298,47 +383,47 @@
             }
         },
         {
-            "id": "lace1.png",
+            "id": "lace1",
             "el": "<img src='assets/images/menu/lace1.png' />",
             "props": {
-                "top": "2461px",
+                "top": "2491px",
                 "right": "0%"
             }
         },
         {
-            "id": "lace2.png",
+            "id": "lace2",
             "el": "<img src='assets/images/menu/lace2.png' />",
             "props": {
-                "top": "2529px",
+                "top": "2559px",
                 "right": "-50px"
             }
         },
         {
-            "id": "lace3.png",
+            "id": "lace3",
             "el": "<img src='assets/images/menu/lace3.png' />",
             "props": {
-                "top": "2606px",
+                "top": "2636px",
                 "right": "-50px"
             }
         },
         {
-            "id": "lace4.png",
+            "id": "lace4",
             "el": "<img src='assets/images/menu/lace4.png' />",
             "props": {
-                "top": "2676px",
+                "top": "2706px",
                 "right": "-50px"
             }
         },
         {
-            "id": "lace5.png",
+            "id": "lace5",
             "el": "<img src='assets/images/menu/lace5.png' />",
             "props": {
-                "top": "2742px",
+                "top": "2772px",
                 "right": "-50px"
             }
         },
         {
-            "id": "drain.png",
+            "id": "drain",
             "el": "<img src='assets/images/menu/drain.png' />",
             "props": {
                 "top": "2841px",
@@ -347,15 +432,15 @@
             }
         },
         {
-            "id": "funky.png",
+            "id": "funky",
             "el": "<img src='assets/images/menu/funky.png' />",
             "props": {
-                "top": "3079px",
+                "top": "3055px",
                 "right": "75px"
             }
         },
         {
-            "id": "skateboard.png",
+            "id": "skateboard",
             "el": "<img src='assets/images/menu/skateboard.png' />",
             "props": {
                 "top": "3321px",
@@ -364,7 +449,7 @@
             }
         },
         {
-            "id": "shades.png",
+            "id": "shades",
             "el": "<img src='assets/images/menu/shades.png' />",
             "props": {
                 "top": "4327px",
@@ -373,7 +458,7 @@
             }
         },
         {
-            "id": "mixer.png",
+            "id": "mixer",
             "el": "<img src='assets/images/menu/mixer.png' />",
             "props": {
                 "top": "4661px",
@@ -382,10 +467,10 @@
             }
         },
         {
-            "id": "tv.png",
+            "id": "tv",
             "el": "<div><img src='assets/images/menu/tv.png' /><div id='tv-screen'></div>' /></div>",
             "props": {
-                "top": "5366px",
+                "top": "5300px",
                 "right": "50%",
                 "marginRight": "100px"
             }
@@ -420,7 +505,7 @@
                 "left": "50%",
                 "marginLeft": "-640px",
                 "top": "2582px",
-                "rotation": "-8deg"
+                "rotation": "-5deg"
             }
         },
         {
@@ -430,7 +515,7 @@
             "props": {
                 "left": "50%",
                 "marginLeft": "-410px",
-                "top": "3365px",
+                "top": "3395px",
                 "rotation": "3deg"
             }
         },
@@ -472,107 +557,34 @@
     ],
 
 
-    "scenes__": [
+    "scenes": [
 
         {
-            "id": "intro",
+            "id": "101",
             "animations": [
 
                 {
-                    "el": "#menu-pick",
+                    "el": "mod-1",
                     "scene": {
-                        "triggerHook": "onLeave",
-                        "offset": "-600",
-                        "duration": 800
-                    },
-                    "tween": {
-                        "type": "to",
-                        "duration": 0.4,
-                        "props": {
-                            "top": "-=10px",
-                            "repeat": -1,
-                            "yoyo": true,
-                            "ease": "Power1.easeInOut"
-                        }
-                    }
-                },
-                {
-                    "el": "#cloud1",
-                    "scene": {
-                        "triggerHook": "onLeave",
-                        "offset": "-125",
-                        "duration": "90"
-                    },
-                    "tween": {
-                        "type": "to",
-                        "props": {
-                            "left": "-=400px",
-                            "ease": "Circ.easeIn"
-                        }
-                    }
-                },
-                {
-                    "el": "#cloud2",
-                    "scene": {
-                        "triggerHook": "onLeave",
-                        "offset": "-300",
-                        "duration": "100"
-                    },
-                    "tween": {
-                        "type": "to",
-                        "props": {
-                            "left": "+=300px",
-                            "ease": "Circ.easeIn"
-                        }
-                    }
-
-                },
-                {
-                    "el": "#cloud-guitar1",
-                    "scene": {
-                        "offset": "-50",
-                        "duration": 900
+                        "offset": 175,
+                        "triggerElement": "#banner-1"
                     },
                     "tween": {
                         "type": "from",
-                        "duration": 6,
+                        "duration": 0.5,
+
                         "props": {
-                            "left": "-=150px",
-                            "repeat": -1,
-                            "yoyo": true,
-                            "ease": "Linear.easeNone"
+                            "scale": 0.7,
+                            "rotation": "-=10deg",
+                            "ease": "Back.easeOut"
                         }
                     }
-
                 },
                 {
-                    "el": "#cloud-guitar2",
+                    "el": "line-101 .menu-path",
                     "scene": {
-                        "offset": "-250",
-                        "duration": 900
-                    },
-                    "tween": {
-                        "type": "from",
-                        "duration": 6,
-                        "props": {
-                            "left": "+=150px",
-                            "repeat": -1,
-                            "yoyo": true,
-                            "ease": "Linear.easeNone"
-                        }
-                    }
-
-                }
-            ]
-        },
-        {
-            "id": "welcome",
-            "animations": [
-                {
-                    "el": "#line-welcome .menu-path",
-                    "scene": {
-                        "duration": 750,
-                        "triggerElement": "#line-welcome",
+                        "duration": 450,
+                        "triggerElement": "#line-101",
                         "offset": -150
                     },
                     "tween": {
@@ -585,87 +597,103 @@
                     }
                 },
                 {
-                    "el": "#setlist-welcome",
+                    "el": "cassette1",
                     "scene": {
-                        "offset": -125,
-                        "triggerElement": "#banner-welcome"
+                        "offset": -200,
+                        "triggerElement": "#banner-1"
                     },
                     "tween": {
                         "type": "from",
-                        "duration": 0.5,
-
-                        "props": {
-                            "scale": 0.8,
-                            "rotation": "-=20deg",
-                            "ease": "Back.easeOut"
-                        }
-                    }
-                },
-                {
-                    "el": "#record-jacket",
-                    "scene": {
-                        "offset": 300,
-                        "triggerElement": "#banner-welcome"
-                    },
-                    "tween": {
-                        "type": "to",
                         "duration": 0.4,
                         "props": {
 
-                            "rotation": "-=22deg",
-                            "ease": "Linear.easeNone"
-                        }
-                    }
-                },
-                {
-                    "el": "#record",
-                    "scene": {
-                        "offset": 375,
-                        "triggerElement": "#banner-welcome",
-                        "duration": 150
-                    },
-                    "tween": {
-                        "type": "to",
-                        "duration": 1.0,
-                        "props": {
-                            "left": "-=750",
-                            "top": "+=115",
-                            "rotation": "-180deg",
-                            "ease": "Linear.easeNone"
-                        }
-                    }
-                },
-                {
-                    "el": "#record-arm",
-                    "scene": {
-                        "offset": 550,
-                        "triggerElement": "#banner-welcome"
-                    },
-                    "tween": {
-                        "type": "to",
-                        "duration": 0.5,
-                        "props": {
-                            "transformOrigin": "38px 38px",
-                            "rotation": "+=15deg",
-                            "ease": "Linear.easeNone"
-                        }
-                    }
-                },
-                {
-                    "el": "#record",
-                    "scene": {
-                        "offset": 550,
-                        "triggerElement": "#banner-welcome",
-                        "duration": 550
-                    },
-                    "tween": {
-                        "type": "to",
-                        "duration": 3,
-                        "props": {
                             "rotation": "+=360deg",
-                            "ease": "Linear.easeNone",
-                            "repeat": -1,
-                            "immediateRender": false
+                            "left": "100%",
+                            "ease": "Circ.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "cassette2",
+                    "scene": {
+                        "offset": -50,
+                        "triggerElement": "#banner-1"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "rotation": "+=360deg",
+                            "left": "100%",
+                            "ease": "Circ.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "cassette3",
+                    "scene": {
+                        "offset": 0,
+                        "triggerElement": "#banner-1"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "rotation": "+=360deg",
+                            "right": "100%",
+                            "ease": "Circ.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "cassette4",
+                    "scene": {
+                        "offset": 75,
+                        "triggerElement": "#banner-1"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "rotation": "+=360deg",
+                            "right": "100%",
+                            "ease": "Circ.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "cassette5",
+                    "scene": {
+                        "offset": 120,
+                        "triggerElement": "#banner-1"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "rotation": "-=360deg",
+                            "right": "100%",
+                            "ease": "Circ.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "phones",
+                    "scene": {
+                        "offset": 400,
+                        "triggerElement": "#banner-1"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "left": "90%",
+                            "ease": "Sine.easeOut"
                         }
                     }
                 }
@@ -673,14 +701,32 @@
             ]
         },
         {
-            "id": "pandora-story",
+            "id": "102",
             "animations": [
-                {
-                    "el": "#line-pandora-story .menu-path",
-                    "scene": {
-                        "duration": 550,
 
-                        "triggerElement": "#line-pandora-story"
+                {
+                    "el": "mod-2",
+                    "scene": {
+                        "offset": 200,
+                        "triggerElement": "#banner-2"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "scale": 0.8,
+                            "rotation": "+=5deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "line-102 .menu-path",
+                    "scene": {
+                        "duration": 900,
+                        "triggerElement": "#line-102",
+                        "offset": -150
                     },
                     "tween": {
                         "type": "to",
@@ -692,10 +738,217 @@
                     }
                 },
                 {
-                    "el": "#setlist-pandora-story",
+                    "el": "spraycan1",
                     "scene": {
-                        "offset": -150,
-                        "triggerElement": "#banner-pandora-story"
+                        "offset": -200,
+                        "triggerElement": "#banner-2"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "right": "100%",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "spraycan2",
+                    "scene": {
+                        "offset": -100,
+                        "triggerElement": "#banner-2"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "right": "100%",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "spraycan3",
+                    "scene": {
+                        "offset": 0,
+                        "triggerElement": "#banner-2"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "right": "100%",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "splatter1",
+                    "scene": {
+                        "offset": 350,
+                        "triggerElement": "#banner-2"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "autoAlpha": 0,
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "splatter2",
+                    "scene": {
+                        "offset": 400,
+                        "triggerElement": "#banner-2"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "autoAlpha": 0,
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                }
+
+            ]
+        },
+        {
+            "id": "103",
+            "animations": [
+
+                {
+                    "el": "mod-3",
+                    "scene": {
+                        "offset": 0,
+                        "triggerElement": "#banner-3"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "scale": 0.7,
+                            "rotation": "+=20deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "line-103 .menu-path",
+                    "scene": {
+                        "duration": 600,
+                        "triggerElement": "#line-103",
+                        "offset": -100
+                    },
+                    "tween": {
+                        "type": "to",
+
+                        "props": {
+                            "drawSVG": true,
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "lace1",
+                    "scene": {
+                        "offset": -100,
+                        "triggerElement": "#banner-3"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "left": "100%",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "lace2",
+                    "scene": {
+                        "offset": -50,
+                        "triggerElement": "#banner-3"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "left": "100%",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "lace3",
+                    "scene": {
+                        "offset": 0,
+                        "triggerElement": "#banner-3"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "left": "100%",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "lace4",
+                    "scene": {
+                        "offset": 50,
+                        "triggerElement": "#banner-3"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "left": "100%",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "lace5",
+                    "scene": {
+                        "offset": 100,
+                        "triggerElement": "#banner-3"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.4,
+                        "props": {
+
+                            "left": "100%",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                }
+
+            ]
+        },
+        {
+            "id": "104",
+            "animations": [
+
+                {
+                    "el": "mod-4",
+                    "scene": {
+                        "offset": 0,
+                        "triggerElement": "#banner-4"
                     },
                     "tween": {
                         "type": "from",
@@ -703,220 +956,251 @@
 
                         "props": {
                             "scale": 0.8,
-                            "rotation": "+=15deg",
+                            "rotation": "-=10deg",
                             "ease": "Back.easeOut"
                         }
                     }
                 },
                 {
-                    "el": "#tv-screen",
+                    "el": "line-104 .menu-path",
                     "scene": {
-                        "offset": 150,
-                        "triggerElement": "#banner-pandora-story"
+                        "duration": 500,
+                        "triggerElement": "#line-104",
+                        "offset": -150
                     },
                     "tween": {
-                        "type": "from",
-                        "duration": 0.4,
+                        "type": "to",
+
                         "props": {
-                            "autoAlpha": 0
+                            "drawSVG": "0 100%",
+                            "ease": "Linear.easeNone"
                         }
                     }
                 },
                 {
-                    "el": "#tv-screen",
+                    "el": "funky",
                     "scene": {
-                        "offset": 160,
-                        "triggerElement": "#banner-pandora-story",
-                        "duration": 550
+                        "offset": -200,
+                        "triggerElement": "#banner-4"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "scale": 0.5,
+                            "autoAlpha": 0,
+                            "rotation": "-=20deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "skateboard",
+                    "scene": {
+                        "offset": 300,
+                        "triggerElement": "#banner-4"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 1.5,
+
+                        "props": {
+                            "scale": 0.5,
+                            "top": "-=100px",
+                            "right": "100%",
+                            "autoAlpha": 0,
+                            "rotation": "-=20deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                }
+
+            ]
+        },
+        {
+            "id": "105",
+            "animations": [
+
+                {
+                    "el": "mod-5",
+                    "scene": {
+                        "offset": 200,
+                        "triggerElement": "#banner-5"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "scale": 0.7,
+                            "rotation": "+=10deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "line-105 .menu-path",
+                    "scene": {
+                        "duration": 550,
+                        "triggerElement": "#line-105",
+                        "offset": -150
                     },
                     "tween": {
                         "type": "to",
-                        "duration": 0.4,
-                        "increments": 2,
+
                         "props": {
-                            "backgroundPosition": "0px -298px",
+                            "drawSVG": "0 100%",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "shades",
+                    "scene": {
+                        "offset": 300,
+                        "triggerElement": "#banner-5"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.7,
+
+                        "props": {
+                            "scale": 0.8,
+                            "rotation": "-=3deg",
+                            "autoAlpha": 0,
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": "106",
+            "animations": [
+
+                {
+                    "el": "mod-6",
+                    "scene": {
+                        "offset": 200,
+                        "triggerElement": "#banner-6"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "scale": 0.8,
+                            "rotation": "-=10deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "line-106 .menu-path",
+                    "scene": {
+                        "duration": 250,
+                        "triggerElement": "#line-106",
+                        "offset": -150
+                    },
+                    "tween": {
+                        "type": "to",
+
+                        "props": {
+                            "drawSVG": "0 100%",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "mixer",
+                    "scene": {
+                        "offset": 500,
+                        "triggerElement": "#banner-6"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "rotation": "-=10deg"
+                        }
+                    }
+                }
+
+            ]
+        },
+        {
+            "id": "107",
+            "animations": [
+
+                {
+                    "el": "mod-7",
+                    "scene": {
+                        "offset": -100,
+                        "triggerElement": "#banner-7"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "scale": 0.8,
+                            "rotation": "-=5deg",
+                            "ease": "Back.easeOut"
+                        }
+                    }
+                },
+                {
+                    "el": "line-107 .menu-path",
+                    "scene": {
+                        "duration": 550,
+                        "triggerElement": "#line-107",
+                        "offset": -150
+                    },
+                    "tween": {
+                        "type": "to",
+
+                        "props": {
+                            "drawSVG": "0 100%",
+                            "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "tv",
+                    "scene": {
+                        "offset": -100,
+                        "triggerElement": "#banner-7"
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 0.5,
+
+                        "props": {
+                            "right": "100%"
+                        }
+                    }
+                },
+                {
+                    "el": "tv-screen",
+                    "scene": {
+                        "offset": -50,
+                        "triggerElement": "#banner-7",
+                        "duration": 300
+                    },
+                    "tween": {
+                        "type": "to",
+                        "duration": 0.7,
+                        "increments": 3,
+                        "props": {
+                            "backgroundPosition": "0px -1275px",
                             "ease": "SteppedEase",
                             "repeat": -1
                         }
                     }
                 }
-            ]
-        },
-        {
-            "id": "introcs",
-            "animations": [
-                {
-                    "el": "#line-introcs .menu-path",
-                    "scene": {
-                        "duration": 550,
-                        "triggerElement": "#line-introcs"
-                    },
-                    "tween": {
-                        "type": "to",
 
-                        "props": {
-                            "drawSVG": "0 100%",
-                            "ease": "Linear.easeNone"
-                        }
-                    }
-                },
-                {
-                    "el": "#setlist-introcs",
-                    "scene": {
-                        "offset": -75,
-                        "triggerElement": "#banner-introcs"
-                    },
-                    "tween": {
-                        "type": "from",
-                        "duration": 0.5,
-
-                        "props": {
-                            "scale": 0.8,
-                            "rotation": "-=20deg",
-                            "ease": "Back.easeOut"
-                        }
-                    }
-                }
-            ]
-        },
-        {
-            "id": "process",
-            "animations": [
-                {
-                    "el": "#line-process .menu-path",
-                    "scene": {
-                        "duration": 550,
-                        "triggerElement": "#line-process"
-                    },
-                    "tween": {
-                        "type": "to",
-
-                        "props": {
-                            "drawSVG": "0 100%",
-                            "ease": "Linear.easeNone"
-                        }
-                    }
-                },
-                {
-                    "el": "#setlist-process",
-                    "scene": {
-                        "offset": 200,
-                        "triggerElement": "#banner-process"
-                    },
-                    "tween": {
-                        "type": "from",
-                        "duration": 0.5,
-
-                        "props": {
-                            "scale": 0.8,
-                            "rotation": "-=20deg",
-                            "ease": "Back.easeOut"
-                        }
-                    }
-                },
-                {
-                    "el": "#dial-eleven-face",
-                    "scene": {
-                        "offset": -200,
-                        "triggerElement": "#banner-process",
-                        "duration": 300
-                    },
-                    "tween": {
-                        "type": "to",
-                        "duration": 1.5,
-
-                        "props": {
-                            "rotation": "+270deg",
-                            "ease": "Linear.easeNone"
-                        }
-                    }
-                },
-                {
-                    "el": "#snapshot",
-                    "scene": {
-                        "offset": 300,
-                        "triggerElement": "#banner-process"
-                    },
-                    "tween": {
-                        "type": "from",
-                        "duration": 1.5,
-
-                        "props": {
-                            "backgroundPosition": "0px -196px",
-                            "ease": "Circ.easeOut"
-                        }
-                    }
-                }
-            ]
-        },
-        {
-            "id": "workflow",
-            "animations": [
-                {
-                    "el": "#line-workflow .menu-path",
-                    "scene": {
-                        "duration": 550,
-                        "triggerElement": "#line-workflow"
-                    },
-                    "tween": {
-                        "type": "to",
-
-                        "props": {
-                            "drawSVG": "0 100%",
-                            "ease": "Linear.easeNone"
-                        }
-                    }
-                },
-                {
-                    "el": "#setlist-workflow",
-                    "scene": {
-                        "offset": 75,
-                        "triggerElement": "#banner-workflow"
-                    },
-                    "tween": {
-                        "type": "from",
-                        "duration": 0.5,
-
-                        "props": {
-                            "scale": 0.8,
-                            "rotation": "-=20deg",
-                            "ease": "Back.easeOut"
-                        }
-                    }
-                },
-                {
-                    "el": "#pedals",
-                    "scene": {
-                        "offset": 155,
-                        "triggerElement": "#banner-workflow"
-                    },
-                    "tween": {
-                        "type": "to",
-                        "duration": 2,
-
-                        "props": {
-                            "rotation": "+=360deg",
-                            "ease": "Linear.easeInOut",
-                            "repeat": 2
-                        }
-                    }
-                },
-                {
-                    "el": "#bus",
-                    "scene": {
-                        "offset": 355,
-                        "triggerElement": "#banner-workflow"
-                    },
-                    "tween": {
-                        "type": "to",
-                        "duration": 3,
-
-                        "props": {
-                            "left": "+=450",
-                            "ease": "Circ.easeOut"
-                        }
-                    }
-                }
             ]
         }
     ]

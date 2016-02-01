@@ -11,7 +11,7 @@
   position: absolute;
   width: 100vw;
   max-width: $max-width;
-  height: 5838px;
+  height: 6000px;
   //overflow: hidden;
 }
 
@@ -24,7 +24,7 @@
   @include horizontal-align();
   max-width: $max-width;
   width: 100vw;
-  height: 5838px;
+  height: 6000px;
 }
 
 #menu-dev-bg {
@@ -226,7 +226,7 @@
 
 .menu-path {
   fill:none;
-  stroke-width:6;
+  stroke-width:3;
   stroke:#fff;
   stroke-miterlimit:10;
 }
@@ -256,6 +256,19 @@
 
 .module-name {
   font-size: 27px;
+}
+
+#tv {
+  width: 646px;
+  height: 425px;
+  & #tv-screen {
+    background: url(../assets/images/menu/tv-screen.png) no-repeat;
+    width: 646px;
+    height: 425px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+  }
 }
 
 
