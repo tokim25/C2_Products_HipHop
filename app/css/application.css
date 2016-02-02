@@ -948,6 +948,19 @@ body {
 .module-name {
   font-size: 27px; }
 
+#scroll-arrow.active {
+  animation: bounce 1s infinite; }
+
+@-webkit-keyframes bounce {
+  from, to {
+    transform: translateY(0px); }
+  50% {
+    transform: translateY(5px); } }
+@keyframes bounce {
+  from, to {
+    transform: translateY(0px); }
+  50% {
+    transform: translateY(5px); } }
 #tv {
   width: 646px;
   height: 425px; }

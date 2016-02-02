@@ -9,6 +9,7 @@
         {"id": "boombox", "src": "assets/images/menu/boombox.png"},
         {"id": "school-of-hiphop", "src": "assets/images/menu/school-of-hiphop.png"},
         {"id": "scroll", "src": "assets/images/menu/scroll.png"},
+        {"id": "scroll-arrow", "src": "assets/images/menu/scroll-arrow.png"},
         {"id": "start", "src": "assets/images/menu/start.png"},
         {"id": "cassette1", "src": "assets/images/menu/cassette1.png"},
         {"id": "cassette2", "src": "assets/images/menu/cassette2.png"},
@@ -275,11 +276,22 @@
             }
         },
         {
+            "id": "scroll-arrow",
+            "class": "active",
+            "el": "<img src='assets/images/menu/scroll-arrow.png' />",
+            "props": {
+                "top": "607px",
+                "left": "50%",
+                "marginLeft": "-83px"
+            }
+        },
+        {
             "id": "start",
             "el": "<img src='assets/images/menu/start.png' />",
             "props": {
                 "top": "936px",
                 "left": "50%",
+                "rotation": "3deg",
                 "marginLeft": "175px"
             }
         },
@@ -593,6 +605,22 @@
                         "props": {
                             "drawSVG": "0 100%",
                             "ease": "Linear.easeNone"
+                        }
+                    }
+                },
+                {
+                    "el": "start",
+                    "scene": {
+                        "triggerElement": "#line-101",
+                        "offset": 100
+                    },
+                    "tween": {
+                        "type": "from",
+                        "duration": 1.0,
+                        "props": {
+                            "rotation": "-5deg",
+                            "scale": 0.5,
+                            "ease": "Bounce.easeOut"
                         }
                     }
                 },

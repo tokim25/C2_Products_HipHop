@@ -33,16 +33,6 @@
         },
 
         {
-            "id": "txt-intro-maximize-browser",
-            "class": "intro-text",
-            "el": "<h2>For the best experience, maximize your browser window!</h2>",
-            "props": {
-                "top": "200px"
-            }
-        },
-
-
-        {
             "id": "img-intro-banner",
             "class": "",
             "el": "<div><img src='assets/images/intro/intro-banner.png'/></div>",
@@ -113,6 +103,14 @@
                 "left": "50%",
                 "marginLeft": "-112px",
                 "scale": 1.4
+            }
+        },
+        {
+            "id": "txt-intro-maximize-browser",
+            "class": "intro-text horizontal-center",
+            "el": "<h2>For the best experience, maximize your browser window!</h2>",
+            "props": {
+                "top": "0px"
             }
         }
     ],
@@ -274,7 +272,7 @@
                         "scale": 0.5,
                         "alpha": 0.7,
                         "transformOrigin": "center center",
-                        
+
                         "ease": "Circ.easeOut",
                         "y": "-=230"
                     }
