@@ -17,6 +17,7 @@ require.config({
         tweenmax: 'lib/greensock/TweenMax',
         drawsvgplugin: 'lib/greensock/plugins/DrawSVGPlugin',
         scrolltoplugin: 'lib/greensock/plugins/ScrollToPlugin',
+        cssplugin: 'lib/greensock/plugins/CSSPlugin',
         splittext: 'lib/greensock/utils/SplitText',
         backbone : 'lib/backbone',
         'backbone.wreqr' : 'lib/backbone.wreqr',
@@ -50,6 +51,10 @@ require.config({
         drawsvgplugin: {
             deps: ['tweenmax'],
             exports: 'DrawSVGPlugin'
+        },
+        cssplugin: {
+            deps: ['tweenmax'],
+            exports: 'CSSPlugin'
         },
         splittext: {
             deps: ['tweenmax'],
@@ -111,6 +116,7 @@ require(
         "drawsvgplugin",
         "splittext",
         "scrolltoplugin",
+        "cssplugin",
         "app/utils/global",
         "json2",
         "app/tracking/apiwrapper",
