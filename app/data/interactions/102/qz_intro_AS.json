@@ -3,7 +3,8 @@
 
     "assetManifest": [
         {"id": "introquiz-bg-bl", "src": "assets/images/splashpages/introquiz-bg-bl.png"},
-        {"id": "introquiz-bg-tr", "src": "assets/images/splashpages/introquiz-bg-tr.png"}
+        {"id": "introquiz-bg-tr", "src": "assets/images/splashpages/introquiz-bg-tr.png"},
+        {"id": "introquiz", "src": "assets/images/splashpages/introquiz.png"}
 
     ],
 
