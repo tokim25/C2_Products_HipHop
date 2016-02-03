@@ -2899,8 +2899,20 @@ body {
       line-height: 120%;
       font-weight: 400; }
 
-.proto-fill-in, .proto-choice {
+.proto-fill-in, .proto-choice, .proto-submit {
   display: none !important; }
+
+.ratecard-submit-button {
+  background: url(../assets/images/ui/buttons/arrow-button.png) no-repeat;
+  width: 48px;
+  height: 48px;
+  box-sizing: border-box;
+  position: relative;
+  float: left;
+  margin: 21px 1px 1px 15px;
+  cursor: pointer; }
+  .ratecard-submit-button:hover {
+    background-position: 0 -48px; }
 
 .ratecard-answer-box {
   position: absolute;
@@ -2949,7 +2961,8 @@ body {
     font-size: 1.8em;
     box-sizing: border-box;
     padding: 0 10px;
-    margin-top: 20px; }
+    margin-top: 20px;
+    float: left; }
   .ratecard-answer-box .ans-content {
     padding: 15px; }
   .ratecard-answer-box p {

@@ -33,6 +33,7 @@
                     "moduleName": "IntroQuiz",
                     "path": "interactions/quiz_intro/module",
                     "url": "data/interactions/102/qz_intro_PM.json",
+                    "badge": {"id":"badge2", "name": "The Yeezy"},
                     "status": 0,
                     "points": 10
                 }

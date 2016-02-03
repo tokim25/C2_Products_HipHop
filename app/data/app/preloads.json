@@ -9,7 +9,13 @@
         {"id": "loop_104", "src": "assets/sounds/loops/sneakerheadz.mp3"},
         {"id": "loop_105", "src": "assets/sounds/loops/noequal.mp3"},
         {"id": "loop_106", "src": "assets/sounds/loops/chilledout.mp3"},
-        {"id": "loop_conclusion", "src": "assets/sounds/loops/morebank.mp3"}
+        {"id": "loop_conclusion", "src": "assets/sounds/loops/morebank.mp3"},
+
+        {"id": "splatter-bg", "src": "assets/images/ui/popup/splatter_box/splatter-bg.png"},
+        {"id": "blob-bg-black", "src": "assets/images/ui/popup/blob_box/blob-bg-black.png"},
+        {"id": "blob-bg-purple", "src": "assets/images/ui/popup/blob_box/blob-bg-purple.png"},
+        {"id": "blob-bg-yellow", "src": "assets/images/ui/popup/blob_box/blob-bg-yellow.png"},
+        {"id": "blob-bg-4", "src": "assets/images/ui/popup/blob_box/blob-bg-4.png"}
     ],
     "modulename": "preloads"
 }

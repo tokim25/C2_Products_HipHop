@@ -16,6 +16,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratec
                 questionBox: '.ratecard-question-box',
                 answerBox: '.ratecard-answer-box',
                 answerChoice: '.ratecard-answer-choice.enabled',
+                submitButton: '.ratecard-submit-button',
                 zoomBox: '.spreadsheet-zoom-container',
                 zoomControl: '.spreadsheet-zoom-control',
                 zoomButton: '.zoom-button',
@@ -30,6 +31,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratec
                 'click @ui.continueButton': 'onButtonClicked',
                 'click @ui.zoomButton': 'onZoomButtonClicked',
                 'click @ui.answerChoice.enabled': 'onChoiceClicked',
+                'click @ui.submitButton': 'onSubmitClicked',
                 'keypress .ratecard-answer-fill-in.enabled': 'onInputSelected'
             },
 
@@ -150,9 +152,11 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratec
                     $proto = this.$('.' + protoClass),
                     srcFixed = this.model.getSrcByID(curQuestion.image.fixed),
                     srcScrolling = this.model.getSrcByID(curQuestion.image.scrolling),
-                    $choice, letters = ["A:", "B:", "C:", "D:"];
+                    $choice, $submit, letters = ["A:", "B:", "C:", "D:"];
 
                 $questionDiv.html(curQuestion.text);
+
+                this.numTries = 0;
 
                 this.ui.spreadsheetFixed.attr('src', srcFixed);
                 this.ui.spreadsheetScrolling.attr('src', srcScrolling);
@@ -198,10 +202,14 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratec
                     }.bind(this));
                 } else if (type === 'fill-in') {
                     $choice = $proto.clone();
-                    $choice.removeClass(protoClass);
-                    $answerDiv.append($choice);
+                    $choice.removeClass(protoClass).addClass('enabled');
                     TweenMax.set($choice, {autoAlpha: 0.0});
-                    setTimeout(function () {$choice.focus(); trace('focusChoice: ', 4); trace($choice, 4)}, 500);
+                    $submit = this.ui.submitButton.clone();
+                    $submit.removeClass('proto-submit').addClass('enabled');
+                    $answerDiv.append($choice);
+                    $answerDiv.append($submit);
+                    TweenMax.from($submit, 0.5, {delay: 0.5, autoAlpha: 0.0});
+                    setTimeout(function () {$choice.focus();}, 500);
                 }
 
                 // set custom zoom level
@@ -281,28 +289,47 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratec
 
             },
 
+            onSubmitClicked: function (e) {
+                  var $choice = this.$('.ratecard-answer-fill-in.enabled');
+                this.processInput($choice);
+            },
+
             onInputSelected: function (e) {
 
                 if (e.keyCode == 13) {
-                    var $choice = $(e.currentTarget),
-                        value = $choice.val(),
-                        curQuestion = this.model.curQuestion, curChoice,
-                        feedbackObj = {};
+                    var $choice = $(e.currentTarget);
+                    this.processInput($choice);
+                }
+            },
 
-                    this.model.updateInput(value);
-                    curChoice = this.model.curChoice;
+            processInput: function ($choice) {
+                var value = $choice.val(),
+                    curQuestion = this.model.curQuestion, curChoice,
+                    feedbackObj = {};
 
-                    feedbackObj = {
-                        header: curQuestion.feedback[curChoice.result].title,
-                        body: '<p>' + curQuestion.feedback[curChoice.result].body + '</p>'
-                    };
-
-                    vent.trigger('play_sfx', 'answer_click');
-
-                    this.showFeedback(feedbackObj, 0.2);
+                vent.trigger('play_sfx', 'answer_click');
+                if (value === '') {
+                    return;
                 }
 
 
+                curChoice = this.model.curQuestion;
+                this.numTries ++;
+                if(this.numTries>3) {
+                    value = curChoice.pattern;
+                    $choice.val(value);
+                    value = value.toLowerCase();
+                }
+                this.model.updateInput(value);
+
+                feedbackObj = {
+                    header: curQuestion.feedback[curChoice.result].title,
+                    body: '<p>' + curQuestion.feedback[curChoice.result].body + '</p>'
+                };
+
+
+
+                this.showFeedback(feedbackObj, 0.2);
             },
 
             onButtonClicked: function (e) {
@@ -321,6 +348,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/ratec
 
                 if(this.model.isCorrect()) {
                     TweenMax.to(this.ui.questionBox, 0.5, {autoAlpha: 0.0});
+                    TweenMax.to(this.$('.ratecard-submit-button.enabled'), 0.5, {autoAlpha: 0.0});
                     TweenMax.staggerTo('.ratecard-answer', 0.5, {autoAlpha: 0.0}, 0.2);
                     setTimeout(function () {
                         this.nextQuestion();
