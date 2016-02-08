@@ -151,16 +151,6 @@
   width: 500px;
   height: 400px;
 
-  /*&::before {
-    position: absolute;
-    background: url(../assets/images/ui/splashtitle-splatter-bg.png) no-repeat center center;
-    background-size: contain;
-    width: 500px;
-    height: 400px;
-    content: '';
-    mix-blend-mode: overlay;
-  }*/
-
   & .splash-title {
     @include horizontal-align;
     bottom: 0px;

@@ -727,6 +727,13 @@ body {
   overflow-y: scroll;
   overflow-x: hidden; }
 
+#menu-cover {
+  width: 100vw;
+  height: 100vh;
+  max-width: 1500px;
+  max-height: 900px;
+  position: fixed; }
+
 #menu-content {
   position: absolute;
   width: 100vw;
@@ -1905,16 +1912,7 @@ body {
   transform: translateX(-50%);
   position: relative;
   width: 500px;
-  height: 400px;
-  /*&::before {
-    position: absolute;
-    background: url(../assets/images/ui/splashtitle-splatter-bg.png) no-repeat center center;
-    background-size: contain;
-    width: 500px;
-    height: 400px;
-    content: '';
-    mix-blend-mode: overlay;
-  }*/ }
+  height: 400px; }
   .splash-image-container .splash-title {
     position: absolute;
     left: 50%;
