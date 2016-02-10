@@ -109,19 +109,19 @@
                 "type": "clickReveal",
                 "items": [
                     {
+                        "header": "Visit our Web site",
+                        "body": ""
+                    },
+                    {
+                        "header": "Tap the Banner",
+                        "body": ""
+                    },
+                    {
                         "header": "Click here",
                         "body": ""
                     },
                     {
-                        "header": "Visit our web site",
-                        "body": ""
-                    },
-                    {
                         "header": "Call this number",
-                        "body": ""
-                    },
-                    {
-                        "header": "Download our app",
                         "body": ""
                     }
                 ]
