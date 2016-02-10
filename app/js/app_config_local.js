@@ -117,7 +117,7 @@ require(
         "splittext",
         "scrolltoplugin",
         "cssplugin",
-        "app/utils/global",
+        "app/utils/utilities",
         "json2",
         "app/tracking/apiwrapper",
         "soundjs",

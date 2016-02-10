@@ -62,7 +62,7 @@
   max-width: $max-width;
   max-height: $max-height;
   overflow: hidden;
-
+  pointer-events: none;
 }
 
 .pt-progress-container {

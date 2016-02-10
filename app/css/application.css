@@ -2144,7 +2144,8 @@ body {
   height: 100vh;
   max-width: 1500px;
   max-height: 900px;
-  overflow: hidden; }
+  overflow: hidden;
+  pointer-events: none; }
 
 .pt-progress-container {
   width: 100vw;
