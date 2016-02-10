@@ -3,7 +3,7 @@
 
     "assetManifest": [
         {"id": "creativepolicies-bg-fixed", "src": "assets/images/ratecard/creativepolicies-bg-fixed.png"},
-        {"id": "creativepolicies-bg-scrolling", "src": "assets/images/ratecard/creativepolicies-bg-scrolling.png"},
+        {"id": "creativepolicies-bg-scrolling", "src": "assets/images/ratecard/creativepolicies-bg-scrolling.jpg"},
         {"id": "maxcreative-bg-bl", "src": "assets/images/splashpages/maxcreative-bg-bl.png"},
         {"id": "maxcreative-bg-tr", "src": "assets/images/splashpages/maxcreative-bg-tr.png"},
         {"id": "maxcreative", "src": "assets/images/splashpages/maxcreative.png"}
