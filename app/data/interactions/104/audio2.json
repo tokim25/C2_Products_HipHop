@@ -34,7 +34,7 @@
 
     "questions": [
         {
-            "question": "<p><b>Round 1</b></p><p>Drag the 2 Audio Everywhere and 4 Platform-Specific ad products to the slots where they fit best. Remember to keep track of your inventory.</p>",
+            "question": "<p><b>Round 1</b></p><p>Drag the Audio Everywhere ad products to the slots where they can fit. Remember to keep track of your inventory.</p>",
             "platform": 0,
             "everywhere": 6,
             "feedback": {
