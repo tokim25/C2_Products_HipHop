@@ -92,7 +92,7 @@
                 "scrolling": "targetingmatrix-bg-scrolling"
             },
             "type": "fill-in",
-            "text": "Which targeting type would you assign for a campaign for an online dating service?",
+            "text": "Which of the following targeting types would you assign for a campaign for an online dating service: prohibited, restricted or age?",
             "pattern": "Restricted",
             "highlights": {
                 "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
