@@ -26,6 +26,7 @@
             "path": "app/tracking/trackingmodule",
             "url": ""
         },
+
         {
             "name": "Jira",
             "path": "app/jira/jira",
@@ -83,30 +84,9 @@
 
     "modules--": [
         {
-            "name": "Tracking",
-            "path": "app/tracking/trackingmodule",
-            "url": ""
-        },
-        {
-            "name": "Menu",
-            "path": "app/menu/menumodule",
-            "url": "data/app/menu.json"
-        },
-        {
-            "name": "Nav",
-            "path": "app/nav/navmodule",
-            "url": "data/app/nav.json"
-        },
-        {
-            "name": "Intro",
-            "path": "app/intro/intromodule",
-            "url": "data/app/intro.json"
-        },
-        {
-            "name": "Conclusion",
-            "path": "app/conclusion/conclusionmodule",
-            "url": "data/app/conclusion.json"
-        }
+            "name": "TA",
+            "path": "app/ta/tamodule",
+            "url": "data/app/ta.json"
     ]
 
 

@@ -1,0 +1,13 @@
+{
+    "text": {
+        "header": "Hello",
+        "body": "<p>Body...</p>"
+    },
+
+    "guides": [
+        {
+            "text": "This is the guide",
+            "url": "http://www.google.com"
+        }
+    ]
+}
