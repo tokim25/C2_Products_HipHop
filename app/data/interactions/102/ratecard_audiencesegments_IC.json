@@ -23,7 +23,7 @@
         "splash": {
             "header": "Directions",
             "body": [
-                "<p>This Wiki page zooms into the audience segment section of the targeting matrix. Bookmark this Website by going to <a href='go/audiencesegments' target='_blank'>go/audiencesegments</a>. Audience segments are created by the Ad Product Strategy team. Use this Wiki page to identify which segments best fit the client’s business objectives.</p>",
+                "<p>This Wiki page zooms into the audience segment section of the targeting matrix. Bookmark this Website by going to <a href='https://wiki.savagebeast.com/display/apm/Audience+Segments' target='_blank'>go/audiencesegments</a>. Audience segments are created by the Ad Product Strategy team. Use this Wiki page to identify which segments best fit the client’s business objectives.</p>",
                 "<p>This section identifies:</p><ul><li>Audience segments</li><li>Audience segment descriptions</li><li>Advertising vertical fits</li></ul>",
                 "<span class='instrux'><p>Type in the appropriate Audience Segment that best fits the description listed.</p></span>"
             ]
