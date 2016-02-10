@@ -30,7 +30,7 @@
         },
         "conclusion": {
             "header": "Conclusion",
-            "body": ["<p>Nice work. Here are some next steps for you:</p><ul><li>Subscribe to the rate card in Salesforce</li><li>Ask your TA how they use the rate card in building media plans during your next check-in.</li><li>Chat with PYM and the Ad Product Strategy team for more in-depth details on how the rate card is made.</li><li>Practice figuring out the added value for different types of products that we offer at Pandora.</li></ul>"]
+            "body": ["<p>Nice work. Here are some next steps for you:</p><ul><li>Subscribe to the rate card in Salesforce</li><li>Ask your TA how they use the rate card during your next check-in.</li><li>Chat with PYM and the Ad Product Strategy team for more in-depth details on how the rate card is made.</li><li>Practice figuring out the added value for different types of products that we offer at Pandora.</li></ul>"]
         }
     },
 
@@ -41,8 +41,8 @@
                 "scrolling": "creativepolicies-bg-scrolling"
             },
             "type": "fill-in",
-            "text": "What is the maximum amount of original audio spots that we’ll record for an entertainment campaign that is less than $50,000?",
-            "pattern": "1",
+            "text": "Scroll to the entertainment vertical policy. What is the maximum amount of original audio spots that we’ll record for a campaign that is less than $50,000?",
+            "pattern": "8",
             "highlights": {
                 "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
                 "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
@@ -66,8 +66,8 @@
                 "scrolling": "creativepolicies-bg-scrolling"
             },
             "type": "fill-in",
-            "text": "What is the maximum amount of revisions that we’ll provide for a broadcast display ad product, in addition to the original?",
-            "pattern": "2",
+            "text": "Scroll to the guidelines for broadcast campaigns. What is the maximum amount of revisions that we’ll provide for a broadcast display ad product?",
+            "pattern": "3",
             "highlights": {
                 "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
                 "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
@@ -80,7 +80,7 @@
                 },
                 "correct": {
                     "title": "Yes!",
-                    "body": "Now-a-days everybody wanna talk like they got something to say, but nothing beats you knowing the maximum revision amount for these products!"
+                    "body": "Now-a-days everybody wanna talk like they got something to say, but nothing beats you knowing the maximum revision amount for these products! Keep in mind, this number includes the original mock, plus additional revisions."
                 }
 
             }
@@ -91,8 +91,8 @@
                 "scrolling": "creativepolicies-bg-scrolling"
             },
             "type": "fill-in",
-            "text": "What is the maximum amount of creative refreshes that we will traffic per month?",
-            "pattern": "1",
+            "text": "Scroll to the political max creative policy. What is the maximum amount of audio beds we'll provide for a $100,000 campaign?",
+            "pattern": "2",
             "highlights": {
                 "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
                 "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}

@@ -135,7 +135,7 @@
                 "scrolling": "cpm-bg-scrolling"
             },
             "type": "choice",
-            "text": "What is the cost per mille rate of a standard Display Everywhere campaign in this sample rate card?",
+            "text": "What is the cost per mille rate (CPM) of a standard Display Everywhere campaign in this sample rate card?",
             "pattern": 0,
             "highlights": {
                 "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
