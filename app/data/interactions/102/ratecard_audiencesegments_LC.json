@@ -3,7 +3,7 @@
 
     "assetManifest": [
         {"id": "audiencesegments-bg-fixed", "src": "assets/images/ratecard/audiencesegments-bg-fixed.png"},
-        {"id": "audiencesegments-bg-scrolling", "src": "assets/images/ratecard/audiencesegments-bg-scrolling.png"},
+        {"id": "audiencesegments-bg-scrolling", "src": "assets/images/ratecard/audiencesegments-bg-scrolling.jpg"},
         {"id": "audiencesegments-bg-bl", "src": "assets/images/splashpages/audiencesegments-bg-bl.png"},
         {"id": "audiencesegments3-bg-tr", "src": "assets/images/splashpages/audiencesegments-bg-tr.png"},
         {"id": "audiencesegments", "src": "assets/images/splashpages/audiencesegments.png"}
