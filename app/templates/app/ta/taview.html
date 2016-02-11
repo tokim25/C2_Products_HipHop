@@ -1,0 +1,34 @@
+<script type="text/template" id="taview-template">
+
+    <div id="ta-view">
+        <div id="winfocus-scrim" class="scrim-background"></div>
+
+        <div class="popup-view ta-popup">
+            <div class="content">
+                <h1 class="popup-title"><%= text.header %></h1>
+                <div class="popup-body">
+                    <p><%= text.body %></p>
+                    <ul>
+                        <%  _.each(guides, function (guide) { %>
+                        <li><a target="_blank" href="<%= guide.url %>"><%= guide.text %></a></li>
+                        <%  }); %>
+                    </ul>
+                </div>
+
+
+            </div>
+
+            <hr />
+            <div class="ta-links">
+
+                <a class="ta-link" id="ta-unlock" data-id="unlock" href="#">Unlock all modules</a>
+
+            </div>
+
+            <div data-id="close" class="close-x-button"></div>
+
+        </div>
+
+    </div>
+
+</script>
