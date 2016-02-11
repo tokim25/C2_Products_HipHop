@@ -41,8 +41,8 @@
                 "scrolling": "creativepolicies-bg-scrolling"
             },
             "type": "fill-in",
-            "text": "Scroll to the entertainment vertical policy. What is the maximum amount of original audio spots that we’ll record for a campaign that is less than $50,000?",
-            "pattern": "8",
+            "text": "Scroll to the inside sales vertical policy. What is the maximum amount of original audio spots that we’ll record for a campaign that is between $20,000 and $49,999?",
+            "pattern": "6",
             "highlights": {
                 "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
                 "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
@@ -55,7 +55,7 @@
                 },
                 "correct": {
                     "title": "Good job!",
-                    "body": "You are about to witness the strength of max creative policy knowledge."
+                    "body": "You are about to witness the strength of max creative policy knowledge. The inside sales team has their own max creative policy guidelines, so make sure to bookmark to the live version of this document on the Wiki!"
                 }
                 
             }
