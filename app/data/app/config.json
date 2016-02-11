@@ -87,6 +87,7 @@
             "name": "TA",
             "path": "app/ta/tamodule",
             "url": "data/app/ta.json"
+        }
     ]
 
 
