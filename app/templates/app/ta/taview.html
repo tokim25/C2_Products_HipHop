@@ -7,12 +7,17 @@
             <div class="content">
                 <h1 class="popup-title"><%= text.header %></h1>
                 <div class="popup-body">
-                    <p><%= text.body %></p>
-                    <ul>
-                        <%  _.each(guides, function (guide) { %>
-                        <li><a target="_blank" href="<%= guide.url %>"><%= guide.text %></a></li>
+                    <p class="ta-group"><%= text.body %></p>
+                    <div class="ta-guides">
+                        <%  _.each(groups, function (group) { %>
+                        <p><b><%= group.label %></b></p>
+                        <ul>
+                            <%  _.each(group.links, function (link) { %>
+                            <li><a target="_blank" href="<%= link.url %>"><%= link.text %></a></li>
+                            <%  }); %>
+                        </ul>
                         <%  }); %>
-                    </ul>
+                    </div>
                 </div>
 
 

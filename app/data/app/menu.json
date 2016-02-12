@@ -49,7 +49,7 @@
         {
             "id": "line-101",
             "class": "menu-line",
-            "el": "<div><svg viewBox='0 0 148 413.5'><polyline class='menu-path' points='0.5 0 0.5 131 145.2 131 145.2 413 127.1 413 '/></svg></div>",
+            "el": "<div><svg viewBox='0 0 148 413.5'><polyline class='menu-path' points='0.5 0 0.5 131 145.2 131 145.2 413 135 413 '/></svg></div>",
             "props": {
                 "left": "50%",
                 "marginLeft": "20px",
@@ -73,19 +73,19 @@
         {
             "id": "line-103",
             "class": "menu-line",
-            "el": "<div><svg viewBox='0 0 478 507'><polyline class='menu-path' points='475 0 475 315 181 315 181 505 0 505 '/></svg></div>",
+            "el": "<div><svg viewBox='0 0 478 527'><polyline class='menu-path' points='475 0 475 315 181 315 181 525 40 525 '/></svg></div>",
             "props": {
                 "left": "50%",
                 "marginLeft": "-78px",
                 "top": "2134",
                 "width": "478",
-                "height": "507"
+                "height": "527"
             }
         },
         {
             "id": "line-104",
             "class": "menu-line",
-            "el": "<div><svg viewBox='0 0 541.5 749.5'><polyline class='menu-path' points='0.5 0 0.5 30 365 30 365 263 454.2 263 454.2 597 537 597 537 749 513 749'/></svg></div>",
+            "el": "<div><svg viewBox='0 0 541.5 749.5'><polyline class='menu-path' points='0.5 50 0.5 65 365 65 365 263 454.2 263 454.2 597 537 597 537 749 470 749'/></svg></div>",
             "props": {
                 "left": "50%",
                 "marginLeft": "-325px",
@@ -101,7 +101,7 @@
             "props": {
                 "left": "50%",
                 "marginLeft": "-275px",
-                "top": "3633",
+                "top": "3600",
                 "width": "315",
                 "height": "545"
             }
@@ -121,13 +121,13 @@
         {
             "id": "line-107",
             "class": "menu-line",
-            "el": "<div><svg viewBox='0 0 516 576'><polyline class='menu-path' points='0 0 0 251 415 251 415 576 516 576 '/></svg></div>",
+            "el": "<div><svg viewBox='0 0 516 596'><polyline class='menu-path' points='0 0 0 251 415 251 415 596 516 596 '/></svg></div>",
             "props": {
                 "left": "50%",
                 "marginLeft": "-421px",
-                "top": "4985",
+                "top": "4965",
                 "width": "516",
-                "height": "576"
+                "height": "596"
             }
         },
         {

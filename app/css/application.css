@@ -780,8 +780,8 @@ body {
   width: 469px;
   height: 497px; }
   #mod-2 .content {
-    left: 30px;
-    top: 85px; }
+    left: 40px;
+    top: 95px; }
   #mod-2.performance {
     background: url(../assets/images/menu/mod-bg-2-performance.png);
     width: 474px;
@@ -792,24 +792,38 @@ body {
 
 #mod-3 {
   background: url(../assets/images/menu/mod-bg-3.png);
-  width: 555px;
-  height: 195px; }
+  width: 603px;
+  height: 257px; }
+  #mod-3 .content {
+    left: 100px;
+    top: 70px; }
+  #mod-3.performance {
+    background: url(../assets/images/menu/mod-bg-3-performance.png); }
+    #mod-3.performance .content {
+      top: 100px; }
 
 #mod-4 {
   background: url(../assets/images/menu/mod-bg-4.png);
-  width: 603px;
-  height: 257px; }
+  width: 555px;
+  height: 195px; }
   #mod-4 .content {
     left: 100px;
-    top: 50px; }
+    top: 80px; }
+  #mod-4.performance {
+    background: url(../assets/images/menu/mod-bg-4-performance.png);
+    width: 555px;
+    height: 210px; }
+    #mod-4.performance .content {
+      left: 50px;
+      top: 40px; }
 
 #mod-5 {
   background: url(../assets/images/menu/mod-bg-5.png);
   width: 589px;
   height: 263px; }
   #mod-5 .content {
-    top: 100px;
-    left: 40px; }
+    top: 80px;
+    left: 60px; }
 
 #mod-6 {
   background: url(../assets/images/menu/mod-bg-6.png);
@@ -1523,14 +1537,18 @@ body {
     padding-right: 25px; }
   #ta-view .ta-popup .content {
     padding: 20px 10px 20px 20px; }
+    #ta-view .ta-popup .content .ta-group {
+      margin-top: 15px; }
     #ta-view .ta-popup .content p, #ta-view .ta-popup .content li {
-      color: black;
-      font-size: 2.0em;
+      color: #444;
+      font-size: 1.8em;
       font-family: "Avenir", sans-serif; }
     #ta-view .ta-popup .content li {
       line-height: 120%; }
+    #ta-view .ta-popup .content ul {
+      margin-left: 5px; }
     #ta-view .ta-popup .content a {
-      list-style: none;
+      color: #444;
       line-height: 130%;
       text-decoration: none; }
       #ta-view .ta-popup .content a:hover {

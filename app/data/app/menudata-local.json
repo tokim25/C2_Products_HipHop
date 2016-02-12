@@ -25,7 +25,7 @@
 
         },
         {
-            "name": "The Rate Card",
+            "name": "The Right Product, Part 1",
             "id": "102",
             "modules": [
                 {
@@ -83,7 +83,14 @@
                     "url": "data/interactions/102/ratecard_audiencesegments_LC.json",
                     "status": 0,
                     "points": 10
-                },
+                }
+            ]
+
+        },
+        {
+            "name": "The Right Product, Part 2",
+            "id": "102",
+            "modules": [
 
                 {
                     "title": "Max Creative Policy",
@@ -115,7 +122,7 @@
         },
         {
             "name": "3rd Party Served",
-            "id": "103",
+            "id": "104",
             "modules": [
                 {
                     "title": "3rd Party Served",
@@ -131,7 +138,7 @@
         },
         {
             "name": "Audio 2.0",
-            "id": "104",
+            "id": "105",
             "modules": [
                 {
                     "title": "Audio 2.0 - Overview",
@@ -164,38 +171,6 @@
                     "path": "interactions/creativepolicies/module",
                     "url": "data/interactions/104/connectedcar.json",
                     "badge": {"id":"badge4", "name": "The Jordan I"},
-                    "status": 0,
-                    "points": 10
-                }
-            ]
-
-        },
-        {
-            "name": "YieldMax Pricing Guide",
-            "id": "105",
-            "modules": [
-                {
-                    "title": "Overview - YieldMax Pricing Guidance",
-                    "moduleName": "YieldMax105",
-                    "path": "interactions/pageturner/module_yieldmax105",
-                    "url": "data/interactions/105/pageturner_yieldmax105.json",
-                    "status": 0,
-                    "points": 10
-                },
-                {
-                    "title": "YieldMax Pricing Guidance",
-                    "moduleName": "YieldMax",
-                    "path": "interactions/ratecard/module",
-                    "url": "data/interactions/105/ratecard_yieldmax.json",
-                    "badge": {"id":"badge5", "name": "The Jordan IV"},
-                    "status": 0,
-                    "points": 10
-                },
-                {
-                    "title": "YieldMax Price Guidance Tool",
-                    "moduleName": "PriceGuide105",
-                    "path": "interactions/pageturner/module_priceguide105",
-                    "url": "data/interactions/105/pageturner_priceguide105.json",
                     "status": 0,
                     "points": 10
                 }

@@ -66,8 +66,8 @@
   width: 469px;
   height: 497px;
   & .content {
-    left: 30px;
-    top: 85px;
+    left: 40px;
+    top: 95px;
   }
   &.performance {
     background: url(../assets/images/menu/mod-bg-2-performance.png);
@@ -81,16 +81,36 @@
 }
 #mod-3 {
   background: url(../assets/images/menu/mod-bg-3.png);
-  width: 555px;
-  height: 195px;
-}
-#mod-4 {
-  background: url(../assets/images/menu/mod-bg-4.png);
+
   width: 603px;
   height: 257px;
   & .content {
     left: 100px;
-    top: 50px;
+    top: 70px;
+  }
+  &.performance {
+    background: url(../assets/images/menu/mod-bg-3-performance.png);
+    & .content {
+      top: 100px;
+    }
+  }
+}
+#mod-4 {
+  background: url(../assets/images/menu/mod-bg-4.png);
+  width: 555px;
+  height: 195px;
+  & .content {
+    left: 100px;
+    top: 80px;
+  }
+  &.performance {
+    background: url(../assets/images/menu/mod-bg-4-performance.png);
+    width: 555px;
+    height: 210px;
+    & .content {
+      left: 50px;
+      top: 40px;
+    }
   }
 }
 #mod-5 {
@@ -98,8 +118,8 @@
   width: 589px;
   height: 263px;
   & .content {
-    top: 100px;
-    left: 40px;
+    top: 80px;
+    left: 60px;
   }
 }
 #mod-6 {
