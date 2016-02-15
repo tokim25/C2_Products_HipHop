@@ -15,7 +15,12 @@
         {"id": "blob-bg-black", "src": "assets/images/ui/popup/blob_box/blob-bg-black.png"},
         {"id": "blob-bg-purple", "src": "assets/images/ui/popup/blob_box/blob-bg-purple.png"},
         {"id": "blob-bg-yellow", "src": "assets/images/ui/popup/blob_box/blob-bg-yellow.png"},
-        {"id": "blob-bg-4", "src": "assets/images/ui/popup/blob_box/blob-bg-4.png"}
+        {"id": "blob-bg-4", "src": "assets/images/ui/popup/blob_box/blob-bg-4.png"},
+        {"id": "nav-icons", "src": "assets/images/ui/icons.png"},
+        {"id": "button-blob1", "src": "assets/images/ui/buttons/button-1fb7e7.png"},
+        {"id": "button-blob2", "src": "assets/images/ui/buttons/button-663366.png"},
+        {"id": "button-blob3", "src": "assets/images/ui/buttons/button-ff61bd.png"},
+        {"id": "button-blob4", "src": "assets/images/ui/buttons/button-ffff66.png"}
     ],
     "modulename": "preloads"
 }
