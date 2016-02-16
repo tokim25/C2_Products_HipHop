@@ -40,7 +40,7 @@
             "feedback": {
                 "correct": {
                     "header": "That's right!",
-                    "body": ["<p>This is the correct feedback...</p>"]
+                    "body": ["<p>This is pretty easy, isn't it? Ready for something a little harder?</p>"]
                 },
                 "wrong": {
                     "header": "Try again.",
@@ -90,12 +90,12 @@
             "everywhere": 0,
             "feedback": {
                 "correct": {
-                    "header": "That's right!",
-                    "body": ["<p>This is the correct feedback...</p>"]
+                    "header": "Fly on!!",
+                    "body": ["<p>Good job, Sir Mix-A-Lot! You got those ads where they need to be. </p>"]
                 },
                 "wrong": {
-                    "header": "Try again.",
-                    "body": ["<p>This is the incorrect feedback...</p>"]
+                    "header": "Nope, not quite!.",
+                    "body": ["<p>Take a good look and make sure you've got all the products in the correct slots!</p>"]
                 }
             },
             "slots": [
@@ -136,17 +136,17 @@
             ]
         },
         {
-            "question": "<p><b>Round 3</b></p><p>Good job, Sir Mix-A-Lot! You got those ads where they need to be. Let’s mix up the inventory one more time. Drag the ad products to the slots where they fit best.</p>",
+            "question": "<p><b>Round 3</b></p><p>Let’s mix up the inventory one more time. Drag the ad products to the slots where they fit best.</p>",
             "platform": 2,
             "everywhere": 2,
             "feedback": {
                 "correct": {
-                    "header": "That's right!",
-                    "body": ["<p>This is the correct feedback...</p>"]
+                    "header": "Bam, you nailed it!",
+                    "body": ["<p>Nice work. You placed all the products in the slots where they fit best!</p>"]
                 },
                 "wrong": {
-                    "header": "Try again.",
-                    "body": ["<p>This is the incorrect feedback...</p>"]
+                    "header": "Nope, not quite!.",
+                    "body": ["<p>Take a good look and make sure you've got all the products in the correct slots!</p>"]
                 }
             },
             "slots": [

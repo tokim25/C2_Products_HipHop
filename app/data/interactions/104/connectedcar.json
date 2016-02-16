@@ -46,7 +46,7 @@
             "title": "Flash of Fans",
             "result": "correct",
             "feedback": {
-                "title": "",
+                "title": "Boom!",
                 "body": "“Where do I click to download the app?” you say to yourself as you tap on the ad display tile on your car’s dashboard. Your eyes are off the road, and you’re veering out of your lane. It’s just plain dangerous!"
             }
         },
@@ -56,7 +56,7 @@
             "title": "Austin",
             "result": "wrong",
             "feedback": {
-                "title": "",
+                "title": "Try Again!",
                 "body": "You listen to the ad and your stomach starts to rumble. All that talk about fish tacos has gotten you hungry! Good thing you’re already in your car, so that you can drive to the closest location. What a great ad for the car platform! Try again!"
             }
         },
@@ -66,7 +66,7 @@
             "title": "Mattress",
             "result": "wrong",
             "feedback": {
-                "title": "",
+                "title": "Ouch, not quite!",
                 "body": "“What an easy phone number to remember!” you say to yourself as you are driving back home from work. “When I arrive at home, I’m gonna give those guys a call. It’s time I treat myself to a new comfy bed!” This ad seems really effective on the car platform. Try again!"
             }
         },
@@ -76,7 +76,7 @@
             "title": "Mention this Ad",
             "result": "wrong",
             "feedback": {
-                "title": "",
+                "title": "Not quite!",
                 "body": "“Oh junk, I really wanted a new slip-n-slide for the summer! I didn’t know they still made those! I’ll go by the store this weekend and tell them I heard this Pandora ad for 10 percent off.” You continue driving in to work, with both hands firmly on the 10 and 2 positions of the steering wheel. Try again!"
             }
         },
@@ -86,7 +86,7 @@
             "title": "Rent-a-Swag",
             "result": "wrong",
             "feedback": {
-                "title": "",
+                "title": "Nope!",
                 "body": "“Man, I could sure go for a crushed velvet track suit. I’m glad that number is so easy to remember. I’ll call them when I get home.” What a great call to action! Try again!"
             }
         },
@@ -96,7 +96,7 @@
             "title": "Hack in the Box",
             "result": "wrong",
             "feedback": {
-                "title": "",
+                "title": "Nah!",
                 "body": "It’s weird how hungry you suddenly became. It’s even weirder that your stomach seemed to growl the word, “Now! NOW!” I guess that audio ad really worked. Now, if you can only find the closest Hack-In-The-Box."
             }
         },
@@ -106,7 +106,7 @@
             "title": "125 Park Avenue",
             "result": "wrong",
             "feedback": {
-                "title": "",
+                "title": "Try Again!",
                 "body": "A free hoodie?! That’s like… the best swag ever. You repeat the words, “125 Park Avenue, Michael Texidor” over and over again so that you don’t forget it."
             }
         }
