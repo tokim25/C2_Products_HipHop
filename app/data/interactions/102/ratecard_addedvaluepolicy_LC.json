@@ -30,9 +30,9 @@
         "conclusion": {
             "header": "Conclusion",
             "body": [
-                "<p>When using this document, work in your pod to figure out what added value strategy makes sense for your client's buy.</p>",
-                "<p>Questions to keep in mind include:</p><ul><li>What is client’s current budget?</li><li>What targeting is the order already using?</li><li>Which products match the client’s business objectives?</li><li>Is this product cross-platform or platform-specific? How does that impact the guaranteed orders?</li></ul>",
-                "<p>Nice work. Here are some next steps for you:</p><ul><li>Subscribe to the rate card in Salesforce</li><li>Ask your TA how they use the rate card in building media plans during your next check-in.</li></ul>"
+                "<p>When using this document, work in your pod to figure out what added value strategy makes sense for your client's buy. Keep these questions in mind:</p>",
+                "<ul><li>What is the client’s current budget?</li><li>What targeting is the order already using?</li><li>Which products match the client’s business objectives?</li><li>Is this product cross-platform or platform-specific? How does that impact the guaranteed orders?</li></ul>",
+                "<p>Next steps:</p><ul><li>Subscribe to the rate card in Salesforce</li><li>Ask how your TA uses the rate card to build media plans at your next check-in.</li></ul>"
             ]
         }
     },
