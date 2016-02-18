@@ -3,7 +3,7 @@
     "projectID": "products",
     "version": "Beta 1.0",
     "schoolName": "Hip Hop",
-    "JIRAEnabled": false,
+    "JIRAEnabled": true,
     "inLMS": false,
     "LMSType": "SCORM",
     "hasIntro": true,
