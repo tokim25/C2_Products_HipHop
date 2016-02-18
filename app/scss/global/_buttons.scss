@@ -55,6 +55,24 @@
   @include standard-button();
 }
 
+.form-button {
+  padding: 4px 15px;
+  @include gradient(#0083c4, #0070A8);
+  @include border-radius(6px);
+  border: 1px solid #333;
+  color: white;
+  font-family: $font-body;
+  font-size: 18px;
+  cursor: pointer;
+  bottom: 25px;
+  right: 25px;
+  float: right;
+  margin-left: 15px;
+  &:hover {
+    @include gradient(darken(#0083c4, 10%), darken(#0070A8, 10%));
+  }
+}
+
 @mixin icon-button($bg-offset){
 
 
@@ -149,7 +167,7 @@
     opacity: 0.4;
   }
   cursor: pointer;
-  ;
+  pointer-events: all;
 }
 
 .main-button {
@@ -202,5 +220,7 @@
   0% {}
   50% {-moz-transform: scale(1.4)}
 }
+
+
 
 

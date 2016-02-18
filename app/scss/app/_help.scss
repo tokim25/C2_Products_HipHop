@@ -32,7 +32,7 @@
     }
     & .role-selection-button {
       padding: 4px 15px;
-      @include gradient(#ccc, #999);
+      @include gradient(#57a0c4, #5195b7);
       @include border-radius(6px);
       border: 1px solid #333;
       color: white;
@@ -44,7 +44,7 @@
       float: right;
       margin-left: 15px;
       &:hover {
-        @include gradient(#ddd, #a2a2a2);
+        @include gradient(darken(#57a0c4, 10%), darken(#5195b7, 10%));
       }
     }
 

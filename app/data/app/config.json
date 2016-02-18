@@ -27,6 +27,11 @@
             "url": ""
         },
         {
+            "name": "Debug",
+            "path": "app/debug/debugmodule",
+            "url": ""
+        },
+        {
             "name": "TA",
             "path": "app/ta/tamodule",
             "url": "data/app/ta.json"
