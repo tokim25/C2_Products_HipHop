@@ -8,7 +8,7 @@
 
   & .role-selection-popup {
     @include center-align;
-    width: 600px;
+    width: 625px;
     background: rgba(255,255,255,0.8);
     @include border-radius(12px);
 
@@ -32,7 +32,7 @@
     }
     & .role-selection-button {
       padding: 4px 15px;
-      @include gradient(#ccc, #999);
+      @include gradient(#57a0c4, #5195b7);
       @include border-radius(6px);
       border: 1px solid #333;
       color: white;
@@ -44,7 +44,7 @@
       float: right;
       margin-left: 15px;
       &:hover {
-        @include gradient(#ddd, #a2a2a2);
+        @include gradient(darken(#57a0c4, 10%), darken(#5195b7, 10%));
       }
     }
 
@@ -61,13 +61,18 @@
 
   & .help-popup {
     @include center-align;
-    width: 600px;
+    width: 625px;
     background: rgba(255,255,255,0.8);
     @include border-radius(12px);
 
+    & .popup-body {
+      max-height: 450px;
+      overflow-y: auto;
+      padding-right: 25px;
+    }
 
     & .content {
-      padding: 20px;
+      padding: 20px 10px 20px 20px;
       & p, li {
         color: black;
         font-size: 1.8em;

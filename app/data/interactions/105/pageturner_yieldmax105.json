@@ -1,0 +1,245 @@
+{
+    "name": "YieldMax Price Guide",
+
+    "assetManifest": [
+        {"id": "bg1", "src": "assets/images/pt_yieldmax105/bg1.png"},
+        {"id": "bg2", "src": "assets/images/pt_yieldmax105/bg2.png"},
+        {"id": "lace1", "src": "assets/images/pt_yieldmax105/microphone.png"},
+        {"id": "lace2", "src": "assets/images/pt_yieldmax105/cap.png"},
+        {"id": "lace3", "src": "assets/images/pt_yieldmax105/cassettes.png"}
+    ],
+    "colors": {
+        "backgroundColor": "#652d80",
+        "highlightColor": "#ffff66",
+        "accentColor": "#ff58ee"
+    },
+
+    "behavior": {
+        "enter_down": "enter",
+        "leave_down": "leave",
+        "enter_up": "reverse",
+        "leave_up": "reverse"
+    },
+
+    "elements": [
+        {
+            "id": "img-bg1",
+            "el": "<img src='assets/images/pt_yieldmax105/bg1.png'/>",
+            "props": {
+                "left": "0px",
+                "bottom": "0px"
+            }
+        },
+        {
+            "id": "img-mic",
+            "class": "vertical-center",
+            "el": "<img src='assets/images/pt_yieldmax105/microphone.png'/>",
+            "props": {
+                "left": "50px"
+            }
+        },
+        {
+            "id": "img-bg2",
+            "el": "<img src='assets/images/pt_yieldmax105/bg2.png'/>",
+            "props": {
+                "right": "0px",
+                "bottom": "0px"
+            }
+        },
+        {
+            "id": "img-cap",
+            "el": "<img src='assets/images/pt_yieldmax105/cap.png'/>",
+            "props": {
+                "right": "50px",
+                "bottom": "100px"
+            }
+        },
+        {
+            "id": "cr-yieldmax-container",
+            "class": "reveal-container",
+            "el": "<div></div>",
+            "props": {
+                "top": "0px",
+                "left": "0px"
+            }
+        }
+    ],
+
+    "scenes": [
+        {
+            "id": "scene1",
+            "bg_color": "#652d80",
+            "text": {
+                "header": "Overview",
+                "body": "<p>What up, performance homey. Your team does some amazing things with our remnant inventory. Your campaigns compete with programmatic, network and even other performance campaigns in DFP. How do they compete? They have competitive and dynamic pricing. This means that the product's price can impact how many impressions it gets and how it paces.</p><p>Your mission is to get the best price to meet your campaign's performance goals. The tricky part is that we might not get paid based on how many impressions we deliver. We might get paid on how many of those impressions lead to some sort of conversion, like an app install. That's where you come in. You work to find that sweet spot of price and conversions.</p><p>Pretty cool, right? Good thing you have some nifty resources at your fingertips!</p>",
+                "class": "align-right pt-yieldmax-textbox"
+            },
+            "enter": [
+                {
+                    "id": "img-bg1",
+                    "type": "from",
+                    "duration": 0.3,
+                    "startTime": 0.0,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-mic",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.5,
+                    "props": {
+                        "autoAlpha": 0.0,
+                        "left": "-200px"
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "img-bg1",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-mic",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.2,
+                    "props": {
+                        "autoAlpha": 0.0,
+                        "left": "-200px"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "scene2",
+            "bg_color": "#9233a5",
+            "text": {
+                "header": "YieldMax Price Guidance Document",
+                "body": "<p>In this lesson, you'll explore the <a target='_blank' href='https://docs.google.com/spreadsheets/d/1TNr88VNf_sWxQhhEqjwRAAVEE4oxToJjafGDx8uSdOs/edit#gid=0'>YieldMax Price Guidance document</a>. You'll also learn about the Price Guidance tool. You'll need these two resources throughout the life of your deal. They'll help you to set initial rates for your lines for launch, and optimize them in post-launch.</p><p>Other sales channels use documents called rate cards to set rates. Since each sales channel works with different ad products, budgets and clients, the PYM team creates a rate card for each sales channel. You'll need to know a bit about rate cards for performance campaigns. Stay tuned. You'll find out more a bit later in this course and with your TA.</p>",
+                "class": "align-left pt-yieldmax-textbox"
+            },
+
+            "enter": [
+                {
+                    "id": "img-bg2",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-cap",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0,
+                        "right": "-300px"
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "img-bg2",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-cap",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0,
+                        "right": "-300px"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "scene3",
+            "bg_color": "#652d80",
+            "text": {
+                "header": "What Is It?",
+                "body": "<p>This is a Google document that's updated every few weeks. Check it out <a target='_blank' href='https://docs.google.com/a/pandora.com/spreadsheets/d/1TNr88VNf_sWxQhhEqjwRAAVEE4oxToJjafGDx8uSdOs/edit?usp=sharing'>here</a>. Performance account managers use this document for CPC and CPA-based campaigns.</p><p class='pt-callout'>Click the cassettes to learn more.</p>",
+                "class": "align-left pt-yieldmax-textbox"
+            },
+            "interaction": {
+                "name": "cr_yieldmax",
+                "id": "cr-yieldmax-container",
+                "type": "clickReveal",
+                "items": [
+                    {
+                        "header": "LAUNCH",
+                        "body": "<p>That's because these two campaign types have a honeymoon period of 100,000 impressions or 7 days. During this honeymoon period, these campaigns compete against other orders with a set price. We call this set price the value CPM, or eCPM. The most updated value CPMs for each performance ad product is in this document.</p><p>During the first seven days, performance account managers need to maintain their order lines. They do this by manipulating the conversions for each line. By manipulating conversions, each line maintains its eCPM value during its honeymoon period.</p>"
+                    },
+                    {
+                        "header": "POST-LAUNCH",
+                        "body": "<p>After 7 days or 100,000 impressions, you'll need to actualize the campaign. This means you calculate how many actual conversions occurred, and how many the account manager entered. The difference of these two numbers is the actualized amount. This will impact your line's eCPM in Slingshot. If that number is low, then your line isn't performing well, and you'll need to optimize the budget. If that number is high, then your line is performing well, and you may still want to optimize the budget.</p>"
+                    }
+                ]
+            },
+            "enter": [
+
+                {
+                    "id": "cr-yieldmax-container",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "cr-yieldmax-container .reveal-item",
+                    "type": "staggerFrom",
+                    "duration": 0.3,
+                    "startTime": 0.8,
+                    "staggerOffset": 0.15,
+                    "props": {
+                        "autoAlpha": 0.0,
+                        "marginTop": "30",
+                        "ease": "Back.easeOut"
+                    }
+                }
+            ],
+            "leave": [
+
+                {
+                    "id": "cr-yieldmax-container",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "cr-yieldmax-container .reveal-item",
+                    "type": "staggerTo",
+                    "duration": 0.3,
+                    "startTime": 0.8,
+                    "staggerOffset": 0.15,
+                    "props": {
+                        "autoAlpha": 0.0,
+                        "marginTop": "30"
+                    }
+                }
+            ]
+        }
+
+    ]
+}

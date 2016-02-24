@@ -1,0 +1,82 @@
+{
+    "name": "Overview",
+
+    "assetManifest": [
+        {
+            "id": "bg1",
+            "src": "assets/images/pt_overview102/bg1.png"
+        },
+        {
+            "id": "dial",
+            "src": "assets/images/pt_overview102/rubicscube.png"
+        }
+    ],
+    "colors": {
+        "backgroundColor": "#5bbcc8",
+        "highlightColor": "#FFFF00",
+        "accentColor": "#ff58ee"
+    },
+
+    "behavior": {
+        "enter_down": "enter",
+        "leave_down": "leave",
+        "enter_up": "reverse",
+        "leave_up": "reverse"
+    },
+
+    "elements": [
+        {
+            "id": "img-bg",
+            "el": "<img src='assets/images/pt_overview102/bg1.png'/>",
+            "props": {
+                "left": "0px",
+                "top": "5%"
+            }
+        },
+        {
+            "id": "img-rubicscube",
+            "class": "vertical-center",
+            "el": "<img src='assets/images/pt_overview102/rubicscube.png'/>",
+            "props": {
+                "right": "60%"
+            }
+        }
+    ],
+
+    "scenes": [
+        {
+            "id": "overview",
+            "bg_color": "#44aade",
+            "text": {
+                "header": "The Rate Card",
+                "body": "<p>In this lesson, you’ll explore the Rate Card and learn to read it for your job. This document is important for inside account executives and campaign specialists in the pre-sale phase. You’ll both need it to make media plan recommendations. Inside campaign specialists will also need it for any optimization or upselling in the post-launch phase. Since each sales channel works with different ad products, budgets and clients, the PYM team creates a rate card for each of them.</p><p>We’ll also explore some important resources on our Wiki that will help you plan.</p><p><b>Note: The Rate Card featured here is not the most updated version, so make sure you download the latest version from Salesforce!</b></p>",
+                "class": "align-right"
+            },
+            "enter": [
+                {
+                    "id": "img-rubicscube",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0,
+                        "right": "80%",
+                        "ease": "Back.easeOut"
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "img-rubicscube",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ]
+        }
+
+    ]
+}

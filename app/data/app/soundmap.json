@@ -1,6 +1,7 @@
 {
     "name": "Soundmap",
     "assetManifest": [
+        {"id": "record_scratch", "src": "assets/sounds/sfx/record_scratch.mp3"},
         {"id": "button_click", "src": "assets/sounds/sfx/sfx_click.mp3"},
         {"id": "pushbutton1", "src": "assets/sounds/sfx/pushbutton1.mp3"},
         {"id": "buttonReveal", "src": "assets/sounds/sfx/buttonReveal.mp3"},
@@ -23,6 +24,7 @@
     ],
 
     "soundmap": {
+        "record_scratch": {"id": "record_scratch", "src": "assets/sounds/sfx/record_scratch.mp3"},
         "button_click": {"id": "button_click", "src": "assets/sounds/sfx/sfx_click.mp3"},
         "button_reveal": {"id": "buttonReveal", "src": "assets/sounds/sfx/buttonReveal.mp3"},
         "benefits_4": {"id": "pushbutton1", "src": "assets/sounds/sfx/pushbutton1.mp3"},

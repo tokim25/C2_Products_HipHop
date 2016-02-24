@@ -1,0 +1,368 @@
+{
+    "name": "Audio 2.0",
+
+    "assetManifest": [
+        {"id": "bg1A", "src": "assets/images/pt_overview104/bg1A.png"},
+        {"id": "bg1B", "src": "assets/images/pt_overview104/bg1B.png"},
+        {"id": "bg2", "src": "assets/images/pt_overview104/bg2.png"},
+        {"id": "bg3", "src": "assets/images/pt_overview104/bg3.png"},
+        {"id": "cap", "src": "assets/images/pt_overview104/cap.png"},
+        {"id": "bg4A", "src": "assets/images/pt_overview104/bg4A.png"},
+        {"id": "bg4B", "src": "assets/images/pt_overview104/bg4B.png"},
+        {"id": "bg5", "src": "assets/images/pt_overview104/bg5.png"},
+        {"id": "dice", "src": "assets/images/pt_overview104/dice.png"},
+        {"id": "boombox", "src": "assets/images/pt_overview104/boombox.png"}
+    ],
+    "colors": {
+        "backgroundColor": "#5bbcc8",
+        "highlightColor": "#ffffff",
+        "accentColor": "#ff58ee"
+    },
+
+    "behavior": {
+        "enter_down": "enter",
+        "leave_down": "leave",
+        "enter_up": "reverse",
+        "leave_up": "reverse"
+    },
+
+    "elements": [
+        {
+            "id": "img-bg1A",
+            "el": "<img src='assets/images/pt_overview104/bg1A.png'/>",
+            "props": {
+                "right": "0px",
+                "top": "0px"
+            }
+        },
+        {
+            "id": "img-bg1B",
+            "el": "<img src='assets/images/pt_overview104/bg1B.png'/>",
+            "props": {
+                "left": "0px",
+                "bottom": "0px"
+            }
+        },
+        {
+            "id": "img-bg2",
+            "class": "vertical-center",
+            "el": "<img src='assets/images/pt_overview104/bg2.png'/>",
+            "props": {
+                "left": "0px"
+            }
+        },
+        {
+            "id": "img-boombox",
+            "el": "<img src='assets/images/pt_overview104/boombox.png'/>",
+            "props": {
+                "right": "60%",
+                "top": "50%",
+                "marginTop": "-215px"
+            }
+        },
+        {
+            "id": "img-bg3",
+            "class": "vertical-center",
+            "el": "<img src='assets/images/pt_overview104/bg3.png'/>",
+            "props": {
+                "right": "0px"
+            }
+        },
+        {
+            "id": "img-cap",
+            "class": "vertical-center",
+            "el": "<img src='assets/images/pt_overview104/cap.png'/>",
+            "props": {
+                "left": "60%"
+            }
+        },
+        {
+            "id": "img-bg5",
+            "el": "<img src='assets/images/pt_overview104/bg5.png'/>",
+            "props": {
+                "right": "0px",
+                "bottom": "0px"
+            }
+        },
+        {
+            "id": "img-dice",
+            "class": "vertical-center",
+            "el": "<img src='assets/images/pt_overview104/dice.png'/>",
+            "props": {
+                "right": "5%"
+            }
+        },
+        {
+            "id": "img-bg4A",
+            "el": "<img src='assets/images/pt_overview104/bg4A.png'/>",
+            "props": {
+                "right": "0px",
+                "top": "0px"
+            }
+        },
+        {
+            "id": "img-bg4B",
+            "el": "<img src='assets/images/pt_overview104/bg4B.png'/>",
+            "props": {
+                "left": "0px",
+                "bottom": "0px"
+            }
+        }
+    ],
+
+    "scenes": [
+        {
+            "id": "overview",
+            "bg_color": "#5bbcc8",
+            "text": {
+                "header": "Overview",
+                "body": "<p>If revenue is our oxygen, then we can think of audio ads as the lifeblood of Pandora. Audio ads reach all five of our platforms. It’s also what makes us so appealing to traditional broadcast radio media buyers. We also have a limited supply of audio ads. And the demand for them are super high.</p><p>We’ve developed several audio products that cater to the business objectives of various clients. How? First, we had to figure out <b>what does a typical hour of advertising should look and sound like on Pandora</b>. Second, we had to figure out <b>the features for each of our platforms</b>. We took all this information to figure out the best way to create and deliver audio ads.</p><p>In this course, we’ll explore how our audio products and our ad delivery work together. We call this <b>Audio 2.0</b>. We designed it to provide the best listener experience and advertiser experience possible.</p>",
+                "class": "align-center-wide"
+            },
+            "enter": [
+                {
+                    "id": "img-bg1A",
+                    "type": "from",
+                    "duration": 0.3,
+                    "startTime": 0.0,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-bg1B",
+                    "type": "from",
+                    "duration": 0.3,
+                    "startTime": 0.0,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "img-bg1A",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-bg1B",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ]
+        },
+        {
+            "id": "whatis",
+            "bg_color": "#3eb2de",
+            "text": {
+                "header": "What is Audio 2.0?",
+                "body": "<p>Audio 2.0 is the sum of two parts. Audio 2.0 is:</p><ul><li>Pandora’s multi-spot audio delivery system</li><li>Pandora audio call to action policies that are optimized for all of our platforms</li></ul><p>Audio 2.0 is uniquely Pandora, and it’s what sets up apart from our competition. Let’s explore both facets of Audio 2.0, and how it impacts your conversations with your client.</p>",
+                "class": "align-left"
+            },
+
+            "enter": [
+                {
+                    "id": "img-bg3",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-cap",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0,
+                        "left": "80%",
+                        "ease": "Back.easeOut"
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "img-bg3",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-cap",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ]
+        },
+        {
+            "id": "multispot",
+            "bg_color": "#2178ca",
+            "text": {
+                "header": "Multi-Spot Audio Delivery System",
+                "body": "<p>In the dark ages of Audio 1.0, all of our audio ads delivered to listeners in what was called an island slot. An <b>island slot</b> is one audio ad delivery per ad break on a Pandora station.</p><p>In the typical ad load for one hour of listening, listeners would hear an average of five audio ad products every 11 minutes. In these island slots, any audio ad product could be delivered to the listener.</p><p>But what did this mean for audio products like audio everywhere or platform-specific audio? Whether clients bought one or the other, the benefits were pretty much the same.</p>",
+                "class": "align-right"
+            },
+            "enter": [
+                {
+                    "id": "img-bg2",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-boombox",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0,
+                        "rotation": "-30deg",
+                        "ease": "Back.easeOut"
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "img-bg2",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-boombox",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ]
+        },
+        {
+            "id": "multispot2",
+            "bg_color": "#2178ca",
+            "text": {
+                "header": "Multi-Spot Audio Delivery System",
+                "body": "<p>Let's say you're listening to Pandora on their iPhone. You would always get an audio ad, tile and companion banner in every island slot. Even though the audio everywhere companion banner is non-guaranteed.</p><p>So what, right? Why does that matter?</p><p>Let's make it simple. We weren't delivering audio ads to make platform-specific audio's features more valuable. The features and benefits were too close between audio everywhere and platform-specific audio. The only difference was that audio everywhere worked on all platforms. Although, this meant some platforms couldn't show the audio everywhere display banner, like fridges.</p>",
+                "class": "align-left"
+            },
+            "enter": [
+                {
+                    "id": "img-bg5",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-dice",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0,
+                        "right": "-100%",
+                        "ease": "Back.easeOut"
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "img-bg5",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-dice",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ]
+        },
+        {
+            "id": "whatmean",
+            "bg_color": "#5bbcc8",
+            "text": {
+                "header": "What Does It Mean?",
+                "body": "<p>But what did this mean for audio products like audio everywhere or platform-specific audio? Whether clients bought one or the other, the benefits were pretty much the same. </p><p>Let's say you're listening to Pandora on their iPhone. You would always get an audio ad, tile <b>and companion banner</b> in every island slot. Even though the audio everywhere companion banner is non-guaranteed. </p><p>So what, right? Why does that matter?</p><p>Let's make it simple. We weren't delivering audio ads to make platform-specific audio's features more valuable. The features and benefits were too close between audio everywhere and platform-specific audio. The only difference was that audio everywhere worked on all platforms. Although, this meant some platforms couldn't show the audio everywhere display banner, like fridges. </p>",
+                "class": "align-center-wide"
+            },
+            "enter": [
+                {
+                    "id": "img-bg4A",
+                    "type": "from",
+                    "duration": 0.3,
+                    "startTime": 0.0,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-bg4B",
+                    "type": "from",
+                    "duration": 0.3,
+                    "startTime": 0.0,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "img-bg4A",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-bg4B",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ]
+        }
+
+    ]
+}

@@ -1,0 +1,185 @@
+{
+    "name": "Added Value Polcies",
+
+    "assetManifest": [
+        {"id": "addedvaluepolicies-bg-fixed", "src": "assets/images/ratecard/addedvaluepolicies-bg-fixed.png"},
+        {"id": "addedvaluepolicies-bg-scrolling", "src": "assets/images/ratecard/addedvaluepolicies-bg-scrolling.png"},
+        {"id": "addedvaluepolicies-bg-bl", "src": "assets/images/splashpages/addedvaluepolicy-bg-bl.png"},
+        {"id": "addedvaluepolicies3-bg-tr", "src": "assets/images/splashpages/addedvaluepolicy-bg-tr.png"},
+        {"id": "addedvaluepolicies", "src": "assets/images/splashpages/addedvaluepolicy.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#2f90cf",
+        "highlightColor": "#ff6",
+        "accentColor": "#1c549a"
+    },
+
+    "randomize": true,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p>Sometimes, you may need to sweeten the deal for the client. The Added Value Policy sheet identifies the thresholds for added value impressions that can you can add to a Pandora media buy.</p>",
+                "<p>For example, you may have discounted a campaign as much as possible for a positive deal score, but your client wants more. This policy can't discount the price further, but it can give your client extra guaranteed display banners as a bonus.</p>",
+                "<p>This document identifies:</p><ul><li>Acceptable added value impression percentages</li><li>What products are acceptable for added value impressions</li><li>What targeting is acceptable for added value impressions</li></ul>",
+                "<span class='instrux'><p>Navigate through the sample Added Value page that follows, then answer each question by clicking on the correct response.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": [
+                "<p>When using this document, work in your pod to figure out what added value strategy makes sense for your client's buy. Keep these questions in mind:</p>",
+                "<ul><li>What is the client’s current budget?</li><li>What targeting is the order already using?</li><li>Which products match the client’s business objectives?</li><li>Is this product cross-platform or platform-specific? How does that impact the guaranteed orders?</li></ul>",
+                "<p>Next steps:</p><ul><li>Subscribe to the rate card in Salesforce</li><li>Ask how your TA uses the rate card to build media plans at your next check-in.</li></ul>"
+            ]
+        }
+    },
+
+    "zoomlevel": 44,
+
+    "questions": [
+        {
+            "image": {
+                "fixed": "addedvaluepolicies-bg-fixed",
+                "scrolling": "addedvaluepolicies-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "What is the maximum percentage of added value that can be provided to a client without PYM approval?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "10 percent",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "You got it!",
+                        "body": "My, my, my, my you're like pelican fly! "
+                    }
+                },
+                {
+                    "text": "15 percent",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try Again!",
+                        "body": "Close but no cigar."
+                    }
+                },
+                {
+                    "text": "5 percent",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nope!",
+                        "body": "Try doubling it!"
+                    }
+                },
+                {
+                    "text": "20 percent",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "So close!",
+                        "body": "I “half” expect you to get it right the next time."
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "addedvaluepolicies-bg-fixed",
+                "scrolling": "addedvaluepolicies-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "What type of ad placements are acceptable to provide as added value?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "Display Ads",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Boom!",
+                        "body": "You got that boom, badoom, boom boom bass you got that superbass! The only acceptable added value placements are standard display everywhere banners, and mobile display banners."
+                    }
+                },
+                {
+                    "text": "Audio Ads",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nope!",
+                        "body": "I wish I could “see” you to help guide you to the right answer."
+                    }
+                },
+                {
+                    "text": "Video Ads",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again!",
+                        "body": "No, and this is one answer that you can’t YouTube."
+                    }
+                },
+                {
+                    "text": "Sponsorships",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Ouch, not quite!",
+                        "body": "I’d like to “sponsor” you to try again."
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "addedvaluepolicies-bg-fixed",
+                "scrolling": "addedvaluepolicies-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "Which of the following types of targeting are <b>not</b> acceptable for added value line items?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "Dayparting",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Fly on!",
+                        "body": "Starships were meant to fly! You got it right, so touch the sky! The only acceptable targeting for added value lines are age, gender, geo and genre!"
+                    }
+                },
+                {
+                    "text": "Genre",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Not quite!",
+                        "body": "Do you like hip-hop? Because you hip-hopped over the right answer! Try again. Genre is acceptable targeting for an added value line item!"
+                    }
+                },
+                {
+                    "text": "Gender",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again!",
+                        "body": "Male, female or both — it’s all good because gender targeting is acceptable for an added value line item."
+                    }
+                },
+                {
+                    "text": "DMA",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again!",
+                        "body": "Are you lost? DMAs can help you find where you are. They are also acceptable ways to target an added value line."
+                    }
+                }
+            ]
+        }
+    ]
+}

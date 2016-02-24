@@ -1,0 +1,114 @@
+{
+    "name": "Max Creative Policy",
+
+    "assetManifest": [
+        {"id": "creativepolicies-bg-fixed", "src": "assets/images/ratecard/creativepolicies-bg-fixed.png"},
+        {"id": "creativepolicies-bg-scrolling", "src": "assets/images/ratecard/creativepolicies-bg-scrolling.jpg"},
+        {"id": "maxcreative-bg-bl", "src": "assets/images/splashpages/maxcreative-bg-bl.png"},
+        {"id": "maxcreative-bg-tr", "src": "assets/images/splashpages/maxcreative-bg-tr.png"},
+        {"id": "maxcreative", "src": "assets/images/splashpages/maxcreative.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#45bdcf",
+        "highlightColor": "#ffff66",
+        "accentColor": "#2a54b3"
+    },
+
+    "randomize": true,
+
+    "zoomlevel": 46,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p>The Max Creative Policy helps to streamline the campaign management process for multiple creative. You can find this Wiki page by clicking <a href='https://wiki.savagebeast.com/display/CS/Creative+Policies' target='_blank'>here</a>. Use this Wiki page to position the appropriate amount of creative per line item.</p>",
+                "<p>This document identifies:<br><ul><li>Number of creatives per ad placement</li><li>Number of revisions in addition to the original</li><li>Number of voices per spot</li><li>Trafficking policies per line item</li></ul></p>",
+                "<span class='instrux'><p>Navigate through the following Max Creative Policy document and type in the correct answer to each question.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>Nice work. Here are some next steps for you:</p><ul><li>Subscribe to the rate card in Salesforce</li><li>Ask your TA how they use the rate card in building media plans during your next check-in.</li><li>Chat with PYM and the Ad Product Strategy team for more in-depth details on how the rate card is made.</li><li>Practice figuring out the added value for different types of products that we offer at Pandora.</li></ul>"]
+        }
+    },
+
+    "questions": [
+        {
+            "image": {
+                "fixed": "creativepolicies-bg-fixed",
+                "scrolling": "creativepolicies-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "Scroll to the entertainment vertical policy. What is the maximum amount of original audio spots that we’ll record for a campaign that is less than $50,000?",
+            "pattern": "8",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Not quite.",
+                    "body": "Try again!"
+                },
+                "correct": {
+                    "title": "Good job!",
+                    "body": "You are about to witness the strength of max creative policy knowledge."
+                }
+                
+            }
+        },
+        {
+            "image": {
+                "fixed": "creativepolicies-bg-fixed",
+                "scrolling": "creativepolicies-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "Scroll to the guidelines for broadcast campaigns. What is the maximum amount of revisions that we’ll provide for a broadcast display ad product?",
+            "pattern": "3",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Not quite.",
+                    "body": "Try again!"
+                },
+                "correct": {
+                    "title": "Yes!",
+                    "body": "Now-a-days everybody wanna talk like they got something to say, but nothing beats you knowing the maximum revision amount for these products! Keep in mind, this number includes the original mock, plus additional revisions."
+                }
+
+            }
+        },
+        {
+            "image": {
+                "fixed": "creativepolicies-bg-fixed",
+                "scrolling": "creativepolicies-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "Scroll to the political max creative policy. What is the maximum amount of audio beds we'll provide for a $100,000 campaign?",
+            "pattern": "2",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Not quite.",
+                    "body": "Try again!"
+                },
+                "correct": {
+                    "title": "Great!",
+                    "body": "You keep it rockin’ with all these right answers! Good job!"
+                }
+
+            }
+        }
+    ]
+}

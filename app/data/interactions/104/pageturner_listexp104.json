@@ -1,0 +1,223 @@
+{
+    "name": "Listener Experience",
+
+    "assetManifest": [
+        {"id": "listexp_cta1", "src": "assets/sounds/cta_clickreveal/summer.mp3"},
+        {"id": "listexp_cta2", "src": "assets/sounds/cta_clickreveal/uber.mp3"},
+        {"id": "listexp_cta3", "src": "assets/sounds/cta_clickreveal/oktoberfest.mp3"},
+        {"id": "listexp_cta4", "src": "assets/sounds/cta_clickreveal/michelson.mp3"},
+        {"id": "bg1", "src": "assets/images/pt_listexp104/bg1.png"},
+        {"id": "bg2", "src": "assets/images/pt_listexp104/bg2.png"},
+        {"id": "bg3", "src": "assets/images/pt_listexp104/bg3.png"},
+        {"id": "lace1", "src": "assets/images/pt_listexp104/lace-1.png"},
+        {"id": "lace2", "src": "assets/images/pt_listexp104/lace-2.png"},
+        {"id": "lace3", "src": "assets/images/pt_listexp104/lace-3.png"},
+        {"id": "lace4", "src": "assets/images/pt_listexp104/lace-4.png"}
+    ],
+    "colors": {
+        "backgroundColor": "#3eb2de",
+        "highlightColor": "#ff7db6",
+        "accentColor": "#ff58ee"
+    },
+
+    "behavior": {
+        "enter_down": "enter",
+        "leave_down": "leave",
+        "enter_up": "reverse",
+        "leave_up": "reverse"
+    },
+
+    "elements": [
+        {
+            "id": "img-bg1",
+            "el": "<img src='assets/images/pt_listexp104/bg1.png'/>",
+            "props": {
+                "right": "0px",
+                "top": "0px"
+            }
+        },
+        {
+            "id": "img-bg2",
+            "el": "<img src='assets/images/pt_listexp104/bg2.png'/>",
+            "props": {
+                "left": "0px",
+                "bottom": "0px"
+            }
+        },
+        {
+            "id": "img-bg3",
+            "el": "<img src='assets/images/pt_listexp104/bg3.png'/>",
+            "props": {
+                "right": "0px",
+                "top": "0px"
+            }
+        },
+        {
+            "id": "cr-listexp-container",
+            "class": "reveal-container",
+            "el": "<div></div>",
+            "props": {
+                "top": "0px",
+                "left": "0px"
+            }
+        }
+    ],
+
+    "scenes": [
+        {
+            "id": "listexperience",
+            "bg_color": "#3eb2de",
+            "text": {
+                "header": "Audio 2.0 Listener Experience",
+                "body": "<p>At Pandora, our mantra is “What’s best for the listener is best for the advertiser.” And Audio 2.0 reflects this belief in a few ways:</p><ul><li>Instead of five ad breaks in a typical hour of listening in Audio 2.0, listeners now get four.</li><li>Advertisers get a cleaner listening environment for better listener engagement.</li><li>For Pandora, Audio 2.0 increases our audio inventory and ability to sell competitive products.</li></ul>",
+                "class": "align-left"
+            },
+            "enter": [
+                {
+                    "id": "img-bg1",
+                    "type": "from",
+                    "duration": 0.3,
+                    "startTime": 0.0,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "img-bg1",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ]
+        },
+        {
+            "id": "creative1",
+            "bg_color": "#1685d8",
+            "text": {
+                "header": "Audio 2.0 and Creative Policies",
+                "body": "<p>Tied to Audio 2.0 is creative policy to complements the platforms. In other words, shifting to Audio 2.0 set new creative policies in regards to calls to action.</p><p>A <b>call to action</b> is a marketing term. It's meant to prompt a Pandora listener to an immediate response, like \"tap this button,\" \"call this number\" or \"download this app now.\" In an audio ad, calls to action are a part of the audio script.</p><p class='pt-callout'>Click the shoelaces to listen to examples of calls to action with these audio ads:</p>",
+                "class": "align-right"
+            },
+            "interaction": {
+                "name": "cr_listexp",
+                "id": "cr-listexp-container",
+                "type": "clickReveal",
+                "items": [
+                    {
+                        "header": "Visit our Web site",
+                        "body": ""
+                    },
+                    {
+                        "header": "Tap the Banner",
+                        "body": ""
+                    },
+                    {
+                        "header": "Click here",
+                        "body": ""
+                    },
+                    {
+                        "header": "Call this number",
+                        "body": ""
+                    }
+                ]
+            },
+            "enter": [
+                {
+                    "id": "cr-listexp-container",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "cr-listexp-container .reveal-item",
+                    "type": "staggerFrom",
+                    "duration": 0.3,
+                    "startTime": 0.8,
+                    "staggerOffset": 0.15,
+                    "props": {
+                        "left": "-575px"
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "cr-listexp-container",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "cr-listexp-container .reveal-item",
+                    "type": "staggerTo",
+                    "duration": 0.3,
+                    "startTime": 0.8,
+                    "staggerOffset": 0.15,
+                    "props": {
+                        "left": "-575px"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "creative2",
+            "bg_color": "#3eb2de",
+            "text": {
+                "header": "Audio 2.0 and Creative Policies",
+                "body": "<p>With audio ads on Web, Mobile and Tablet platforms, listeners have something to tap. That might be the audio tile or the companion display banner. Tapping these makes the user's Web browser point them to a specific landing page. That's why platform-specific audio ads are so valuable to clients. Even audio everywhere ads on Web, mobile and tablet.</p><p>But audio ads on connected home and connected car don't have the ability to browse the Web. That’s why Audio Everywhere is so valuable to clients. These ads can deliver on any platform that Pandora plays, even cars and fridges!</p><p>But with great reach, comes great responsibility. The calls to action for audio everywhere ads need special attention. They need to be appropriate for all platforms. That's because listeners can't tap or click banners on all devices.</p>",
+                "class": "align-center"
+            },
+            "enter": [
+                {
+                    "id": "img-bg2",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-bg3",
+                    "type": "from",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ],
+            "leave": [
+                {
+                    "id": "img-bg2",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                },
+                {
+                    "id": "img-bg3",
+                    "type": "to",
+                    "duration": 0.5,
+                    "startTime": 0.3,
+                    "props": {
+                        "autoAlpha": 0.0
+                    }
+                }
+            ]
+        }
+
+    ]
+}

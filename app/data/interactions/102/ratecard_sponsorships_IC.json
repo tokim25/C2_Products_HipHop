@@ -1,0 +1,94 @@
+{
+    "name": "Sponsorships",
+
+    "assetManifest": [
+        {"id": "sponsorshipstakeovers-bg-fixed", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-fixed.png"},
+        {"id": "sponsorshipstakeovers-bg-scrolling", "src": "assets/images/ratecard/sponsorshipstakeovers-bg-scrolling.png"},
+        {"id": "sponsorships-bg-bl", "src": "assets/images/splashpages/sponsorships-bg-bl.png"},
+        {"id": "sponsorships-bg-tr", "src": "assets/images/splashpages/sponsorships-bg-tr.png"},
+        {"id": "sponsorships", "src": "assets/images/splashpages/sponsorships.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#599bb7",
+        "highlightColor": "#FFFF66",
+        "accentColor": "#a1ebf0"
+    },
+
+    "randomize": true,
+
+    "zoomlevel": 47,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p>At Pandora, the term <b>Sponsorship</b> has two definitions:</p><ol><li><b>Sponsorship as an ad server priority:</b> Campaigns with this priority have start and end dates but no specific impression goals. Sponsorships have the highest priority in our ad server, DFP. That means that they can take a specified share of inventory, which is 100 percent.</li><li><b>Sponsorship as an amplified solution:</b> Pandora offers premium engagement-based solutions that enable advertisers to offer exclusive content and experiences, such as Genre Stations or Pandora One Sponsorships.</li></ol>",
+                "<p>In terms of the rate card, we’re referring to Sponsorship as an amplified solution.</p>",
+                "<p>This table identifies:</p><ul><li>Supported platforms</li><li>Sponsorship ad elements</li><li>Price</li><li>Sponsorship reservation procedure</li></ul>",
+                "<p>Sponsorships are lower in supply than our core ad products. That's why sponsorships require PY to reserve the impressions for the order’s flight.</p>",
+                "<p>You can request reservations using a system called <b>Matterhorn</b>. Matterhorn is an internal tool to reserve sponsorships. It's integrated with our inventory management tool. It's also streamlined to give visibility on available inventory and sponsorships booking. You’ll have a lesson to learn how to use this tool in the Pre-Sale course.</p>",
+                "<span class='instrux'><p>Navigate through the Sponsorships-Takeovers document that follows, then type in the answer to each question.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": [
+                "<p>Great job! With your knowledge of this sheet, you’ll now be able to reference Sponsorships to:</p><ul><li>Define Sponsorship as a Pandora amplified solution</li><li>Define Sponsorship as an ad server priority</li><li>Recognize that PYM reservation and approval is required before selling sponsorship products</li></ul>"
+            ]
+        }
+    },
+
+    "questions": [
+        {
+            "image": {
+                "fixed": "sponsorshipstakeovers-bg-fixed",
+                "scrolling": "sponsorshipstakeovers-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "This feature provides advertisers an opportunity to sponsor a popular cross-platform workout genre station for two weeks.",
+            "pattern": "Workout Genre Station",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Nope!",
+                    "body": "Tick-tock I’m watching the clock. I can’t wait til I get my workout on! Try again."
+                },
+                "correct": {
+                    "title": "You’re right!",
+                    "body": "You’re like a fire the world can’t tame!"
+                }
+                
+            }
+        },
+        {
+            "image": {
+                "fixed": "sponsorshipstakeovers-bg-fixed",
+                "scrolling": "sponsorshipstakeovers-bg-scrolling"
+            },
+            "type": "fill-in",
+            "text": "This is a cross-platform takeover that includes 100% open demographic share of voice of the Web + mobile front door units for a single day. This also includes mobile first impression banners as an added value.",
+            "pattern": "Front Door Takeover",
+            "highlights": {
+                "fixed":  {"x": 145, "y": 225, "width": 458, "height": 155},
+                "scrolling": {"x": 145, "y": 0, "width": 458, "height": 1228}
+            },
+            "result": "",
+            "feedback": {
+                "wrong": {
+                    "title": "Nah!",
+                    "body": "Try again! You’re tipping on that tightrope!"
+                },
+                "correct": {
+                    "title": "You got it!",
+                    "body": "Keep getting funky on the scene!"
+                }
+
+            }
+        }
+    ]
+}

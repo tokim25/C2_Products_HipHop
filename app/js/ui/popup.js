@@ -55,6 +55,7 @@ define( ["marionette", "app/vent", "text!templates/ui/popup.html"], function (Ma
             if ($.isArray(this.body)) {
                 this.body = this.body.slice(0);
                 this.multipleScreens = true;
+                //this.ui.title.hide();
             }
 
             _.each(this.buttons, function (button, i) {
@@ -65,11 +66,19 @@ define( ["marionette", "app/vent", "text!templates/ui/popup.html"], function (Ma
             }.bind(this));
 
             if (this.showTitle && this.ui.title != undefined && this.title != '') {
-                this.ui.title.html(this.title);
+                if(!this.multipleScreens) {
+                    this.ui.title.html(this.title);
+                } else {
+                    this.ui.title.html('Introduction');
+                }
+
             }
 
             if (this.ui.body != undefined && this.body != '') {
                 if (!this.multipleScreens) {
+                    if ($.isArray(this.body)) {
+                        this.body = this.body.join('');
+                    }
                     this.ui.body.html(this.body);
                 } else {
                     this.ui.body.html(this.body.shift());
@@ -91,6 +100,9 @@ define( ["marionette", "app/vent", "text!templates/ui/popup.html"], function (Ma
                 this.ui.title.html(textObj.header);
             }
             if (textObj.body) {
+                if ($.isArray(textObj.body)) {
+                    textObj.body = textObj.body.join('');
+                }
                 this.ui.body.html(textObj.body);
             }
         },
@@ -112,6 +124,7 @@ define( ["marionette", "app/vent", "text!templates/ui/popup.html"], function (Ma
         },
 
         lastScreen: function () {
+            this.ui.title.html(this.title);
             this.trigger('popup:last-screen');
         },
 

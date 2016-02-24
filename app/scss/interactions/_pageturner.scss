@@ -21,7 +21,7 @@
   width: 100vw;
   height: 100vh;
   max-width: $max-width;
-  //max-height: $max-height;
+  max-height: $max-height;
   @include horizontal-align();
   position: fixed;
   overflow: hidden;
@@ -62,7 +62,7 @@
   max-width: $max-width;
   max-height: $max-height;
   overflow: hidden;
-
+  pointer-events: none;
 }
 
 .pt-progress-container {

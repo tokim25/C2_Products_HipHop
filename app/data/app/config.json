@@ -1,7 +1,8 @@
 {
     "projectTitle": "The School of Hip Hop: Intro to Products",
     "projectID": "products",
-    "version": "Alpha 1.0",
+    "version": "Beta 1.0",
+    "schoolName": "Hip Hop",
     "JIRAEnabled": true,
     "inLMS": false,
     "LMSType": "SCORM",
@@ -11,7 +12,7 @@
     "defaultRole": "national",
     "alwaysShowIntro": false,
     "roleType": "",
-    "lockingMode": "open",
+    "lockingMode": "linear",
     "setAllComplete": false,
     "returnToMenuAfterInteraction": true,
     "returnToMenuAfterLastSubModule": true,
@@ -24,6 +25,16 @@
             "name": "Tracking",
             "path": "app/tracking/trackingmodule",
             "url": ""
+        },
+        {
+            "name": "Debug",
+            "path": "app/debug/debugmodule",
+            "url": ""
+        },
+        {
+            "name": "TA",
+            "path": "app/ta/tamodule",
+            "url": "data/app/ta.json"
         },
         {
             "name": "Jira",
@@ -47,7 +58,7 @@
         },
         {
             "name": "Menu",
-            "path": "app/menu/menumodule-dev",
+            "path": "app/menu/menumodule",
             "url": "data/app/menu.json"
         },
         {
@@ -82,29 +93,9 @@
 
     "modules--": [
         {
-            "name": "Tracking",
-            "path": "app/tracking/trackingmodule",
-            "url": ""
-        },
-        {
-            "name": "Menu",
-            "path": "app/menu/menumodule",
-            "url": "data/app/menu.json"
-        },
-        {
-            "name": "Nav",
-            "path": "app/nav/navmodule",
-            "url": "data/app/nav.json"
-        },
-        {
-            "name": "Intro",
-            "path": "app/intro/intromodule",
-            "url": "data/app/intro.json"
-        },
-        {
-            "name": "Conclusion",
-            "path": "app/conclusion/conclusionmodule",
-            "url": "data/app/conclusion.json"
+            "name": "TA",
+            "path": "app/ta/tamodule",
+            "url": "data/app/ta.json"
         }
     ]
 

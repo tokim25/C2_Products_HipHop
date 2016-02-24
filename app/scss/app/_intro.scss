@@ -1,5 +1,6 @@
 #intro-view {
   @extend %view;
+
 }
 
 .intro-container {
@@ -10,10 +11,23 @@
   }
 }
 
-.intro-rolechooser-container {
+.intro-elements {
+  @extend %view;
+}
+
+.intro-element {
+  position: absolute;
+}
+
+#intro-continue-button {
+  @include standard-button(white, 2.0em, #1fb7e7, '1fb7e7');
+}
+
+#intro-rolechooser-container {
   @include horizontal-align;
   width: 500px;
   top: 50%;
+  margin-top: -50px;
 
   & .intro-rolechooser-title {
     text-align: center;
@@ -56,6 +70,23 @@
       }
     }
   }
+}
+
+.intro-text {
+  font-family: $font-body;
+  text-transform: uppercase;
+  font-size: 3em;
+  color: white;
+  position: relative;
+  margin: 0px auto;
+  text-align: center;
+  font-weight: 900;
+  text-shadow: 0px 0px 6px rgba(0,0,0,.8);
+}
+
+#img-intro-record img{
+  position: absolute;
+  display: block;
 }
 
 

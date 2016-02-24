@@ -30,6 +30,11 @@
     background-position: bottom left, top right;
   }
 
+  &.bg-introquiz{
+    background: url(../assets/images/splashpages/introquiz-bg-bl.png) no-repeat, url(../assets/images/splashpages/introquiz-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+
   // 102
   &.bg-objectivesmatrix {
     background: url(../assets/images/splashpages/objectivesmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/objectivesmatrix-bg-tr.png) no-repeat;
@@ -145,16 +150,6 @@
 
   width: 500px;
   height: 400px;
-
-  /*&::before {
-    position: absolute;
-    background: url(../assets/images/ui/splashtitle-splatter-bg.png) no-repeat center center;
-    background-size: contain;
-    width: 500px;
-    height: 400px;
-    content: '';
-    mix-blend-mode: overlay;
-  }*/
 
   & .splash-title {
     @include horizontal-align;
