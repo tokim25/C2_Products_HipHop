@@ -28,7 +28,7 @@ require.config({
         json2 : 'lib/json2',
         apiwrapper : 'app/tracking/apiwrapper',
         preloadjs: 'lib/createjs/preloadjs-0.6.0.min',
-        soundjs: 'lib/createjs/soundjs-0.6.0.min',
+        soundjs: 'lib/createjs/soundjs-0.6.2.min',
         ScrollMagic: 'lib/ScrollMagic',
         'ScrollMagic.debug': 'lib/plugins/debug.addIndicators',
         'animation.gsap': 'lib/plugins/animation.gsap',
