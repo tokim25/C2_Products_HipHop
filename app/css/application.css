@@ -1087,28 +1087,32 @@ body {
   padding-left: 30px;
   position: relative;
   cursor: pointer;
-  margin-bottom: 12px; }
-  .menu-button p:hover {
-    margin-left: 5px;
+  margin-bottom: 12px;
+  transition: margin .2s; }
+  .menu-button:hover .menu-button-label {
     text-decoration: underline; }
-  .menu-button p {
+  .menu-button:hover {
+    margin-left: 5px; }
+  .menu-button .menu-button-label {
     transition: margin .2s;
     color: #333;
     font-family: "Avenir", sans-serif;
     font-size: 20px;
     font-weight: bold;
-    text-transform: uppercase; }
+    text-transform: uppercase;
+    pointer-events: none; }
   .menu-button .status-icon {
     position: absolute;
     left: 8px;
     top: -2px;
     width: 16px;
     height: 20px;
-    background: url("../assets/images/menu/menu-status-icons.png") no-repeat; }
+    background: url("../assets/images/menu/menu-status-icons.png") no-repeat;
+    pointer-events: none; }
   .menu-button.locked {
     cursor: default;
     pointer-events: none; }
-    .menu-button.locked p {
+    .menu-button.locked .menu-button-label {
       opacity: 0.6; }
     .menu-button.locked .status-icon {
       background-position: 0px -48px; }
