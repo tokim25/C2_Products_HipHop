@@ -1,0 +1,180 @@
+{
+    "name": "Advertiser Objectives Matrix",
+
+    "assetManifest": [
+        {"id": "objectivesmatrix-bg-fixed", "src": "assets/images/ratecard/objectivesmatrix-bg-fixed.png"},
+        {"id": "objectivesmatrix-bg-scrolling", "src": "assets/images/ratecard/objectivesmatrix-bg-scrolling.png"},
+        {"id": "objectivesmatrix-bg-bl", "src": "assets/images/splashpages/objectivesmatrix-bg-bl.png"},
+        {"id": "objectivesmatrix-bg-tr", "src": "assets/images/splashpages/objectivesmatrix-bg-tr.png"},
+        {"id": "objectivesmatrix", "src": "assets/images/splashpages/objectivesmatrix.png"}
+    ],
+
+    "colors": {
+        "backgroundColor": "#77bdbd",
+        "highlightColor": "#6324bc",
+        "accentColor": "#ff61bd"
+    },
+
+    "randomize": true,
+
+    "zoomlevel": 45,
+
+    "text": {
+        "splash": {
+            "header": "Directions",
+            "body": [
+                "<p>At Pandora, we have more than 250 ad products. Your pod needs to work together to match the client’s advertising objectives with the best ad products to meet their needs.</p>",
+                "<p>The Ad Product Feature & Reference Guide helps you to connect the best products that meet your client’s business objectives. This document connects our products with the core messaging, advertiser objectives and competitive products out there in the market.</p>",
+                "<span class='instrux'><p>Now here’s your chance to use it! Explore this document to answer each question.</p></span>"
+            ]
+        },
+        "conclusion": {
+            "header": "Conclusion",
+            "body": ["<p>To get the latest version of the Ad Product Feature & Reference Guide, click <a href='https://pandora.my.salesforce.com/sfc/#version?selectedVersionId=06840000001tCgG' target='_blank'>here</a> and subscribe to this document. You can also use this alongside the individual product guides for each of our ad products.</p>"]
+        }
+    },
+
+    "questions": [
+        {
+            "image": {
+                "fixed": "objectivesmatrix-bg-fixed",
+                "scrolling": "objectivesmatrix-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "Which ad product is being described? This IAB-solution ad product is an easy, efficient way to extend audio across all platforms: Web, Mobile, Tablet, Connected Home and Connected Car. This ad product lives across every Pandora platform; woven seamlessly into the listening experience of Pandora's native environment",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "Audio Everywhere",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "Boom shaka laka!",
+                        "body": "Terrestrial radio may have more spots per hour than we do, but we cut through the noise with our audio inventory with better targeting capabilities and a display component!"
+                    }
+                },
+                {
+                    "text": "Display: Standard Solutions",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Ehhh… no.",
+                        "body": "Re-read the question, homey. We’re talking audio products!"
+                    }
+                },
+                {
+                    "text": "Sponsored Listening",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again, homeslice.",
+                        "body": "Sponsored Listening provides a reward-based interaction delivered within a mobile display banner. Advertisers can reward listeners with 1 hour of uninterrupted music after interacting with the brand for 15 seconds by watching video, interacting with slide gallery or a 360 spotlight rich media. We’re looking for an audio product that can extra across all platforms!"
+                    }
+                },
+                {
+                    "text": "Pandora One Sponsorship",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nah, try again.",
+                        "body": "Pandora One Sponsorships reward listeners with a 7-Day trial period of P1 experience on Web, Mobile, and Tablet. We’re looking for a solution that runs across all our platforms."
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "objectivesmatrix-bg-fixed",
+                "scrolling": "objectivesmatrix-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "Your client is a hotel who wants to connect with Pandora listeners that are loyal to their brand. Their goal is to put more heads into their beds by converting impressions into reservations on their Web site. They want to do this only with a 300x250 display ad running on all of Pandora’s platforms. Which ad product best fits their needs?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "Display Everywhere",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "You’re heating up!",
+                        "body": "Display Everywhere is an easy, cost-efficient way to reach this client’s audience across all of Pandora’s touchpoints. And, because it’s a direct response - or <b>DR</b> - ad product, we can even point the display banner to the hotel’s landing page to drive traffic to their registration page."
+                    }
+                },
+                {
+                    "text": "Mobile Audio",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nah, homey.",
+                        "body": "Although Mobile Audio includes a guaranteed companion display banner and audio tile, this client is looking use only their display creative and across more than just the mobile platform. Try again!"
+                    }
+                },
+                {
+                    "text": "Video Everywhere",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "What, no way!",
+                        "body": "This client specifically requested to use their 300x250 display creative and they don’t have video creative to run. And although video products are great for branding, they aren’t the best for direct response, which is what this client is looking to accomplish. Try again!"
+                    }
+                },
+                {
+                    "text": "Mobile Welcome Interstitial",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Ehhhhh. No.",
+                        "body": "This product is a great way to capture a listener’s attention as soon as they open our app, but it’s also only for mobile platforms. This client is looking to run across all of Pandora’s platforms. Try again!"
+                    }
+                }
+            ]
+        },
+        {
+            "image": {
+                "fixed": "objectivesmatrix-bg-fixed",
+                "scrolling": "objectivesmatrix-bg-scrolling"
+            },
+            "type": "choice",
+            "text": "Frita, a water filtration company, is looking to build consideration of their products, specifically with athletes. That’s why they’ve partnered with an NBA all-star to build a fully customized workout station with his favorite songs. Which ad product best fits their needs?",
+            "pattern": 0,
+            "highlights": {
+                "fixed":  {"x": 1046, "y": 211, "width": "1453", "height": "294"},
+                "scrolling": {}
+            },
+            "choices": [
+                {
+                    "text": "Mixtape",
+                    "result": "correct",
+                    "feedback": {
+                        "title": "You’re on fire!",
+                        "body": "Mixtapes offer advertisers full control over music playing on their brand station, without having to secure special rights. That way, the NBA all-star can choose 80 to 100 of his favorite tracks that best represent Frita and his own personal brand!"
+                    }
+                },
+                {
+                    "text": "Genome Station",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Nuh uh.",
+                        "body": "Good news is that genome stations are a great way to build brand awareness for Frita, since all they have to do is pick 4 to 5 station seeds. The bad news is, Frita and the NBA all-star wanted to customize what songs would go into this workout station. Try again!"
+                    }
+                },
+                {
+                    "text": "Genre Sponsorship",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again, homey.",
+                        "body": "We have sweet workout stations that Frita can sponsor, but they want to customize what songs go into this station. There’s gotta be a better solution for them. Try again."
+                    }
+                },
+                {
+                    "text": "Pandora One Sponsorship",
+                    "result": "wrong",
+                    "feedback": {
+                        "title": "Try again!",
+                        "body": "Pandora One Sponsorships are a great way to provide a positive brand experience, but it doesn’t help put the NBA all-star’s jams into listener’s ears! Try again."
+                    }
+                }
+            ]
+        }
+    ]
+}
