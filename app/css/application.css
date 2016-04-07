@@ -3004,7 +3004,8 @@ body {
   overflow-x: auto; }
   .spreadsheet-zoom-container .spreadsheet-fixed {
     position: absolute;
-    width: 3000px; }
+    width: 3000px;
+    overflow-y: scroll; }
   .spreadsheet-zoom-container .spreadsheet-scrolling {
     position: absolute;
     width: 3000px;
