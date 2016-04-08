@@ -55,7 +55,7 @@ a img {
 article, aside, details, figcaption, figure, footer, header, hgroup, main, menu, nav, section, summary {
   display: block; }
 
-.module-title, .unselectable, .cassette-container .cassette-case-container .cassette-case p {
+.standard-button, .main-button, .popup-button, #intro-continue-button, .nav-info-container .help-popup .popup-button, .blob1-popup .popup-button, .blob1-popup.correct .popup-button, .blob2-popup .popup-button, .blob3-popup .popup-button, .blob4-popup .popup-button, .correct.blob2-popup .popup-button, .correct.blob3-popup .popup-button, .correct.blob4-popup .popup-button, .module-title, .unselectable, .cassette-container .cassette-case-container .cassette-case p {
   -moz-user-select: -moz-none;
   -khtml-user-select: none;
   -webkit-user-select: none;

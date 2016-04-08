@@ -47,6 +47,8 @@
   pointer-events: all;
   transition: all 0.3s;
 
+  @extend %unselectable;
+
   cursor: pointer;
 }
 
