@@ -7,9 +7,9 @@
   height: 100vh;
   max-width: $max-width;
   max-height: $max-height;
-
+  top: 0px;
   overflow: hidden;
-  position: relative;
+  position: fixed;
   background-color: $overlay-color;
   text-align: center;
 }
