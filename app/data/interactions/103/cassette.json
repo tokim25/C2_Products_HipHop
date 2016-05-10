@@ -58,10 +58,9 @@
             "subheader": "What Pandora ad products can be third party served?",
             "body": [
                 "<p>Only three out of the five Pandora platforms support ad products that can be third party served. Click on each ad product to see an example from our advertising.pandora.com site.</p>",
-                "<p>Note: Not all the products listed may be a part of your sales channel product mix. That’s okay.</p>",
-                "<p><b>Web Platform</b></p><ul><li><a href='http://advertising.pandora.com/product/banner-2/' target='_blank'>300x250 & 300x600 Web Banners</a></li><li><a href='http://advertising.pandora.com/product/auto-play-video/' target='_blank'>Web Auto-Play Video (via VAST or VPAID Tags)</a></li><li><a href='http://advertising.pandora.com/product/animated-overlay/' target='_blank'>Animated Overlay</a></li><li><a href='http://advertising.pandora.com/product/billboard/' target='_blank'>Billboard</a></li></ul>",
-                "<p><b>Mobile Platform</b></p><ul><li><a href='http://advertising.pandora.com/product/banner-2/' target='_blank'>300x250 Mobile Banners</a></li><li><a href='http://advertising.pandora.com/product/auto-play-video/' target='_blank'>Auto-Play Video (via customized VAST Tags)</a></li></ul>",
-                "<p><b>Tablet Platform</b></p><ul><li><a href='http://advertising.pandora.com/product/banner-2/' target='_blank'>300x250 Tablet Banner</a></li><li><a href='http://advertising.pandora.com/product/auto-play-video/' target='_blank'>Auto-Play Video (via customized VAST Tags)</a></li></ul>"
+                "<p>Note: Not all the products listed may be a part of your sales channel product mix. That’s okay. Connect with your team to learn more.</p>",
+                "<p><b>Web Platform</b></p><ul><li><a href='http://advertising.pandora.com/solution/banner/' target='_blank'>300x250 & 300x600 Web Banners</a></li><li><a href='http://advertising.pandora.com/solution/video/' target='_blank'>Video Ads (via VAST or VPAID Tags)</a></li><li><a href='http://advertising.pandora.com/solution/billboard/'target='_blank'>Billboard</a></li></ul>",
+                "<p><b>Mobile/Tablet Platforms</b></p><ul><li><a href='http://advertising.pandora.com/solution/banner/'target='_blank'>Display Banners</a></li><li><a href='http://advertising.pandora.com/solution/video/'target='_blank' target='_blank'>Video Ads (via customized VAST Tags)</a></li></ul>"
             ]
         },
         {
@@ -69,7 +68,7 @@
             "header": "Third Party No Dice",
             "subheader": "What Pandora ad products cannot be third party served?",
             "body": [
-                "<p>Audio spots and audio tiles are native to Pandora and cannot be third party served. These are examples of native ad products that are unique to Pandora. That's why we'll always traffic these products directly DFP. Another example of native ad products are Cost Per Engagement products, like Promoted Listing.</p>",
+                "<p><b>Audio spots</b> and <b>audio tiles</b> are native to Pandora and cannot be third party served. These are examples of native ad products that are unique to Pandora. That's why we'll always traffic these products directly DFP. Another example of native ad products are Cost Per Engagement products, like Promoted Listing.</p>",
                 "<p>Even though they can't serve these ads using a third party server, clients can still track them. Clients can send you third party tags just to track how their ad is delivering with their ad server. This is important, since clients may ask us to use their delivery numbers to bill.</p>"
             ]
         },
