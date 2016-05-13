@@ -6,6 +6,10 @@
     top: 0px;
     overflow: hidden;
     position: fixed;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    transform: translateX(-50%);
     background-color: #683c7c;
     text-align: center;
 }
