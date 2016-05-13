@@ -3,9 +3,9 @@
     height: 100vh;
     max-width: 1500px;
     max-height: 900px;
-
+    top: 0px;
     overflow: hidden;
-    position: relative;
+    position: fixed;
     background-color: #683c7c;
     text-align: center;
 }
