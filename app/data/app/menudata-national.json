@@ -41,7 +41,7 @@
                     "title": "Advertiser Objectives Matrix",
                     "moduleName": "ObjectivesMatrix",
                     "path": "interactions/ratecard/module",
-                    "url": "data/interactions/102/ratecard_objectivesmatrix_AS.json",
+                    "url": "data/interactions/102/ratecard_objectivesmatrix.json",
                     "status": 0,
                     "points": 10
                 },

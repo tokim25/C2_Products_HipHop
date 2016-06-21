@@ -116,7 +116,7 @@
             "bg_color": "#5bbcc8",
             "text": {
                 "header": "Overview",
-                "body": "<p>If revenue is our oxygen, then we can think of audio ads as the lifeblood of Pandora. Audio ads reach all five of our platforms. It’s also what makes us so appealing to traditional broadcast radio media buyers. We also have a limited supply of audio ads. And the demand for them are super high.</p><p>We’ve developed several audio products that cater to the business objectives of various clients. How? First, we had to figure out <b>what does a typical hour of advertising should look and sound like on Pandora</b>. Second, we had to figure out <b>the features for each of our platforms</b>. We took all this information to figure out the best way to create and deliver audio ads.</p><p>In this course, we’ll explore how our audio products and our ad delivery work together. We call this <b>Audio 2.0</b>. We designed it to provide the best listener experience and advertiser experience possible.</p>",
+                "body": "<p>If revenue is our oxygen, then we can think of audio ads as the lifeblood of Pandora. Audio ads reach all five of our platforms. It’s also what makes us so appealing to traditional broadcast radio media buyers. We also have a limited supply of audio ads. And the demand for them are super high.</p><p>We’ve developed several audio products that cater to the business objectives of various clients. How? First, we had to figure out <b>what does a typical hour of advertising look and sound like on Pandora</b>. Second, we had to figure out the features for each of our platforms. We took all this information to figure out the best way to create and deliver audio ads. Second, we had to figure out <b>the features for each of our platforms</b>. We took all this information to figure out the best way to create and deliver audio ads.</p><p>In this course, we’ll explore how our audio products and our ad delivery work together. We call this <b>Audio 2.0</b>. We designed it to provide the best listener experience and advertiser experience possible.</p>",
                 "class": "align-center-wide"
             },
             "enter": [
@@ -165,7 +165,7 @@
             "bg_color": "#3eb2de",
             "text": {
                 "header": "What is Audio 2.0?",
-                "body": "<p>Audio 2.0 is the sum of two parts. Audio 2.0 is:</p><ul><li>Pandora’s multi-spot audio delivery system</li><li>Pandora audio call to action policies that are optimized for all of our platforms</li></ul><p>Audio 2.0 is uniquely Pandora, and it’s what sets up apart from our competition. Let’s explore both facets of Audio 2.0, and how it impacts your conversations with your client.</p>",
+                "body": "<p>Audio 2.0 is the sum of two parts. Audio 2.0 is:</p><ul><li>Pandora’s multi-spot audio delivery system</li><li>Pandora audio call to action policies that are optimized for all of our platforms</li></ul><p>Audio 2.0 is uniquely Pandora, and it’s what sets us apart from our competition. Let’s explore both facets of Audio 2.0, and how it impacts your conversations with your client.</p>",
                 "class": "align-left"
             },
 
@@ -217,7 +217,7 @@
             "bg_color": "#2178ca",
             "text": {
                 "header": "Multi-Spot Audio Delivery System",
-                "body": "<p>In the dark ages of Audio 1.0, all of our audio ads delivered to listeners in what was called an island slot. An <b>island slot</b> is one audio ad delivery per ad break on a Pandora station.</p><p>In the typical ad load for one hour of listening, listeners would hear an average of five audio ad products every 11 minutes. In these island slots, any audio ad product could be delivered to the listener.</p><p>But what did this mean for audio products like audio everywhere or platform-specific audio? Whether clients bought one or the other, the benefits were pretty much the same.</p>",
+                "body": "<p>In the dark ages of Audio 1.0, all of our audio ads delivered to listeners in what was called an island slot. An <b>island slot</b> is one audio ad delivery per ad break on a Pandora station.</p><p>In the typical ad load for one hour of listening, listeners would hear an average of five audio ad products every 11 minutes. In these island slots, any audio ad product could be delivered to the listener.</p>",
                 "class": "align-right"
             },
             "enter": [
@@ -268,7 +268,7 @@
             "bg_color": "#2178ca",
             "text": {
                 "header": "Multi-Spot Audio Delivery System",
-                "body": "<p>Let's say you're listening to Pandora on their iPhone. You would always get an audio ad, tile and companion banner in every island slot. Even though the audio everywhere companion banner is non-guaranteed.</p><p>So what, right? Why does that matter?</p><p>Let's make it simple. We weren't delivering audio ads to make platform-specific audio's features more valuable. The features and benefits were too close between audio everywhere and platform-specific audio. The only difference was that audio everywhere worked on all platforms. Although, this meant some platforms couldn't show the audio everywhere display banner, like fridges.</p>",
+                "body": "<p>But what did this mean for audio products like audio everywhere or platform-specific audio? Whether clients bought one or the other, the benefits were pretty much the same.</p><p>Let's say you're listening to Pandora on your iPhone. You would always get an audio ad, tile and companion banner in every island slot. Even though the audio everywhere companion banner is non-guaranteed.</p><p>So what, right? Why does that matter?</p>",
                 "class": "align-left"
             },
             "enter": [
@@ -319,7 +319,7 @@
             "bg_color": "#5bbcc8",
             "text": {
                 "header": "What Does It Mean?",
-                "body": "<p>But what did this mean for audio products like audio everywhere or platform-specific audio? Whether clients bought one or the other, the benefits were pretty much the same. </p><p>Let's say you're listening to Pandora on their iPhone. You would always get an audio ad, tile <b>and companion banner</b> in every island slot. Even though the audio everywhere companion banner is non-guaranteed. </p><p>So what, right? Why does that matter?</p><p>Let's make it simple. We weren't delivering audio ads to make platform-specific audio's features more valuable. The features and benefits were too close between audio everywhere and platform-specific audio. The only difference was that audio everywhere worked on all platforms. Although, this meant some platforms couldn't show the audio everywhere display banner, like fridges. </p>",
+                "body": "<p>Let's make it simple. We weren't delivering audio ads to make platform-specific audio's features more valuable. The features and benefits were too close between audio everywhere and platform-specific audio. The only difference was that audio everywhere worked on all platforms. Although, this meant some platforms couldn't show the audio everywhere display banner, like fridges.</p>",
                 "class": "align-center-wide"
             },
             "enter": [

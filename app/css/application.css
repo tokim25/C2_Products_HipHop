@@ -55,7 +55,7 @@ a img {
 article, aside, details, figcaption, figure, footer, header, hgroup, main, menu, nav, section, summary {
   display: block; }
 
-.module-title, .unselectable, .cassette-container .cassette-case-container .cassette-case p {
+.standard-button, .main-button, .popup-button, #intro-continue-button, .nav-info-container .help-popup .popup-button, .blob1-popup .popup-button, .blob1-popup.correct .popup-button, .blob2-popup .popup-button, .blob3-popup .popup-button, .blob4-popup .popup-button, .correct.blob2-popup .popup-button, .correct.blob3-popup .popup-button, .correct.blob4-popup .popup-button, .module-title, .unselectable, .cassette-container .cassette-case-container .cassette-case p {
   -moz-user-select: -moz-none;
   -khtml-user-select: none;
   -webkit-user-select: none;
@@ -191,7 +191,7 @@ body {
   position: fixed;
   overflow: hidden; }
 
-.nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #ta-view, #winfocus-container, .splash-view, .splash-bg-elements, #introqz-view, #video-view, #cassette-view, .cassette-bg-elements, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view, #coregame-view {
+#debug-view, .nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #ta-view, #winfocus-container, .splash-view, .splash-bg-elements, #introqz-view, #video-view, #cassette-view, .cassette-bg-elements, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view, #coregame-view {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -248,6 +248,50 @@ body {
     left: -23px;
     top: -25px;
     z-index: -1; }
+
+.form-button {
+  padding: 4px 15px;
+  background: #0083c4;
+  /* Old browsers */
+  background: -moz-linear-gradient(top, #0083c4 0%, #0070A8 100%);
+  /* FF3.6+ */
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #0083c4), color-stop(100%, #0070A8));
+  /* Chrome,Safari4+ */
+  background: -webkit-linear-gradient(top, #0083c4 0%, #0070A8 100%);
+  /* Chrome10+,Safari5.1+ */
+  background: -o-linear-gradient(top, #0083c4 0%, #0070A8 100%);
+  /* Opera 11.10+ */
+  background: -ms-linear-gradient(top, #0083c4 0%, #0070A8 100%);
+  /* IE10+ */
+  background: linear-gradient(to bottom, #0083c4 0%, #0070a8 100%);
+  /* W3C */
+  -moz-border-radius: 6px;
+  -webkit-border-radius: 6px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  color: white;
+  font-family: "Avenir", sans-serif;
+  font-size: 18px;
+  cursor: pointer;
+  bottom: 25px;
+  right: 25px;
+  float: right;
+  margin-left: 15px; }
+  .form-button:hover {
+    background: #006191;
+    /* Old browsers */
+    background: -moz-linear-gradient(top, #006191 0%, #004e75 100%);
+    /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #006191), color-stop(100%, #004e75));
+    /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #006191 0%, #004e75 100%);
+    /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #006191 0%, #004e75 100%);
+    /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #006191 0%, #004e75 100%);
+    /* IE10+ */
+    background: linear-gradient(to bottom, #006191 0%, #004e75 100%);
+    /* W3C */ }
 
 .menu-ibutton {
   background: url(../assets/images/ui/icons.png) no-repeat;
@@ -400,7 +444,8 @@ body {
   height: 30px;
   cursor: pointer;
   position: absolute !important;
-  cursor: pointer; }
+  cursor: pointer;
+  pointer-events: all; }
   .close-x-button.enabled {
     pointer-events: all !important; }
   .close-x-button:hover.enabled {
@@ -554,8 +599,9 @@ body {
   height: 100vh;
   max-width: 1500px;
   max-height: 900px;
+  top: 0px;
   overflow: hidden;
-  position: relative;
+  position: fixed;
   background-color: #683c7c;
   text-align: center; }
 
@@ -646,6 +692,145 @@ body {
   100% {
     opacity: 0;
     width: 0px; } }
+#debug-view {
+  pointer-events: none; }
+  #debug-view .debug-popup {
+    left: 50%;
+    margin-left: -312px;
+    top: 100px;
+    width: 625px;
+    background: rgba(255, 255, 255, 0.8);
+    -moz-border-radius: 12px;
+    -webkit-border-radius: 12px;
+    border-radius: 12px; }
+    #debug-view .debug-popup .content {
+      padding: 20px; }
+    #debug-view .debug-popup p {
+      color: #444;
+      font-size: 1.8em;
+      font-family: "Avenir", sans-serif; }
+    #debug-view .debug-popup input, #debug-view .debug-popup select {
+      width: 400px;
+      height: 30px;
+      border: 1px solid #333;
+      -moz-border-radius: 4px;
+      -webkit-border-radius: 4px;
+      border-radius: 4px;
+      color: #555;
+      background: white;
+      font-size: 1.8em;
+      box-sizing: border-box;
+      padding: 0 10px;
+      float: left; }
+    #debug-view .debug-popup h1 {
+      color: #000;
+      font-family: "Avenir", sans-serif;
+      font-weight: bold;
+      font-size: 3.0em;
+      margin-top: 0; }
+    #debug-view .debug-popup hr {
+      margin: 10px 0; }
+    #debug-view .debug-popup .close-x-button {
+      pointer-events: all; }
+    #debug-view .debug-popup .debug-label-row .debug-fold-arrow {
+      background: url(../assets/images/ui/debug-arrow.png);
+      position: absolute;
+      right: 20px;
+      width: 18px;
+      height: 18px;
+      -webkit-transform: rotate(90deg);
+      -moz-transform: rotate(90deg);
+      -ms-transform: rotate(90deg);
+      -o-transform: rotate(90deg);
+      transform: rotate(90deg);
+      transition: all 0.3s;
+      cursor: pointer; }
+      #debug-view .debug-popup .debug-label-row .debug-fold-arrow.expanded {
+        -webkit-transform: rotate(0deg);
+        -moz-transform: rotate(0deg);
+        -ms-transform: rotate(0deg);
+        -o-transform: rotate(0deg);
+        transform: rotate(0deg); }
+    #debug-view .debug-popup .debug-label-row .debug-label {
+      font-weight: 700;
+      margin: 10px 0; }
+    #debug-view .debug-popup #row-toggle-all {
+      height: 20px;
+      text-align: right; }
+    #debug-view .debug-popup #debug-toggle-all {
+      display: inline-block;
+      color: #325cc6;
+      font-size: 16px;
+      font-family: "Avenir", sans-serif;
+      line-height: 120%;
+      text-decoration: none;
+      padding: 3px 5px;
+      font-weight: 500; }
+      #debug-view .debug-popup #debug-toggle-all:hover {
+        background: rgba(0, 0, 0, 0.2);
+        -moz-border-radius: 4px;
+        -webkit-border-radius: 4px;
+        border-radius: 4px; }
+    #debug-view .debug-popup .debug-row {
+      height: 30px; }
+      #debug-view .debug-popup .debug-row#row-mark-individual, #debug-view .debug-popup .debug-row#row-change-role {
+        text-align: right; }
+      #debug-view .debug-popup .debug-row#row-mark-all {
+        text-align: left; }
+      #debug-view .debug-popup .debug-row .debug-link {
+        display: inline-block;
+        font-size: 1.6em;
+        font-family: "Avenir", sans-serif;
+        line-height: 120%;
+        padding: 5px 10px;
+        margin: 0px;
+        font-weight: 500;
+        text-decoration: none;
+        background: #57a0c4;
+        /* Old browsers */
+        background: -moz-linear-gradient(top, #57a0c4 0%, #5195b7 100%);
+        /* FF3.6+ */
+        background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #57a0c4), color-stop(100%, #5195b7));
+        /* Chrome,Safari4+ */
+        background: -webkit-linear-gradient(top, #57a0c4 0%, #5195b7 100%);
+        /* Chrome10+,Safari5.1+ */
+        background: -o-linear-gradient(top, #57a0c4 0%, #5195b7 100%);
+        /* Opera 11.10+ */
+        background: -ms-linear-gradient(top, #57a0c4 0%, #5195b7 100%);
+        /* IE10+ */
+        background: linear-gradient(to bottom, #57a0c4 0%, #5195b7 100%);
+        /* W3C */
+        -moz-border-radius: 6px;
+        -webkit-border-radius: 6px;
+        border-radius: 6px;
+        border: 1px solid #333;
+        color: white;
+        cursor: pointer;
+        bottom: 25px;
+        right: 25px;
+        margin: 0 2px; }
+        #debug-view .debug-popup .debug-row .debug-link:hover {
+          background: #3c87ac;
+          /* Old browsers */
+          background: -moz-linear-gradient(top, #3c87ac 0%, #3e7997 100%);
+          /* FF3.6+ */
+          background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #3c87ac), color-stop(100%, #3e7997));
+          /* Chrome,Safari4+ */
+          background: -webkit-linear-gradient(top, #3c87ac 0%, #3e7997 100%);
+          /* Chrome10+,Safari5.1+ */
+          background: -o-linear-gradient(top, #3c87ac 0%, #3e7997 100%);
+          /* Opera 11.10+ */
+          background: -ms-linear-gradient(top, #3c87ac 0%, #3e7997 100%);
+          /* IE10+ */
+          background: linear-gradient(to bottom, #3c87ac 0%, #3e7997 100%);
+          /* W3C */ }
+      #debug-view .debug-popup .debug-row #debug-unlock, #debug-view .debug-popup .debug-row #debug-next-ques, #debug-view .debug-popup .debug-row #debug-prev-ques {
+        float: right; }
+
+#debug-scrim {
+  background: rgba(0, 0, 0, 0.3);
+  pointer-events: none; }
+
 #nav-view {
   position: absolute;
   left: 0px;
@@ -903,28 +1088,32 @@ body {
   padding-left: 30px;
   position: relative;
   cursor: pointer;
-  margin-bottom: 12px; }
-  .menu-button p:hover {
-    margin-left: 5px;
+  margin-bottom: 12px;
+  transition: margin .2s; }
+  .menu-button:hover .menu-button-label {
     text-decoration: underline; }
-  .menu-button p {
+  .menu-button:hover {
+    margin-left: 5px; }
+  .menu-button .menu-button-label {
     transition: margin .2s;
     color: #333;
     font-family: "Avenir", sans-serif;
     font-size: 20px;
     font-weight: bold;
-    text-transform: uppercase; }
+    text-transform: uppercase;
+    pointer-events: none; }
   .menu-button .status-icon {
     position: absolute;
     left: 8px;
     top: -2px;
     width: 16px;
     height: 20px;
-    background: url("../assets/images/menu/menu-status-icons.png") no-repeat; }
+    background: url("../assets/images/menu/menu-status-icons.png") no-repeat;
+    pointer-events: none; }
   .menu-button.locked {
     cursor: default;
     pointer-events: none; }
-    .menu-button.locked p {
+    .menu-button.locked .menu-button-label {
       opacity: 0.6; }
     .menu-button.locked .status-icon {
       background-position: 0px -48px; }
@@ -1365,22 +1554,20 @@ body {
       height: 40px; }
     .nav-info-container .role-selection-popup .role-selection-button {
       padding: 4px 15px;
-      background: #ccc;
+      background: #57a0c4;
       /* Old browsers */
-      background: -moz-linear-gradient(top, #ccc 0%, #999 100%);
+      background: -moz-linear-gradient(top, #57a0c4 0%, #5195b7 100%);
       /* FF3.6+ */
-      background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #ccc), color-stop(100%, #999));
+      background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #57a0c4), color-stop(100%, #5195b7));
       /* Chrome,Safari4+ */
-      background: -webkit-linear-gradient(top, #ccc 0%, #999 100%);
+      background: -webkit-linear-gradient(top, #57a0c4 0%, #5195b7 100%);
       /* Chrome10+,Safari5.1+ */
-      background: -o-linear-gradient(top, #ccc 0%, #999 100%);
+      background: -o-linear-gradient(top, #57a0c4 0%, #5195b7 100%);
       /* Opera 11.10+ */
-      background: -ms-linear-gradient(top, #ccc 0%, #999 100%);
+      background: -ms-linear-gradient(top, #57a0c4 0%, #5195b7 100%);
       /* IE10+ */
-      background: linear-gradient(to bottom, #cccccc 0%, #999999 100%);
+      background: linear-gradient(to bottom, #57a0c4 0%, #5195b7 100%);
       /* W3C */
-      filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='$color1', endColorstr='$color2',GradientType=0 );
-      /* IE6-9 */
       -moz-border-radius: 6px;
       -webkit-border-radius: 6px;
       border-radius: 6px;
@@ -1394,22 +1581,20 @@ body {
       float: right;
       margin-left: 15px; }
       .nav-info-container .role-selection-popup .role-selection-button:hover {
-        background: #ddd;
+        background: #3c87ac;
         /* Old browsers */
-        background: -moz-linear-gradient(top, #ddd 0%, #a2a2a2 100%);
+        background: -moz-linear-gradient(top, #3c87ac 0%, #3e7997 100%);
         /* FF3.6+ */
-        background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #ddd), color-stop(100%, #a2a2a2));
+        background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #3c87ac), color-stop(100%, #3e7997));
         /* Chrome,Safari4+ */
-        background: -webkit-linear-gradient(top, #ddd 0%, #a2a2a2 100%);
+        background: -webkit-linear-gradient(top, #3c87ac 0%, #3e7997 100%);
         /* Chrome10+,Safari5.1+ */
-        background: -o-linear-gradient(top, #ddd 0%, #a2a2a2 100%);
+        background: -o-linear-gradient(top, #3c87ac 0%, #3e7997 100%);
         /* Opera 11.10+ */
-        background: -ms-linear-gradient(top, #ddd 0%, #a2a2a2 100%);
+        background: -ms-linear-gradient(top, #3c87ac 0%, #3e7997 100%);
         /* IE10+ */
-        background: linear-gradient(to bottom, #dddddd 0%, #a2a2a2 100%);
-        /* W3C */
-        filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='$color1', endColorstr='$color2',GradientType=0 );
-        /* IE6-9 */ }
+        background: linear-gradient(to bottom, #3c87ac 0%, #3e7997 100%);
+        /* W3C */ }
     .nav-info-container .role-selection-popup #help-user-role {
       width: 310px;
       height: 34px;
@@ -1703,7 +1888,7 @@ body {
     cursor: pointer;
     position: absolute;
     right: 250px;
-    bottom: 300px; }
+    bottom: 285px; }
     .blob1-popup .popup-button:hover {
       color: #fefefe;
       -webkit-transform: scale(1.1, 1.1);
@@ -2820,7 +3005,8 @@ body {
   overflow-x: auto; }
   .spreadsheet-zoom-container .spreadsheet-fixed {
     position: absolute;
-    width: 3000px; }
+    width: 3000px;
+    overflow-y: scroll; }
   .spreadsheet-zoom-container .spreadsheet-scrolling {
     position: absolute;
     width: 3000px;

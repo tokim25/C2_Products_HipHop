@@ -17,7 +17,7 @@
 
     "randomize": true,
 
-    "zoomlevel": 46,
+    "zoomlevel": 49,
 
     "text": {
         "splash": {
@@ -99,7 +99,7 @@
                     "text": "10 percent",
                     "result": "correct",
                     "feedback": {
-                        "title": "Hey ya! I think you got it!",
+                        "title": "Hey ya, you got it!",
                         "body": "The rate card helps calculate each product's discount threshold. Rates below that threshold negatively affect on your Deal Score. This score calculates the difference between the expected revenue from your planned rates and the expected revenue from discount threshold rates. You can see this in Slingshot while you build your media plan. If your <b>Deal Score</b> is negative, submit the plan to PYM for approval."
                     }
                 },

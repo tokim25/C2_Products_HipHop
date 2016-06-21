@@ -1,9 +1,9 @@
 {
     "projectTitle": "The School of Hip Hop: Intro to Products",
     "projectID": "products",
-    "version": "Beta 1.0",
+    "version": "Beta 2.1",
     "schoolName": "Hip Hop",
-    "JIRAEnabled": false,
+    "JIRAEnabled": true,
     "inLMS": false,
     "LMSType": "SCORM",
     "hasIntro": true,
@@ -24,6 +24,11 @@
         {
             "name": "Tracking",
             "path": "app/tracking/trackingmodule",
+            "url": ""
+        },
+        {
+            "name": "Debug",
+            "path": "app/debug/debugmodule",
             "url": ""
         },
         {
@@ -72,6 +77,7 @@
         "label": "Hey Rocker! To get started, choose your role and enter your name:",
         "roles": [
             {"id": "national", "title": "National Account Strategist"},
+            {"id": "national", "title": "Non-Client Services"},
             {"id": "national", "title": "Local Account Strategist"},
             {"id": "national", "title": "National Campaign Specialist"},
             {"id": "local", "title": "Local Campaign Specialist"},

@@ -195,19 +195,24 @@
   position: relative;
   cursor: pointer;
   margin-bottom: 12px;
+  transition: margin .2s;
 
-  & p:hover {
-    margin-left: 5px;
+  &:hover .menu-button-label{
     text-decoration: underline;
   }
-  & p {
+
+  &:hover {
+    margin-left: 5px;
+  }
+
+  & .menu-button-label {
     transition: margin .2s;
     color: #333;
     font-family: $font-body;
     font-size: 20px;
     font-weight: bold;
     text-transform: uppercase;
-
+    pointer-events: none;
   }
 
   & .status-icon {
@@ -217,10 +222,11 @@
     width: 16px;
     height: 20px;
     background: url('../assets/images/menu/menu-status-icons.png') no-repeat;
+    pointer-events: none;
   }
 
   &.locked {
-    & p {
+    & .menu-button-label {
       opacity: 0.6;
     }
     cursor: default;
