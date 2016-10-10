@@ -49,7 +49,7 @@
             "bg_color": "#44aade",
             "text": {
                 "header": "The Rate Card & Other Resources",
-                "body": "<p>In this lesson, you’ll explore the Rate Card and other resources that’ll help you with your role. These resources are important for account strategists and campaign specialists. You'll need them to make your media plan recommendations. They’re also handy for any optimization or upselling you’ll do in the post-launch phase.</p><p>We’ll also explore some important resources on our Wiki that will help you plan.</p><p><b>Note:</b>Note: The Rate Card featured here is not the most updated version, so make sure you download the latest version from Salesforce!</b></p>",
+                "body": "<p>In this lesson, you’ll explore the Rate Card and other resources that’ll help you with your role. These resources are important for account strategists and campaign specialists. You'll need them to make your media plan recommendations. They’re also handy for any optimization or upselling you’ll do in the post-launch phase.</p><p>We’ll also explore some important resources on our Wiki that will help you plan.</p><p><b>Note:</b>The Rate Card featured here is not the most updated version, so make sure you download the latest version from Salesforce!</b></p>",
                 "class": "align-right"
             },
             "enter": [
