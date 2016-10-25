@@ -92,6 +92,14 @@
             "id": "103",
             "modules": [
                 {
+                    "title": "Dynamic Display",
+                    "moduleName": "DynDisplay",
+                    "path": "interactions/clickreveal/module",
+                    "url": "data/interactions/102/dyndisplay.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
                     "title": "Max Creative Policy",
                     "moduleName": "MaxCreative",
                     "path": "interactions/ratecard/module",

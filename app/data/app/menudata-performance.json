@@ -29,6 +29,14 @@
             "id": "102",
             "modules": [
                 {
+                    "title": "Dynamic Display",
+                    "moduleName": "DynDisplay",
+                    "path": "interactions/clickreveal/module",
+                    "url": "data/interactions/102/dyndisplay.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
                     "title": "Quiz - Product Recommendations",
                     "moduleName": "IntroQuiz",
                     "path": "interactions/quiz_intro/module",
