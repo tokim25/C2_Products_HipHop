@@ -191,7 +191,7 @@ body {
   position: fixed;
   overflow: hidden; }
 
-#debug-view, .nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #ta-view, #winfocus-container, .splash-view, .splash-bg-elements, #introqz-view, #video-view, #cassette-view, .cassette-bg-elements, #dyndisplay-view, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view, #coregame-view {
+#debug-view, .nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #ta-view, #winfocus-container, .splash-view, .splash-bg-elements, #introqz-view, #video-view, #cassette-view, .cassette-bg-elements, #dyndisplay-view, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view, .mix-video-container, #coregame-view {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -3739,6 +3739,20 @@ body {
   .audio2-question-container p {
     font-size: 2.0em; }
 
+.mix-video-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.6); }
+  .mix-video-container video {
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    position: absolute;
+    width: 70%;
+    border: 4px solid #ff6; }
+
 .mr-container {
   position: absolute;
   top: 50%;
@@ -3759,29 +3773,48 @@ body {
     width: 180px;
     height: 600px;
     top: 16px;
-    left: 511px;
+    left: 411px;
     background: url(../assets/images/core/record-arm.png) no-repeat; }
   .mr-container .mr-record {
     position: absolute;
     display: block;
     width: 550px;
     height: 550px;
-    left: 38px;
+    left: -62px;
     top: 88px;
     /*&.audio {
       background: url(../assets/images/core/record.png) no-repeat;
     }*/ }
   .mr-container .popup-view {
     position: absolute;
-    top: 85px;
-    right: 112px;
-    width: 570px;
-    height: 250px;
+    top: 75px;
+    right: 110px;
+    width: 670px;
+    height: 260px;
     overflow-y: auto; }
+    .mr-container .popup-view .popup-title {
+      font-family: "Avenir", sans-serif;
+      text-transform: uppercase; }
+    .mr-container .popup-view h2 {
+      font-size: 1.8em;
+      font-style: italic; }
+    .mr-container .popup-view a {
+      color: white; }
+    .mr-container .popup-view .column-behavior {
+      display: -webkit-box;
+      display: -moz-box;
+      display: -ms-flexbox;
+      display: -webkit-flex;
+      display: flex;
+      -webkit-flex-flow: wrap;
+      flex-flow: wrap;
+      justify-content: flex-start; }
+      .mr-container .popup-view .column-behavior > li {
+        width: 45%; }
 
 .mr-products-container {
   position: absolute;
-  width: 480px;
+  width: 580px;
   height: 185px;
   top: 388px;
   right: 85px; }
@@ -3825,7 +3858,7 @@ body {
 
 .mr-product.mr-products-4 {
   width: 105px;
-  margin-left: 20px; }
+  margin-left: 45px; }
   .mr-product.mr-products-4:first-of-type {
     margin-left: 0px; }
   .mr-product.mr-products-4 .mr-product-button {
@@ -3843,7 +3876,7 @@ body {
 
 .mr-product.mr-products-3 {
   width: 135px;
-  margin-left: 30px; }
+  margin-left: 66px; }
   .mr-product.mr-products-3:first-of-type {
     margin-left: 0px; }
   .mr-product.mr-products-3 .mr-product-button {
@@ -3866,7 +3899,7 @@ body {
 
 .mr-product.mr-products-2 {
   width: 185px;
-  margin-left: 40px; }
+  margin-left: 90px; }
   .mr-product.mr-products-2 .mr-product-button {
     width: 80px;
     height: 44px;

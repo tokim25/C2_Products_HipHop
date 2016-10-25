@@ -12,6 +12,9 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/mixro
             textboxContainer: '.info-container',
             splashContainer: '.splash-container',
             conclusionContainer: '.conclusion-container',
+            video: 'video',
+            videoContainer: '.mix-video-container',
+            vidLink: '.vid-link',
             continueButton: '.continue-button',
             recordArm: '.mr-record-arm',
             record: '.mr-record',
@@ -22,7 +25,9 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/mixro
 
         events : {
             'click .main-button': 'onButtonClicked',
-            'click @ui.productButton': 'onProductClicked'
+            'click @ui.productButton': 'onProductClicked',
+            'click @ui.vidLink': 'showVideo'
+
         },
 
         initialize: function (options) {
@@ -89,7 +94,7 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/mixro
             this.ui.conclusionContainer.append(this.conclusion.render().el);
             this.listenToOnce(this.conclusion, 'continue:clicked', this.endInteraction);
 
-
+            this.ui.videoContainer.hide();
             this.constructInteraction();
 
             this.buttonEnable(this.ui.continueButton, false);
@@ -130,6 +135,9 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/mixro
             switch (dataID) {
                 case 'continue':
                     this.showConclusion();
+                    break;
+                case 'close':
+                    this.hideVideo();
                     break;
                 default:
                     break;
@@ -191,8 +199,44 @@ define(["marionette", "app/vent", "ui/popup", "text!templates/interactions/mixro
             this.showText(textObj);
         },
 
-        constructInteraction: function () {
+        showVideo: function (e) {
 
+            var $link = $(e.currentTarget),
+                videoFile = $link.attr('data-id'),
+                markup = "<source src='"+videoFile+".mp4' type='video/mp4'>";
+            this.ui.video.html(markup);
+            this.ui.video[0].load();
+            this.ui.video[0].play();
+            this.videoPlaying = true;
+            this.ui.videoContainer.fadeIn();
+        },
+
+        hideVideo: function () {
+            this.ui.video[0].pause();
+            this.ui.videoContainer.fadeOut();
+            if (this.model.isComplete()) {
+                this.buttonEnable(this.ui.continueButton, true);
+            }
+        },
+
+        onVideoComplete: function () {
+            this.videoPlaying = false;
+        },
+
+        constructInteraction: function () {
+            this.ui.video.bind("ended", function() {
+                this.onVideoComplete();
+            }.bind(this));
+
+            this.ui.video.bind("pause", function() {
+                this.videoPlaying = false;
+                trace("video PAUSE", 4);
+            }.bind(this));
+
+            this.ui.video.bind("play", function() {
+                this.videoPlaying = true;
+                trace("video PLAY", 4);
+            }.bind(this));
         },
 
         showText: function (textObj) {
