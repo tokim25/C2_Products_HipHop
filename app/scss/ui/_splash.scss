@@ -152,6 +152,15 @@
   mix-blend-mode: overlay;
 }
 
+.conclusion-container {
+  & .splash-image-container {
+    margin-top: -50px;
+  }
+  & .splash-title-bg {
+    margin-top: -50px;
+  }
+}
+
 .splash-image-container {
   @include horizontal-align();
   position: relative;

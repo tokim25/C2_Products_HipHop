@@ -108,6 +108,18 @@ body {
   /* 1em = 10px */
   color: white; }
 
+.column-behavior {
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-flow: wrap;
+  flex-flow: wrap;
+  justify-content: flex-start; }
+  .column-behavior > li {
+    width: 45%; }
+
 h1 {
   font-family: "Rammetto One", cursive;
   font-size: 3em;
@@ -2177,6 +2189,11 @@ body {
   content: '';
   mix-blend-mode: overlay; }
 
+.conclusion-container .splash-image-container {
+  margin-top: -50px; }
+.conclusion-container .splash-title-bg {
+  margin-top: -50px; }
+
 .splash-image-container {
   position: absolute;
   left: 50%;
@@ -3800,17 +3817,6 @@ body {
       font-style: italic; }
     .mr-container .popup-view a {
       color: white; }
-    .mr-container .popup-view .column-behavior {
-      display: -webkit-box;
-      display: -moz-box;
-      display: -ms-flexbox;
-      display: -webkit-flex;
-      display: flex;
-      -webkit-flex-flow: wrap;
-      flex-flow: wrap;
-      justify-content: flex-start; }
-      .mr-container .popup-view .column-behavior > li {
-        width: 45%; }
 
 .mr-products-container {
   position: absolute;

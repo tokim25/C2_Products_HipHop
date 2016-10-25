@@ -24,8 +24,8 @@
         "splash": {
             "header": "Directions",
             "body": [
-                "<p>Did you know that nearly two-thirds of US ad agencies are optimizing or customizing their ad creative dynamically? If that’s the case, how can Pandora stand by its promise to deliver iconic quality and innovation in how we advertise? Our Dynamic Display Ads are one of the solutions that help us to live up to that promise.</p><p>Dynamic Display Ads allow advertisers to deliver the right creative to the right audience by optimizing the creative delivered to a user. The three key optimization features in Dynamic Display Ads are:</p>",
-                "<ul><li>Sequential Messaging</li><li>Click-Through Rate Optimization</li><li>Creative Targeting</li></ul>",
+                "<p>Did you know that nearly two-thirds of US ad agencies are optimizing or customizing their ad creative dynamically? If that’s the case, how can Pandora stand by its promise to deliver iconic quality and innovation in how we advertise? Our Dynamic Display Ads are one of the solutions that help us to live up to that promise.</p><p>Dynamic Display Ads allow advertisers to deliver the right creative to the right audience by optimizing the creative delivered to a user.</p>",
+                "<p>The three key optimization features in Dynamic Display Ads are:</p><ul><li>Sequential Messaging</li><li>Click-Through Rate Optimization</li><li>Creative Targeting</li></ul>",
                 "<p>The key benefit to all three of these features is our storytelling ability. Reach into the science of social advertising shows that campaigns that tell a brand story before asking people to buy something are significantly more effective than ones that immediately focus on people to take an action.</p><p>First, let’s get into the details of what Dynamic Display Ads are and why they are important. You’ll get much more advanced details about how to use them later on in the Junior year!</p>",
                 "<p><b>What is a Dynamic Display Ad?</b></p><p>Dynamic Display Ads provide advertisers much more customization and storytelling ability than the traditional display ad.</p><p>That’s because it allows for a simple way to serve creative variations to different audience targets, to tell stories through sequential messaging, and to serve the creative that is performing the best.</p>",
                 "<p>Let’s take a look at the three key features of Dynamic Display Ads.</p><p>On the next screen, you'll see a set of snapback hats. Click on each hat to reveal more information on the three key optimization features in Dynamic Display Ads.</p>"
@@ -34,8 +34,7 @@
         "conclusion": {
             "header": "Conclusion",
             "body": [
-                "<p>As the name implies, Dynamic Display Ads are only available for our display ad products. Specifically, it’s only available for the following display ad products:</p>",
-                "<ul><li>300x250 Mobile Display</li><li>300x250 and 300x600 Web Display</li><li>300x250 Display Everywhere </li></ul>",
+                "<p>Dynamic Display Ads are only available for the following display ad products:</p><ul class='column-behavior'><li>300x250 Mobile Display</li><li>300x250 and 300x600 Web Display</li><li>300x250 Display Everywhere </li></ul>",
                 "<p>Keep in mind that for all three of these Dynamic Display products, there is no guarantee of impressions by creative. That’s especially important to remember if you’re working with clients who have specific impression delivery requirements. </p>",
                 "<p>So how does this all work? We implement Dynamic Display Ads using a vendor called AdXcel. And everything you need to implement this cool product can be found in the <a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=06940000003l15z' target='_blank'>Dynamic Display Ads Product Guide</a>. You’ll learn more about the media planning and implementation process in the Junior Year.</p>"
             ]

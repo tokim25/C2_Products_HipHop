@@ -82,12 +82,7 @@
 
       }
     }
-    & .column-behavior {
-      @include flex-row(flex-start, wrap);
-      > li {
-        width: 45%;
-      }
-    }
+
   }
 }
 
