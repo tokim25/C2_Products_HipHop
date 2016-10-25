@@ -70,6 +70,12 @@
   }
 
 
+  &.bg-dyndisplay {
+    background: url(../assets/images/splashpages/dyndisplay-bg-bl.png) no-repeat, url(../assets/images/splashpages/dyndisplay-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+  }
+
+
   &.bg-gofish {
     background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
@@ -128,6 +134,8 @@
     background: url(../assets/images/splashpages/coregame-bg-bl.png) no-repeat, url(../assets/images/splashpages/coregame-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
   }
+
+
 
   position: absolute;
   top: 0px;

@@ -5,6 +5,24 @@
   top: 0px;
 }
 
+@mixin aspect-ratio($ratio-or-width, $height: null) {
+  $padding: if($height, percentage($height/$ratio-or-width), percentage(1/$ratio-or-width));
+  &:before { content:''; float: left; padding-bottom: $padding;  }
+  &:after  { content:''; display: table; clear: both;  }
+}
+
+@mixin flex-row ($justify-content: space-around, $wrap: wrap){
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-flow: $wrap;
+  flex-flow: $wrap;
+  justify-content: $justify-content;
+}
+
+
 @mixin border-radius ($val1){
   -moz-border-radius: $val1;
   -webkit-border-radius: $val1;

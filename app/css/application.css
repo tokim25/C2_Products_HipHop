@@ -191,7 +191,7 @@ body {
   position: fixed;
   overflow: hidden; }
 
-#debug-view, .nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #ta-view, #winfocus-container, .splash-view, .splash-bg-elements, #introqz-view, #video-view, #cassette-view, .cassette-bg-elements, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view, #coregame-view {
+#debug-view, .nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #ta-view, #winfocus-container, .splash-view, .splash-bg-elements, #introqz-view, #video-view, #cassette-view, .cassette-bg-elements, #dyndisplay-view, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view, #coregame-view {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -2127,6 +2127,9 @@ body {
   .splash-bg-elements.bg-targetingmatrix {
     background: url(../assets/images/splashpages/targetingmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/targetingmatrix-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
+  .splash-bg-elements.bg-dyndisplay {
+    background: url(../assets/images/splashpages/dyndisplay-bg-bl.png) no-repeat, url(../assets/images/splashpages/dyndisplay-bg-tr.png) no-repeat;
+    background-position: bottom left, top right; }
   .splash-bg-elements.bg-gofish {
     background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
     background-position: bottom left, top right; }
@@ -2989,6 +2992,120 @@ body {
     font-size: 20px;
     text-shadow: 0px 0px 2px darkblue; }
 
+#dyndisplay-view .dyndisplay-popup {
+  position: absolute;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  left: 35%;
+  margin-top: 2%;
+  background: url(../assets/images/dyndisplay/textbox.png) no-repeat;
+  width: 57.86667%;
+  background-size: 100% auto;
+  box-sizing: border-box; }
+  #dyndisplay-view .dyndisplay-popup:before {
+    content: '';
+    float: left;
+    padding-bottom: 96.08295%; }
+  #dyndisplay-view .dyndisplay-popup:after {
+    content: '';
+    display: table;
+    clear: both; }
+  #dyndisplay-view .dyndisplay-popup .content {
+    text-align: left;
+    padding: 10% 17% 0% 17%;
+    box-sizing: border-box; }
+    #dyndisplay-view .dyndisplay-popup .content h1 {
+      text-align: center; }
+    #dyndisplay-view .dyndisplay-popup .content p, #dyndisplay-view .dyndisplay-popup .content b, #dyndisplay-view .dyndisplay-popup .content a, #dyndisplay-view .dyndisplay-popup .content li, #dyndisplay-view .dyndisplay-popup .content ol, #dyndisplay-view .dyndisplay-popup .content ul {
+      color: white;
+      font-size: 1.4vw;
+      line-height: 120%;
+      margin-top: 3%;
+      text-align: justify; }
+
+.items-container {
+  width: 18%;
+  right: 50%;
+  margin-right: 18%;
+  position: absolute;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%); }
+  .items-container .cr-item {
+    width: 100%;
+    position: relative;
+    cursor: pointer;
+    cursor: pointer; }
+    .items-container .cr-item:before {
+      content: '';
+      float: left;
+      padding-bottom: 83.33333%; }
+    .items-container .cr-item:after {
+      content: '';
+      display: table;
+      clear: both; }
+    .items-container .cr-item:nth-of-type(1) {
+      background: url(../assets/images/dyndisplay/paint1.png) no-repeat center center;
+      background-size: contain; }
+      .items-container .cr-item:nth-of-type(1) .cr-item-img {
+        background: url(../assets/images/dyndisplay/hat1.png) no-repeat;
+        background-size: cover; }
+    .items-container .cr-item:nth-of-type(2) {
+      background: url(../assets/images/dyndisplay/paint2.png) no-repeat center center;
+      background-size: contain; }
+      .items-container .cr-item:nth-of-type(2) .cr-item-img {
+        background: url(../assets/images/dyndisplay/hat2.png) no-repeat;
+        background-size: cover; }
+    .items-container .cr-item:nth-of-type(3) {
+      background: url(../assets/images/dyndisplay/paint3.png) no-repeat center center;
+      background-size: contain; }
+      .items-container .cr-item:nth-of-type(3) .cr-item-img {
+        background: url(../assets/images/dyndisplay/hat3.png) no-repeat;
+        background-size: cover; }
+    .items-container .cr-item .cr-item-label {
+      position: absolute;
+      left: 50%;
+      -webkit-transform: translateX(-50%);
+      -ms-transform: translateX(-50%);
+      transform: translateX(-50%);
+      bottom: 0;
+      font-family: "Rammetto One", cursive;
+      width: 200%;
+      color: white;
+      padding: 0;
+      text-align: center; }
+    .items-container .cr-item .item-done-check {
+      background: url(../assets/images/ui/cr-done-check.png) 0px 0px;
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      top: 50%;
+      left: -15%;
+      display: none; }
+    .items-container .cr-item .cr-item-img {
+      width: 100%;
+      height: 100%;
+      transition: all 0.3s; }
+      .items-container .cr-item .cr-item-img:before {
+        content: '';
+        float: left;
+        padding-bottom: 83.33333%; }
+      .items-container .cr-item .cr-item-img:after {
+        content: '';
+        display: table;
+        clear: both; }
+    .items-container .cr-item:hover .cr-item-img {
+      -webkit-transform: scale(1.2, 1.2);
+      transform: scale(1.2, 1.2); }
+    .items-container .cr-item.completed .item-done-check {
+      display: block; }
+
+@media screen and (min-width: 1400px) {
+  .popup-body p, .popup-body ul, .popup-body a, .popup-body li, .popup-body b {
+    font-size: 20px !important; } }
 .spreadsheet-container {
   position: absolute;
   left: 20px;
