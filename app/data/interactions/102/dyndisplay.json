@@ -34,8 +34,7 @@
         "conclusion": {
             "header": "Conclusion",
             "body": [
-                "<p>Dynamic Display Ads are only available for the following display ad products:</p><ul class='column-behavior'><li>300x250 Mobile Display</li><li>300x250 and 300x600 Web Display</li><li>300x250 Display Everywhere </li></ul>",
-                "<p>Keep in mind that for all three of these Dynamic Display products, there is no guarantee of impressions by creative. That’s especially important to remember if you’re working with clients who have specific impression delivery requirements. </p>",
+                "<p>Dynamic Display Ads are only available for <b>300x250 Mobile Display</b>, <b>300x250 and 300x600 Web Display</b>, and <b>300x250 Display Everywhere</b> display ad products. Keep in mind that for all three of these Dynamic Display products, there is no guarantee of impressions by creative. That’s especially important to remember if you’re working with clients who have specific impression delivery requirements. </p>",
                 "<p>So how does this all work? We implement Dynamic Display Ads using a vendor called AdXcel. And everything you need to implement this cool product can be found in the <a href='https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=06940000003l15z' target='_blank'>Dynamic Display Ads Product Guide</a>. You’ll learn more about the media planning and implementation process in the Junior Year.</p>"
             ]
         }
@@ -46,7 +45,7 @@
             "id": "item1",
             "header": "Sequential Messaging",
             "body": [
-                "<p>This features helps advertisers to capture and engage listeners by telling a story through sequentially targeted ads. There are two ways that advertisers can sequentially target their audience with this feature:</p>",
+                "<p>This feature helps advertisers to capture and engage listeners by telling a story through sequentially targeted ads. There are two ways that advertisers can sequentially target their audience with this feature:</p>",
                 "<ol><li>By Impressions, or by ad exposure. In this scenario, the listener sees <b>Creative 1</b> first. Then the next ad served to that listener will be <b>Creative 2</b> and then <b>Creative 3</b>. </li>",
                 "<li>By Clicks, or ads clicked on. In this scenario, listeners who have not clicked on any display units will only see <b>Creative 1</b>. Listeners who have clicked on <b>Creative 1</b> will then see <b>Creative 2</b>, which provides the next sequential message of the advertiser’s story.</li></ol>",
                 "<p>The major benefit of this feature is that it provides advertisers the ability to tell listeners a story using sequentially targeted display ads.</p>",
