@@ -3015,10 +3015,10 @@ body {
   -webkit-transform: translateY(-50%);
   -ms-transform: translateY(-50%);
   transform: translateY(-50%);
-  left: 35%;
+  left: 40%;
   margin-top: 2%;
   background: url(../assets/images/dyndisplay/textbox.png) no-repeat;
-  width: 57.86667%;
+  width: 50%;
   background-size: 100% auto;
   box-sizing: border-box; }
   #dyndisplay-view .dyndisplay-popup:before {
@@ -3031,7 +3031,15 @@ body {
     clear: both; }
   #dyndisplay-view .dyndisplay-popup .content {
     text-align: left;
-    padding: 10% 17% 0% 17%;
+    display: inline-block;
+    vertical-align: middle;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+    box-shadow: 0 0 1px transparent;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    -moz-osx-font-smoothing: grayscale;
+    padding: 9% 13% 0% 15%;
     box-sizing: border-box; }
     #dyndisplay-view .dyndisplay-popup .content h1 {
       text-align: center; }
@@ -3039,8 +3047,7 @@ body {
       color: white;
       font-size: 1.4vw;
       line-height: 120%;
-      margin-top: 3%;
-      text-align: justify; }
+      margin-top: 3%; }
 
 .items-container {
   width: 18%;
@@ -3773,7 +3780,7 @@ body {
 .mr-container {
   position: absolute;
   top: 50%;
-  margin-top: -350px;
+  margin-top: -335px;
   right: 0px;
   width: 1500px;
   height: 100vh;
@@ -3805,10 +3812,17 @@ body {
   .mr-container .popup-view {
     position: absolute;
     top: 75px;
-    right: 110px;
-    width: 670px;
+    right: 90px;
+    width: 700px;
     height: 260px;
     overflow-y: auto; }
+    .mr-container .popup-view::-webkit-scrollbar {
+      -webkit-appearance: none;
+      width: 7px; }
+    .mr-container .popup-view::-webkit-scrollbar-thumb {
+      border-radius: 4px;
+      background-color: rgba(0, 0, 0, 0.5);
+      -webkit-box-shadow: 0 0 1px rgba(255, 255, 255, 0.5); }
     .mr-container .popup-view .popup-title {
       font-family: "Avenir", sans-serif;
       text-transform: uppercase; }

@@ -7,16 +7,17 @@
 
   & .dyndisplay-popup{
     @include vertical-align;
-    left: 35%;
+    left: 40%;
     margin-top: 2%;
     background: url(../assets/images/dyndisplay/textbox.png) no-repeat;
-    width: percentage(868px / $max-width);
+    width: 50%;
     @include aspect-ratio(868/834);
     background-size: 100% auto;
     box-sizing: border-box;
 
     & .content {
       text-align: left;
+      @include hover-hack;
       & h1 {
         text-align: center;
       }
@@ -25,9 +26,9 @@
         font-size: 1.4vw;
         line-height: 120%;
         margin-top: 3%;
-        text-align: justify;
+        //text-align: justify;
       }
-      padding: 10% 17% 0% 17%;
+      padding: 9% 13% 0% 15%;
       box-sizing:border-box;
     }
 

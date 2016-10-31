@@ -24,7 +24,7 @@
 .mr-container {
   position: absolute;
   top: 50%;
-  margin-top: -350px;
+  margin-top: -335px;
   right: 0px;
   width: 1500px;
   height: 100vh;
@@ -63,9 +63,19 @@
   & .popup-view {
     position: absolute;
     top: 75px;
-    right: 110px;
-    width: 670px;
+    right: 90px;
+    width: 680px;
+    padding-right: 20px;
     height: 260px;
+    &::-webkit-scrollbar {
+      -webkit-appearance: none;
+      width: 7px;
+    }
+    &::-webkit-scrollbar-thumb {
+      border-radius: 4px;
+      background-color: rgba(0,0,0,.5);
+      -webkit-box-shadow: 0 0 1px rgba(255,255,255,.5);
+    }
     //padding: 20px 40px 20px 20px;
     overflow-y: auto;
     & .popup-title {
