@@ -55,7 +55,7 @@ a img {
 article, aside, details, figcaption, figure, footer, header, hgroup, main, menu, nav, section, summary {
   display: block; }
 
-.standard-button, .main-button, .popup-button, #intro-continue-button, .nav-info-container .help-popup .popup-button, .blob1-popup .popup-button, .blob1-popup.correct .popup-button, .blob2-popup .popup-button, .blob3-popup .popup-button, .blob4-popup .popup-button, .correct.blob2-popup .popup-button, .correct.blob3-popup .popup-button, .correct.blob4-popup .popup-button, .module-title, .unselectable, .cassette-container .cassette-case-container .cassette-case p {
+.standard-button, .main-button, .popup-button, .nav-info-container .help-popup .popup-button, .blob1-popup .popup-button, .blob1-popup.correct .popup-button, .blob2-popup .popup-button, .blob3-popup .popup-button, .blob4-popup .popup-button, .correct.blob2-popup .popup-button, .correct.blob3-popup .popup-button, .correct.blob4-popup .popup-button, .module-title, .unselectable, .cassette-container .cassette-case-container .cassette-case p {
   -moz-user-select: -moz-none;
   -khtml-user-select: none;
   -webkit-user-select: none;
@@ -203,7 +203,7 @@ body {
   position: fixed;
   overflow: hidden; }
 
-#debug-view, .nav-slideout-container, #intro-view, .intro-container, .intro-elements, #badge-view, #progress-view, #ta-view, #winfocus-container, .splash-view, .splash-bg-elements, #introqz-view, #video-view, #cassette-view, .cassette-bg-elements, #dyndisplay-view, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view, .mix-video-container, #coregame-view {
+#debug-view, .nav-slideout-container, #intro-view, #badge-view, #progress-view, #ta-view, #winfocus-container, .splash-view, .splash-bg-elements, #introqz-view, #video-view, #cassette-view, .cassette-bg-elements, #dyndisplay-view, #ratecard-view, #creative-view, #gofish-view, #audio2-view, .audio2-bg-elements, #mixroom-view, .mix-video-container, #coregame-view {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
@@ -1203,54 +1203,76 @@ body {
 @keyframes tvplay {
   100% {
     background-position: 0px -1700px; } }
-.intro-container .intro-title {
+#intro-view img {
+  display: block; }
+
+.intro-maximize-window {
+  color: white;
+  font-family: "Avenir", sans-serif;
+  font-size: 2.4vw;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  position: absolute; }
+
+.intro-pandora-logo {
+  position: absolute;
+  bottom: 25px;
+  left: 25px; }
+
+.intro-rote-logo {
+  position: absolute;
+  bottom: 25px;
+  right: 25px; }
+
+.intro-academy-group {
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  position: absolute;
+  width: 328px;
+  height: 226px;
+  text-align: center; }
+  .intro-academy-group .intro-academy-logo {
+    position: absolute;
+    left: 50%;
+    margin-left: -68px; }
+  .intro-academy-group .intro-academy-text {
+    position: absolute;
+    bottom: 0px; }
+
+.intro-banner-container {
+  width: 75%;
+  height: 50%;
   position: absolute;
   left: 50%;
   -webkit-transform: translateX(-50%);
   -ms-transform: translateX(-50%);
-  transform: translateX(-50%);
-  top: 5%; }
-
-.intro-element {
-  position: absolute; }
+  transform: translateX(-50%); }
+  .intro-banner-container .intro-banner {
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    position: absolute; }
 
 #intro-continue-button {
-  box-sizing: border-box;
-  min-width: 120px;
-  height: 36px;
-  padding: 8px 15px;
-  color: white;
-  font-size: 2em;
-  font-weight: 700;
-  font-family: "Work+Sans", sans-serif;
-  background: #1fb7e7;
-  text-align: center;
-  -moz-border-radius: 6px;
-  -webkit-border-radius: 6px;
-  border-radius: 6px;
-  pointer-events: all;
-  transition: all 0.3s;
-  cursor: pointer; }
+  background: url(../assets/images/intro/intro-continue-button.png) no-repeat;
+  width: 60px;
+  height: 60px;
+  margin-left: 20px;
+  margin-top: -13px;
+  float: right;
+  cursor: pointer;
+  opacity: 0; }
   #intro-continue-button:hover {
-    color: #fefefe;
     -webkit-transform: scale(1.1, 1.1);
     transform: scale(1.1, 1.1); }
-  #intro-continue-button:active {
-    -webkit-transform: scale(1, 1);
-    transform: scale(1, 1); }
-  #intro-continue-button.disabled {
-    cursor: default;
-    pointer-events: none;
-    opacity: 0.4; }
-  #intro-continue-button::before {
-    position: absolute;
-    width: 141px;
-    height: 98px;
-    background: url(../assets/images/ui/buttons/button-1fb7e7.png) no-repeat;
-    content: '';
-    left: -23px;
-    top: -25px;
-    z-index: -1; }
+  #intro-continue-button.enabled {
+    opacity: 1; }
 
 #intro-rolechooser-container {
   position: absolute;
@@ -1258,55 +1280,18 @@ body {
   -webkit-transform: translateX(-50%);
   -ms-transform: translateX(-50%);
   transform: translateX(-50%);
-  width: 500px;
-  top: 50%;
-  margin-top: -50px; }
-  #intro-rolechooser-container .intro-rolechooser-title {
-    text-align: center; }
-  #intro-rolechooser-container .intro-rolechooser-input {
-    text-align: left; }
-    #intro-rolechooser-container .intro-rolechooser-input input[type="text"] {
-      font-family: "Avenir", sans-serif;
+  margin-left: 40px;
+  top: 50%; }
+  #intro-rolechooser-container .input-item {
+    position: relative;
+    height: 40px;
+    margin: 20px 0px; }
+    #intro-rolechooser-container .input-item #intro-user-role {
+      height: 34px;
+      overflow: hidden;
+      background-color: white;
       font-size: 20px;
-      height: 28px;
-      width: 300px;
-      padding-left: 10px; }
-    #intro-rolechooser-container .intro-rolechooser-input .input-item {
-      position: relative;
-      width: 500px;
-      height: 40px;
-      margin: 20px 0px; }
-      #intro-rolechooser-container .intro-rolechooser-input .input-item .input-label {
-        font-family: "Avenir", sans-serif;
-        text-align: right;
-        width: 85px;
-        float: left;
-        font-size: 20px;
-        padding: 9px; }
-      #intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-name, #intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-role {
-        float: left; }
-      #intro-rolechooser-container .intro-rolechooser-input .input-item #intro-user-role {
-        width: 310px;
-        height: 34px;
-        overflow: hidden;
-        background-color: white;
-        font-size: 20px;
-        border: 1px solid #ccc; }
-
-.intro-text {
-  font-family: "Avenir", sans-serif;
-  text-transform: uppercase;
-  font-size: 3em;
-  color: white;
-  position: relative;
-  margin: 0px auto;
-  text-align: center;
-  font-weight: 900;
-  text-shadow: 0px 0px 6px rgba(0, 0, 0, 0.8); }
-
-#img-intro-record img {
-  position: absolute;
-  display: block; }
+      border: 1px solid #ccc; }
 
 .conclusion-record-container {
   position: absolute;
@@ -3813,7 +3798,8 @@ body {
     position: absolute;
     top: 75px;
     right: 90px;
-    width: 700px;
+    width: 680px;
+    padding-right: 20px;
     height: 260px;
     overflow-y: auto; }
     .mr-container .popup-view::-webkit-scrollbar {
