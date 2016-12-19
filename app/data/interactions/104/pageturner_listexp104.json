@@ -175,7 +175,7 @@
             "text": {
                 "header": "Audio 2.0 and Creative Policies",
                 "body": "<p>With audio ads on Web, Mobile and Tablet platforms, listeners have something to tap. That might be the audio tile or the companion display banner. Tapping these makes the user's Web browser point them to a specific landing page. That's why platform-specific audio ads are so valuable to clients. Even audio everywhere ads on Web, mobile and tablet.</p><p>But audio ads on connected home and connected car don't have the ability to browse the Web. That’s why Audio Everywhere is so valuable to clients. These ads can deliver on any platform that Pandora plays, even cars and fridges!</p><p>But with great reach, comes great responsibility. The calls to action for audio everywhere ads need special attention. They need to be appropriate for all platforms. That's because listeners can't tap or click banners on all devices.</p>",
-                "class": "align-center"
+                "class": "align-center-wide"
             },
             "enter": [
                 {

@@ -2096,70 +2096,92 @@ body {
   top: 0px; }
   .splash-bg-elements.bg-intropodcast {
     background: url(../assets/images/splashpages/intropodcast-bg-bl.png) no-repeat, url(../assets/images/splashpages/intropodcast-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-introquiz {
     background: url(../assets/images/splashpages/introquiz-bg-bl.png) no-repeat, url(../assets/images/splashpages/introquiz-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-objectivesmatrix {
     background: url(../assets/images/splashpages/objectivesmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/objectivesmatrix-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-amplifiedmatrix {
     background: url(../assets/images/splashpages/amplifiedmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/amplifiedmatrix-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-addedvaluepolicy {
     background: url(../assets/images/splashpages/addedvaluepolicy-bg-bl.png) no-repeat, url(../assets/images/splashpages/addedvaluepolicy-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-audiencesegments {
     background: url(../assets/images/splashpages/audiencesegments-bg-bl.png) no-repeat, url(../assets/images/splashpages/audiencesegments-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-cpm {
     background: url(../assets/images/splashpages/cpm-bg-bl.png) no-repeat, url(../assets/images/splashpages/cpm-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-maxcreative {
     background: url(../assets/images/splashpages/maxcreative-bg-bl.png) no-repeat, url(../assets/images/splashpages/maxcreative-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-sponsorships {
     background: url(../assets/images/splashpages/sponsorships-bg-bl.png) no-repeat, url(../assets/images/splashpages/sponsorships-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-targetingmatrix {
     background: url(../assets/images/splashpages/targetingmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/targetingmatrix-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-dyndisplay {
     background: url(../assets/images/splashpages/dyndisplay-bg-bl.png) no-repeat, url(../assets/images/splashpages/dyndisplay-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-gofish {
     background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-cassette103 {
     background: url(../assets/images/splashpages/cassette103-bg-bl.png) no-repeat, url(../assets/images/splashpages/cassette103-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-creativepolicies {
     background: url(../assets/images/splashpages/creativepolicies-bg-bl.png) no-repeat, url(../assets/images/splashpages/creativepolicies-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-audio2 {
     background: url(../assets/images/splashpages/audio2-bg-bl.png) no-repeat, url(../assets/images/splashpages/audio2-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-yieldmax {
     background: url(../assets/images/splashpages/yieldmax-bg-bl.png) no-repeat, url(../assets/images/splashpages/yieldmax-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-coreaudio {
     background: url(../assets/images/splashpages/coreaudio-bg-bl.png) no-repeat, url(../assets/images/splashpages/coreaudio-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-coredisplay {
     background: url(../assets/images/splashpages/coredisplay-bg-bl.png) no-repeat, url(../assets/images/splashpages/coredisplay-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-corevideo {
     background: url(../assets/images/splashpages/corevideo-bg-bl.png) no-repeat, url(../assets/images/splashpages/corevideo-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-corebrandstations {
     background: url(../assets/images/splashpages/corebrandstations-bg-bl.png) no-repeat, url(../assets/images/splashpages/corebrandstations-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-coresponsorship {
     background: url(../assets/images/splashpages/coresponsorship-bg-bl.png) no-repeat, url(../assets/images/splashpages/coresponsorship-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
   .splash-bg-elements.bg-coregame {
     background: url(../assets/images/splashpages/coregame-bg-bl.png) no-repeat, url(../assets/images/splashpages/coregame-bg-tr.png) no-repeat;
-    background-position: bottom left, top right; }
+    background-position: bottom left, top right;
+    background-size: 50%, 50%; }
 
 .splash-title-bg {
   position: absolute;
@@ -2235,7 +2257,7 @@ body {
     background: url(../assets/images/badges/badge-bg.png) no-repeat top center;
     position: absolute;
     display: block;
-    bottom: 0px;
+    bottom: -10px;
     left: 50%;
     margin-left: -200px;
     width: 400px;
@@ -2254,7 +2276,7 @@ body {
       text-transform: uppercase; }
   .conclusion-image-container .conclusion-title {
     position: relative;
-    top: 50px;
+    top: 35px;
     color: white;
     font-family: "Rammetto One", cursive;
     font-size: 36px;
@@ -2655,13 +2677,13 @@ body {
   cursor: pointer; }
 
 #introqz-view .blob4-popup {
-  left: 100px;
+  right: 50%;
   position: absolute;
   top: 50%;
   -webkit-transform: translateY(-50%);
   -ms-transform: translateY(-50%);
   transform: translateY(-50%);
-  margin-top: -100px; }
+  margin-top: -50px; }
 
 .introqz-game-bg {
   position: absolute;
@@ -3455,9 +3477,12 @@ body {
   bottom: 220px; }
 
 #gofish-view .blob1-popup {
-  left: -125px;
-  bottom: -200px;
-  right: auto; }
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  position: absolute;
+  margin-top: 75px; }
 
 .gofish-game-bg {
   position: absolute;
