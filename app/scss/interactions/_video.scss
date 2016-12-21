@@ -7,6 +7,34 @@
   }
 }
 
+@media screen and (max-height: 800px) {
+  .video-container {
+    &.vid-1280 {
+      width: 70% !important;
+    }
+
+
+    &.vid-1152 {
+      width: 65% !important;
+    }
+  }
+
+
+}
+@media screen and (max-height: 650px)  {
+  .video-container {
+    &.vid-1280 {
+      width: 65% !important;
+    }
+
+    &.vid-1152 {
+      width: 60% !important;
+    }
+  }
+
+}
+
+
 .video-container {
   @include center-align();
   width: 75%;
