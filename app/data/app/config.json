@@ -1,9 +1,10 @@
 {
     "projectTitle": "The School of Hip Hop: Intro to Products",
     "projectID": "products",
-    "version": "Beta 2.3",
+    "version": "Beta 2.4",
+    "appVersion": 2.0,
     "schoolName": "Hip Hop",
-    "JIRAEnabled": true,
+    "JIRAEnabled": false,
     "inLMS": false,
     "LMSType": "SCORM",
     "hasIntro": true,
