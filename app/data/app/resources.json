@@ -68,6 +68,17 @@
                     "url": "https://pandora.my.salesforce.com/06940000002X47I"
                 }
             ]
+        },
+        {
+            "label": "Visual Ad Experience",
+            "role": "all",
+            "links": [
+                {
+                    "type": "link",
+                    "text": "Visual Ad Experience Content Pack",
+                    "url": "https://pandora.my.salesforce.com/06940000003lbwB?retUrl=%2F_ui%2Fcore%2Fchatter%2Ffiles%2FFileTabPage%3Fsearch%3DVAE%26asPhrase%3D1"
+                }
+            ]
         }
     ]
 }

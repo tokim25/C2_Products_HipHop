@@ -20,7 +20,7 @@
         "splash": {
             "header": "Directions",
             "body": [
-            "<p>Welcome to the <b>video</b> mixing room!</p><p>Video ads reach three of our platforms. <b>Video</b> ads are a part of the \"lean-in\" experience on Pandora. That's because they take the center stage in an audio environment. Listeners only receive full-screen <b>video</b> ads after an interaction, or direct response, on Pandora. And we even have muted auto-play video products that provide more video options for our advertisers.</p><p>Let's learn about our core <b>video</b> ad products, and how to position them to clients!</p>",
+            "<p>Welcome to the <b>video</b> mixing room!</p><p>Video ads reach three of our platforms. <b>Video</b> ads are a part of the \"lean-in\" experience on Pandora. That's because they take the center stage in an audio environment. Listeners only receive full-screen <b>video</b> ads after an interaction, or direct response, on Pandora.</p><p>Let's learn about our core <b>video</b> ad products, and how to position them to clients!</p>",
             "<p><b>The Ideal Client</b></p><p>How do you know whether my client is a good fit for <b>a video ad product</b>? The best way to know is to probe your client to understand their needs. Once you uncover their advertising objectives, you recommend the best solution.</p><p>We design our ad products with an <b>intended client</b> in mind.</p>",
             "<p>The intended clients for our video products are:</p><ul><li>advertisers who seek high impact with an unexpected video ad</li><li>clients that want to leverage existing TV spots</li><li>advertisers want to connect with a \"leaned-in\" audience</li></ul>",
             "<p>Now that you know the intended client, how do you talk to them about the product? Selling products to clients can be easy, as long as you know what's going to pique their interest.</p><p>This is called positioning. <b>Positioning</b> a product means telling the client <b>what the product is</b> and <b>why it matters to them</b>. Another way to put it is this: tell the client the features and the benefits of the product.</p>",
@@ -41,8 +41,8 @@
             "id": "platform",
             "label": "Platform-Specific",
             "specs": {
-                "features": "<ul><li>Guaranteed 15 or 30 second video ad</li><li>Guaranteed companion display banner in multiple ad sizes</li><li>Muted auto-play video ad product available for advertisers as well</li></ul> ",
-                "benefits": "<ul><li>Listeners don't expect video ads on an audio-driven environment</li><li>Videos only play when listener is looking at the screen</li><li>Videos trigger when listeners skip a song, change the station or return from timeout on the Web</li><li>Videos play full-screen while listeners anticipate the next song</li><li>Delivers in a clutter-free environment for greater brand impact</li><li>Muted auto-play video provides listeners with more video content and advertisers with a native display unit with multiple functionalities</li></ul><p>Take a look at these videos demonstrating how our muted auto-play video ad product works:</p><ul><li><a class='vid-link' href='#' data-id='assets/videos/muted_video'>Muted Auto-Play Video</a></ul>"
+                "features": "<ul><li>Guaranteed 15 or 30 second video ad</li><li>Guaranteed companion display banner in multiple ad sizes</li></ul> ",
+                "benefits": "<ul><li>Listeners don't expect video ads on an audio-driven environment</li><li>Videos trigger when listeners skip a song, change the station or return from timeout on the Web</li><li>Videos play full-screen while listeners anticipate the next song</li><li>Delivers in a clutter-free environment for greater brand impact</li></ul>"
             }
         },
         {
