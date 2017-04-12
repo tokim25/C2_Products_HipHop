@@ -1,8 +1,8 @@
 {
     "projectTitle": "The School of Hip Hop: Intro to Products",
     "projectID": "products",
-    "version": "Beta 2.5",
-    "appVersion": 2.0,
+    "version": "Beta 3.1",
+    "appVersion": 3.0,
     "schoolName": "Hip Hop",
     "JIRAEnabled": false,
     "inLMS": false,
@@ -20,12 +20,12 @@
     "viewInteractionAtCourseStart": false,
     "showDebugger": false,
     "muteAudio": false,
-    "allowDeepLinks": true,
+    "allowDeepLinks": false,
 
     "modules": [
         {
             "name": "Tracking",
-            "path": "app/tracking/trackingmodule",
+            "path": "app/tracking/trackingmodule2004",
             "url": ""
         },
         {
