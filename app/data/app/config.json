@@ -2,7 +2,7 @@
     "projectTitle": "The School of Hip Hop: Intro to Products",
     "projectID": "products",
     "version": "Gold 1.0",
-    "appVersion": 3.0,
+    "appVersion": 3.1,
     "schoolName": "Hip Hop",
     "JIRAEnabled": false,
     "inLMS": false,
@@ -89,7 +89,12 @@
             {"id": "local", "title": "Local Associate Campaign Specialist"},
             {"id": "inside", "title": "Inside Associate Campaign Specialist"},
             {"id": "performance", "title": "Performance Account Manager"},
-            {"id": "national", "title": "ANZ Campaign Specialist"}
+            {"id": "national", "title": "ANZ Campaign Specialist"},
+
+            {"id": "national", "title": "Roadie National"},
+            {"id": "local", "title": "Roadie Local"},
+            {"id": "inside", "title": "Roadie Inside"},
+            {"id": "performance", "title": "Roadie Performance"}
         ]
     },
 
