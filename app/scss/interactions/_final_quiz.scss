@@ -85,14 +85,14 @@
       color: rgba(255, 255, 255, 0.8);
       font-size: 16px;
       padding: 8px 0;
+      padding-left: 30px;
       font-family: inherit;
-      margin-left: 30px;
       &:before {
         width: 20px;
         height: 20px;
         position: absolute;
         content: '';
-        left: -30px;
+        left: 0px;
         top: 5px;
       }
       &.enabled {cursor: pointer;}
