@@ -1,0 +1,341 @@
+{
+    "name": "Final Quiz",
+    "assetMaifest": [],
+    "colors": {
+        "backgroundColor": "#683c7c",
+        "accentColor": "#ab63ca"
+    },
+    "randomize": true,
+    "randomizeChoices": true,
+    "maxAttempts": 3,
+    "passingScore": 80,
+    "text": {
+        "splash": {
+            "header": "Test Your Knowledge!",
+            "body": []
+        },
+        "introMessage": {
+            "attempt0": "<p>You’re almost done with the course, but before you go, we need to test your knowledge. On the next page, you’ll need to complete a quick multiple-choice quiz. You will have three attempts to pass (a passing score is 80%). Are you ready? Let’s go!</p>",
+            "attempt1": "<p>You’re almost done with the course, but before you go, we need to test your knowledge. On the next page, you’ll need to complete a quick multiple-choice quiz. You have two more attempts to pass (a passing score is 80%). Are you ready? Let’s go!</p>",
+            "attempt2": "<p>You’re almost done with the course, but before you go, we need to test your knowledge. On the next page, you’ll need to complete a quick multiple-choice quiz. You have one more attempt to pass (a passing score is 80%). Are you ready? Let’s go!</p>"
+        },
+        "feedback": {
+            "pass": {
+                "header": "Congratulations!",
+                "body": "<p>Congratulations, you’ve passed the quiz with a score of [score]. Feel free to review your quiz one last time!</p>"
+            },
+            "retry": {
+                "header": "Not quite!",
+                "body": "<p>Sorry, you have not passed the quiz. Review the questions you answered incorrectly, read the feedback, and then try the quiz again. Remember, you only have [nAttempts] more [attempts] to pass.</p>"
+            },
+            "fail": {
+                "header": "Sorry, you have not passed the quiz.",
+                "body": "<p>Your score of [score] is lower than the 80% score required to pass. Review the questions, read the feedback, and discuss the questions you answered incorrectly with your TA. Also, go back and review specific modules of the course one more time to be sure you understand why your answers were incorrect.</p>"
+            }
+        },
+        "errors": {
+            "notComplete": {
+                "header": "Not so fast!",
+                "body": "<p>You've left some questions unanswered. Make sure you've answered all of the questions before clicking Submit.</p>"
+            }
+        }
+
+    },
+    "questions": [
+        {
+            "index": 0,
+            "text": "Which of the following correctly lists out the five Pandora product categories?",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "Audio, Display, Web, Mobile and Tablet",
+                    "feedback": "Seems like this is a mix of product categories and platforms. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "iPhone, Android, Tablet, Desktop and Connected Car",
+                    "feedback": "Seems like this is a mix of products and platforms, not product categories.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Video Everywhere, Display Everywhere, Audio Everywhere, Pandora One and Sponsored Listening",
+                    "feedback": "These are pretty specific products, not product categories. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Audio, Display, Video, Brand Station and Sponsorships",
+                    "feedback": "",
+                    "result": "correct"
+                }
+            ]
+        },
+        {
+            "index": 1,
+            "text": "A chain restaurant's marketing goal is to get more people to consider their restaurant for Valentine's day. What is an example of a KPI that matches this marketing goal?",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "Increases in total wage costs",
+                    "feedback": "No way! What would show that more people are considering the restaurant on Valentine's Day?",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "A list of best and worst selling food items",
+                    "feedback": "Hmm, not quite. What can show that more people are considering the restaurant on Valentine's Day?",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Reservations on their Web site for Valentine's day",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Increases in their customer satisfaction rate",
+                    "feedback": "No way! What would show that more people are considering the restaurant on Valentine's Day?",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 2,
+            "text": "This document provides you the standard rates for our core and amplified ad products, set by our Pricing & Yield Management team.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "The Rate Card",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "The Product Guide",
+                    "feedback": "Close, but not quite. Product Guides include details on our ad products, not standard rates. Try Again!",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "The Media Plan",
+                    "feedback": "Media Plans are based on RFPs from the client and are created during the Pre-Sale phase. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "The Insertion Order",
+                    "feedback": "Insertions Orders are created during the Post-Sale phase and include final publisher and billing details. Try Again.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 3,
+            "text": "This document helps you to recommend demographic and geographic targeting to fine tune a campaign for the client’s objectives.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "The Insertion Order",
+                    "feedback": "Insertions Orders are created during the Post-Sale phase and include final publisher and billing details. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Targeting Matrix",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "The Media Plan",
+                    "feedback": "Media Plans are based on RFPs from the client and are created during the Pre-Sale phase. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Amplified Matrix",
+                    "feedback": "The Amplified Matrix describes each amplified ad product as well as the support platforms for each. Try Again.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 4,
+            "text": "True or false? If an audio tile appears on a connected car platform, listeners can click on it.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "True",
+                    "feedback": "Do you think you can click while you're driving? Didn't think so. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "False",
+                    "feedback": "",
+                    "result": "correct"
+                }
+            ]
+        },
+        {
+            "index": 5,
+            "text": "True or false? According to Audio 2.0, platform-specific audio ads cannot serve in the first slot of an audio pod. That's because we guarantee the companion display banner.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "True",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "False",
+                    "feedback": "We actually do guarantee the companion display banner. Try Again!",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 6,
+            "text": "Which of the following Pandora ad products cannot serve using a third party ad server?",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "300x250 Mobile Display Banner",
+                    "feedback": "Only three out of the five Pandora Platforms support ad products that can be third party served: Web, Mobile and Tablet. Try Again!",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "300x250 Web Display Banner",
+                    "feedback": "Web can definitely support ad products that are third party served. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Audio Tiles",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Web Auto-Play Video",
+                    "feedback": "Web can definitely support ad products that are third party served. Try Again.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+
+        {
+            "index": 7,
+            "text": "Which ad product is comprised of these features?<br>- 15, 30, or 45 second audio spot<br>- Non-guaranteed companion tile<br>- Non-guaranteed companion banner",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "Audio Everywhere",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Web Audio",
+                    "feedback": "This is platform specific with a guaranteed companion tile and guaranteed companion banner. Try Again!",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Sponsored Listening",
+                    "feedback": "Sponsored Listening is a cost-per-engagement product that includes a mobile display banner. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Mobile Audio",
+                    "feedback": "This is platform specific with a guaranteed companion tile and guaranteed companion banner. Try Again!",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 8,
+            "text": "Which call to action is not appropriate for connected car and connected home platforms?",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "\"Call this number\"",
+                    "feedback": "It's pretty easy to call when you're in your car or at home. Try Again!",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "\"Visit our Web site\"",
+                    "feedback": "You can navigate to a website pretty easily at home. Try Again!",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "\"Click here\"",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "\"Come to our store\"",
+                    "feedback": "You can go to a store easily when you're in the car! Try Again.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 9,
+            "text": "Which user interaction does not trigger an ad to serve?",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "Thumbs Down",
+                    "feedback": "A thumbs down can trigger Pandora to start spinning the next song, similar to a skip. This is the perfect time for an ad to serve. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Pause",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Skip",
+                    "feedback": "Skips are a perfect time for something like an audio ad to serve. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Changing Stations",
+                    "feedback": "Sorry, this isn’t right! Changing stations is another common ad trigger on Pandora’s platforms.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 10,
+            "text": "A Mixtape would most clearly fall into the ___________ ad category",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "Brand Station",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Video",
+                    "feedback": "Mixtapes are unique products, exclusive to Pandora. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Display",
+                    "feedback": "Nope! Mixtapes are unique products, exclusive to Pandora. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Audio",
+                    "feedback": "No Way! Mixtapes are unique products, exclusive to Pandora. Try Again.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 11,
+            "text": "True or False? The Max Creative Policy identifies the thresholds for added value impressions that can you can add to a Pandora media buy.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "True",
+                    "feedback": "The Max Creative Policy helps to streamline the campaign management process for multiple creative. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "False",
+                    "feedback": "",
+                    "result": "correct"
+                }
+            ]
+        }
+    ]
+}
