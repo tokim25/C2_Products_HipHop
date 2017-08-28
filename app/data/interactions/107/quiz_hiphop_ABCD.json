@@ -49,7 +49,7 @@
             "choices": [
                 {
                     "text": "Audio, Display, Web, Mobile and Tablet",
-                    "feedback": "Seems like this is a mix of product categories and platforms. Try Again.",
+                    "feedback": "Seems like this is a mix of product categories and platforms.",
                     "result": "incorrect"
                 },
                 {
@@ -59,7 +59,7 @@
                 },
                 {
                     "text": "Video Everywhere, Display Everywhere, Audio Everywhere, Pandora One and Sponsored Listening",
-                    "feedback": "These are pretty specific products, not product categories. Try Again.",
+                    "feedback": "These are pretty specific products, not product categories.",
                     "result": "incorrect"
                 },
                 {
@@ -113,12 +113,12 @@
                 },
                 {
                     "text": "The Media Plan",
-                    "feedback": "Media Plans are based on RFPs from the client and are created during the Pre-Sale phase. Try Again.",
+                    "feedback": "Media Plans are based on RFPs from the client and are created during the Pre-Sale phase.",
                     "result": "incorrect"
                 },
                 {
                     "text": "The Insertion Order",
-                    "feedback": "Insertions Orders are created during the Post-Sale phase and include final publisher and billing details. Try Again.",
+                    "feedback": "Insertions Orders are created during the Post-Sale phase and include final publisher and billing details.",
                     "result": "incorrect"
                 }
             ]
@@ -130,7 +130,7 @@
             "choices": [
                 {
                     "text": "The Insertion Order",
-                    "feedback": "Insertions Orders are created during the Post-Sale phase and include final publisher and billing details. Try Again.",
+                    "feedback": "Insertions Orders are created during the Post-Sale phase and include final publisher and billing details.",
                     "result": "incorrect"
                 },
                 {
@@ -140,12 +140,12 @@
                 },
                 {
                     "text": "The Media Plan",
-                    "feedback": "Media Plans are based on RFPs from the client and are created during the Pre-Sale phase. Try Again.",
+                    "feedback": "Media Plans are based on RFPs from the client and are created during the Pre-Sale phase.",
                     "result": "incorrect"
                 },
                 {
                     "text": "Amplified Matrix",
-                    "feedback": "The Amplified Matrix describes each amplified ad product as well as the support platforms for each. Try Again.",
+                    "feedback": "The Amplified Matrix describes each amplified ad product as well as the support platforms for each.",
                     "result": "incorrect"
                 }
             ]
@@ -157,7 +157,7 @@
             "choices": [
                 {
                     "text": "True",
-                    "feedback": "Do you think you can click while you're driving? Didn't think so. Try Again.",
+                    "feedback": "Do you think you can click while you're driving? Didn't think so.",
                     "result": "incorrect"
                 },
                 {
@@ -196,7 +196,7 @@
                 },
                 {
                     "text": "300x250 Web Display Banner",
-                    "feedback": "Web can definitely support ad products that are third party served. Try Again.",
+                    "feedback": "Web can definitely support ad products that are third party served.",
                     "result": "incorrect"
                 },
                 {
@@ -206,7 +206,7 @@
                 },
                 {
                     "text": "Web Auto-Play Video",
-                    "feedback": "Web can definitely support ad products that are third party served. Try Again.",
+                    "feedback": "Web can definitely support ad products that are third party served.",
                     "result": "incorrect"
                 }
             ]
@@ -229,7 +229,7 @@
                 },
                 {
                     "text": "Sponsored Listening",
-                    "feedback": "Sponsored Listening is a cost-per-engagement product that includes a mobile display banner. Try Again.",
+                    "feedback": "Sponsored Listening is a cost-per-engagement product that includes a mobile display banner.",
                     "result": "incorrect"
                 },
                 {
@@ -261,7 +261,7 @@
                 },
                 {
                     "text": "\"Come to our store\"",
-                    "feedback": "You can go to a store easily when you're in the car! Try Again.",
+                    "feedback": "You can go to a store easily when you're in the car!",
                     "result": "incorrect"
                 }
             ]
@@ -273,7 +273,7 @@
             "choices": [
                 {
                     "text": "Thumbs Down",
-                    "feedback": "A thumbs down can trigger Pandora to start spinning the next song, similar to a skip. This is the perfect time for an ad to serve. Try Again.",
+                    "feedback": "A thumbs down can trigger Pandora to start spinning the next song, similar to a skip. This is the perfect time for an ad to serve.",
                     "result": "incorrect"
                 },
                 {
@@ -283,7 +283,7 @@
                 },
                 {
                     "text": "Skip",
-                    "feedback": "Skips are a perfect time for something like an audio ad to serve. Try Again.",
+                    "feedback": "Skips are a perfect time for something like an audio ad to serve.",
                     "result": "incorrect"
                 },
                 {
@@ -305,17 +305,17 @@
                 },
                 {
                     "text": "Video",
-                    "feedback": "Mixtapes are unique products, exclusive to Pandora. Try Again.",
+                    "feedback": "Mixtapes are unique products, exclusive to Pandora.",
                     "result": "incorrect"
                 },
                 {
                     "text": "Display",
-                    "feedback": "Nope! Mixtapes are unique products, exclusive to Pandora. Try Again.",
+                    "feedback": "Nope! Mixtapes are unique products, exclusive to Pandora.",
                     "result": "incorrect"
                 },
                 {
                     "text": "Audio",
-                    "feedback": "No Way! Mixtapes are unique products, exclusive to Pandora. Try Again.",
+                    "feedback": "No Way! Mixtapes are unique products, exclusive to Pandora.",
                     "result": "incorrect"
                 }
             ]
@@ -327,7 +327,7 @@
             "choices": [
                 {
                     "text": "True",
-                    "feedback": "The Max Creative Policy helps to streamline the campaign management process for multiple creative. Try Again.",
+                    "feedback": "The Max Creative Policy helps to streamline the campaign management process for multiple creative.",
                     "result": "incorrect"
                 },
                 {
