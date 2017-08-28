@@ -44,296 +44,295 @@
     "questions": [
         {
             "index": 0,
-            "text": "Which of the following correctly lists out the five Pandora product categories?",
+            "text": "Which DFP priority bucket is for Performance and programmatic campaigns?",
             "type": "choice",
             "choices": [
                 {
-                    "text": "Audio, Display, Web, Mobile and Tablet",
-                    "feedback": "Seems like this is a mix of product categories and platforms. Try Again.",
+                    "text": "Priority 1",
+                    "feedback": "Remember, Performance campaigns work with non-guaranteed impression inventory. Try Again",
                     "result": "incorrect"
                 },
                 {
-                    "text": "iPhone, Android, Tablet, Desktop and Connected Car",
-                    "feedback": "Seems like this is a mix of products and platforms, not product categories.",
-                    "result": "incorrect"
-                },
-                {
-                    "text": "Video Everywhere, Display Everywhere, Audio Everywhere, Pandora One and Sponsored Listening",
-                    "feedback": "These are pretty specific products, not product categories. Try Again.",
-                    "result": "incorrect"
-                },
-                {
-                    "text": "Audio, Display, Video, Brand Station and Sponsorships",
+                    "text": "Priority 11",
                     "feedback": "",
                     "result": "correct"
+                },
+                {
+                    "text": "Priority 8",
+                    "feedback": "Hmm...not quite. Performance and programmatic campaigns do have priority to impressions. Try again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Priority 6",
+                    "feedback": "Hmm...not quite. Performance and programmatic campaigns do have priority to impressions. Try again.",
+                    "result": "incorrect"
                 }
             ]
         },
         {
             "index": 1,
-            "text": "A chain restaurant's marketing goal is to get more people to consider their restaurant for Valentine's day. What is an example of a KPI that matches this marketing goal?",
+            "text": "What's an example of a metric that only Pandora can provide?",
             "type": "choice",
             "choices": [
                 {
-                    "text": "Increases in total wage costs",
-                    "feedback": "No way! What would show that more people are considering the restaurant on Valentine's Day?",
-                    "result": "incorrect"
-                },
-                {
-                    "text": "A list of best and worst selling food items",
-                    "feedback": "Hmm, not quite. What can show that more people are considering the restaurant on Valentine's Day?",
-                    "result": "incorrect"
-                },
-                {
-                    "text": "Reservations on their Web site for Valentine's day",
+                    "text": "Thumbs",
                     "feedback": "",
                     "result": "correct"
                 },
                 {
-                    "text": "Increases in their customer satisfaction rate",
-                    "feedback": "No way! What would show that more people are considering the restaurant on Valentine's Day?",
+                    "text": "Index Scores",
+                    "feedback": "Sounds like an industry standard to me. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Impressions",
+                    "feedback": "Sounds like an industry standard to me. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Reach & Frequency",
+                    "feedback": "Is this unique to Pandora data? I don't think so. Try Again.",
                     "result": "incorrect"
                 }
             ]
         },
         {
             "index": 2,
-            "text": "This document provides you the standard rates for our core and amplified ad products, set by our Pricing & Yield Management team.",
-            "type": "choice",
+            "text": "During which phase of the life of a deal can Sales and Client Services use Slingshot to manage an order? Select all that apply.",
+            "feedback": "Try again. Slingshot is a key system used throughout the life of a deal!",
+            "type": "sata",
             "choices": [
                 {
-                    "text": "The Rate Card",
+                    "text": "Pre-Sale",
                     "feedback": "",
                     "result": "correct"
                 },
                 {
-                    "text": "The Product Guide",
-                    "feedback": "Close, but not quite. Product Guides include details on our ad products, not standard rates. Try Again!",
-                    "result": "incorrect"
+                    "text": "Post-Sale",
+                    "feedback": "",
+                    "result": "correct"
                 },
                 {
-                    "text": "The Media Plan",
-                    "feedback": "Media Plans are based on RFPs from the client and are created during the Pre-Sale phase. Try Again.",
-                    "result": "incorrect"
+                    "text": "Pre-Launch",
+                    "feedback": "",
+                    "result": "correct"
                 },
                 {
-                    "text": "The Insertion Order",
-                    "feedback": "Insertions Orders are created during the Post-Sale phase and include final publisher and billing details. Try Again.",
-                    "result": "incorrect"
+                    "text": "Post-Launch",
+                    "feedback": "",
+                    "result": "correct"
                 }
             ]
         },
         {
             "index": 3,
-            "text": "This document helps you to recommend demographic and geographic targeting to fine tune a campaign for the client’s objectives.",
-            "type": "choice",
+            "text": "What are the three platforms a media buyer can use for Programmatic buying? Select all that apply.",
+            "feedback": "Remember, Programmatic Buying is the process of automating media buys using a digital platform. Try again.",
+            "type": "sata",
             "choices": [
                 {
-                    "text": "The Insertion Order",
-                    "feedback": "Insertions Orders are created during the Post-Sale phase and include final publisher and billing details. Try Again.",
-                    "result": "incorrect"
-                },
-                {
-                    "text": "Targeting Matrix",
+                    "text": "Ad Exchanges",
                     "feedback": "",
                     "result": "correct"
                 },
                 {
-                    "text": "The Media Plan",
-                    "feedback": "Media Plans are based on RFPs from the client and are created during the Pre-Sale phase. Try Again.",
-                    "result": "incorrect"
+                    "text": "Trading Desks",
+                    "feedback": "",
+                    "result": "correct"
                 },
                 {
-                    "text": "Amplified Matrix",
-                    "feedback": "The Amplified Matrix describes each amplified ad product as well as the support platforms for each. Try Again.",
+                    "text": "Demand-side Platforms (DSPs)",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "STRATA",
+                    "feedback": "",
                     "result": "incorrect"
                 }
             ]
         },
         {
             "index": 4,
-            "text": "True or false? If an audio tile appears on a connected car platform, listeners can click on it.",
-            "type": "choice",
+            "text": "What are four ways to buy programmatic ads? Select all that apply.",
+            "feedback": "The four ways differ by the inventory type, pricing structure and participation. Try Again.",
+            "type": "sata",
             "choices": [
                 {
-                    "text": "True",
-                    "feedback": "Do you think you can click while you're driving? Didn't think so. Try Again.",
+                    "text": "Automated Guaranteed",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Unreserved Fixed Rate",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Invitation-Only Auction",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Open Auction",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Silent Auction",
+                    "feedback": "",
                     "result": "incorrect"
                 },
                 {
-                    "text": "False",
+                    "text": "Reserved Guaranteed",
                     "feedback": "",
-                    "result": "correct"
+                    "result": "incorrect"
                 }
             ]
         },
         {
             "index": 5,
-            "text": "True or false? According to Audio 2.0, platform-specific audio ads cannot serve in the first slot of an audio pod. That's because we guarantee the companion display banner.",
+            "text": "What platform does the MRC Viewability model not have guidelines for? ",
             "type": "choice",
             "choices": [
                 {
-                    "text": "True",
-                    "feedback": "",
-                    "result": "correct"
-                },
-                {
-                    "text": "False",
-                    "feedback": "We actually do guarantee the companion display banner. Try Again!",
-                    "result": "incorrect"
-                }
-            ]
-        },
-        {
-            "index": 6,
-            "text": "Which of the following Pandora ad products cannot serve using a third party ad server?",
-            "type": "choice",
-            "choices": [
-                {
-                    "text": "300x250 Mobile Display Banner",
-                    "feedback": "Only three out of the five Pandora Platforms support ad products that can be third party served: Web, Mobile and Tablet. Try Again!",
+                    "text": "Mobile Platforms",
+                    "feedback": "The MRC definitely has standards for mobile display and video placements. Try Again.",
                     "result": "incorrect"
                 },
                 {
-                    "text": "300x250 Web Display Banner",
-                    "feedback": "Web can definitely support ad products that are third party served. Try Again.",
+                    "text": "Web Platforms",
+                    "feedback": "No way. MRC has guidelines for web display and web video placements. Try Again.",
                     "result": "incorrect"
                 },
-                {
-                    "text": "Audio Tiles",
-                    "feedback": "",
-                    "result": "correct"
-                },
-                {
-                    "text": "Web Auto-Play Video",
-                    "feedback": "Web can definitely support ad products that are third party served. Try Again.",
-                    "result": "incorrect"
-                }
-            ]
-        },
-
-        {
-            "index": 7,
-            "text": "Which ad product is comprised of these features?<br>- 15, 30, or 45 second audio spot<br>- Non-guaranteed companion tile<br>- Non-guaranteed companion banner",
-            "type": "choice",
-            "choices": [
                 {
                     "text": "Audio Everywhere",
                     "feedback": "",
                     "result": "correct"
                 },
                 {
-                    "text": "Web Audio",
-                    "feedback": "This is platform specific with a guaranteed companion tile and guaranteed companion banner. Try Again!",
+                    "text": "Web Auto-Play Video",
+                    "feedback": "No way. MRC has guidelines for web display and web video placements. Try Again.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 6,
+            "text": "groupM backs a ____% verified viewability model.",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": 100,
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": 80,
+                    "feedback": "GroupM backs a higher percentage than that. Try Again.",
                     "result": "incorrect"
                 },
                 {
-                    "text": "Sponsored Listening",
-                    "feedback": "Sponsored Listening is a cost-per-engagement product that includes a mobile display banner. Try Again.",
+                    "text": 95,
+                    "feedback": "Almost, but not quite. Try Again",
                     "result": "incorrect"
                 },
                 {
-                    "text": "Mobile Audio",
-                    "feedback": "This is platform specific with a guaranteed companion tile and guaranteed companion banner. Try Again!",
+                    "text": 50,
+                    "feedback": "Hmm, sounds like you're getting the completion percentage confused with the pixels in view percentage. Try Again.",
+                    "result": "incorrect"
+                }
+            ]
+        },
+        {
+            "index": 7,
+            "text": "What does CPM stand for?",
+            "type": "choice",
+            "choices": [
+                {
+                    "text": "Cost Per Mille",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "Cost Per Twenty Impressions",
+                    "feedback": "Another way to interpret CPM is the cost for one thousand impressions, but this isn't what CPM stands for. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Cost Per Multiple Impressions",
+                    "feedback": "Another way to interpret CPM is the cost for one thousand impressions, but this isn't what CPM stands for. Try Again.",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "Cost Per Thousand Hours",
+                    "feedback": "Another way to interpret CPM is the cost for one thousand impressions, but this isn't what CPM stands for. Try Again.",
                     "result": "incorrect"
                 }
             ]
         },
         {
             "index": 8,
-            "text": "Which call to action is not appropriate for connected car and connected home platforms?",
-            "type": "choice",
+            "text": "Which of the following cost bases does Pandora offer? Select all that apply.",
+            "feedback": "Remember, Out platforms and listener base are super attractice to advertisers and media buyers because we have diverse cost types and ad products that meet advertiser goals. Try Again.",
+            "type": "sata",
             "choices": [
                 {
-                    "text": "\"Call this number\"",
-                    "feedback": "It's pretty easy to call when you're in your car or at home. Try Again!",
-                    "result": "incorrect"
-                },
-                {
-                    "text": "\"Visit our Web site\"",
-                    "feedback": "You can navigate to a website pretty easily at home. Try Again!",
-                    "result": "incorrect"
-                },
-                {
-                    "text": "\"Click here\"",
+                    "text": "CPC",
                     "feedback": "",
                     "result": "correct"
                 },
                 {
-                    "text": "\"Come to our store\"",
-                    "feedback": "You can go to a store easily when you're in the car! Try Again.",
+                    "text": "eCPM",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "CPE",
+                    "feedback": "",
+                    "result": "correct"
+                },
+                {
+                    "text": "MRC",
+                    "feedback": "",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "CPG",
+                    "feedback": "",
+                    "result": "incorrect"
+                },
+                {
+                    "text": "ABC",
+                    "feedback": "",
                     "result": "incorrect"
                 }
             ]
         },
         {
             "index": 9,
-            "text": "Which user interaction does not trigger an ad to serve?",
+            "text": "What is one of the main reasons why we can target Pandora listeners so well?",
             "type": "choice",
             "choices": [
                 {
-                    "text": "Thumbs Down",
-                    "feedback": "A thumbs down can trigger Pandora to start spinning the next song, similar to a skip. This is the perfect time for an ad to serve. Try Again.",
-                    "result": "incorrect"
-                },
-                {
-                    "text": "Pause",
+                    "text": "Power of the Logged-In User",
                     "feedback": "",
                     "result": "correct"
                 },
                 {
-                    "text": "Skip",
-                    "feedback": "Skips are a perfect time for something like an audio ad to serve. Try Again.",
+                    "text": "Web cookies",
+                    "feedback": "Not quite. Remember that all Pandora listeners create accounts before listening to their favorite music. Try Again,.",
                     "result": "incorrect"
                 },
                 {
-                    "text": "Changing Stations",
-                    "feedback": "Sorry, this isn’t right! Changing stations is another common ad trigger on Pandora’s platforms.",
-                    "result": "incorrect"
-                }
-            ]
-        },
-        {
-            "index": 10,
-            "text": "A Mixtape would most clearly fall into the ___________ ad category",
-            "type": "choice",
-            "choices": [
-                {
-                    "text": "Brand Station",
-                    "feedback": "",
-                    "result": "correct"
-                },
-                {
-                    "text": "Video",
-                    "feedback": "Mixtapes are unique products, exclusive to Pandora. Try Again.",
+                    "text": "Magic",
+                    "feedback": "Really? Remember that all Pandora listeners create accounts before listening to their favorite music. Try Again.",
                     "result": "incorrect"
                 },
                 {
-                    "text": "Display",
-                    "feedback": "Nope! Mixtapes are unique products, exclusive to Pandora. Try Again.",
+                    "text": "Stored Device Cache",
+                    "feedback": "Not quite. Remember that all Pandora listeners create accounts before listening to their favorite music. Try Again,.",
                     "result": "incorrect"
-                },
-                {
-                    "text": "Audio",
-                    "feedback": "No Way! Mixtapes are unique products, exclusive to Pandora. Try Again.",
-                    "result": "incorrect"
-                }
-            ]
-        },
-        {
-            "index": 11,
-            "text": "True or False? The Max Creative Policy identifies the thresholds for added value impressions that can you can add to a Pandora media buy.",
-            "type": "choice",
-            "choices": [
-                {
-                    "text": "True",
-                    "feedback": "The Max Creative Policy helps to streamline the campaign management process for multiple creative. Try Again.",
-                    "result": "incorrect"
-                },
-                {
-                    "text": "False",
-                    "feedback": "",
-                    "result": "correct"
                 }
             ]
         }
