@@ -157,7 +157,11 @@
     background-size: 50%, 50%;
   }
 
-
+  &.bg-finalquiz {
+    background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+    background-size: 50%, 50%;
+  }
 
   position: absolute;
   top: 0px;
