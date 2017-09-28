@@ -41,8 +41,8 @@
             "id": "platform",
             "label": "Platform-Specific",
             "specs": {
-                "features": "<ul><li>Guaranteed 15 or 30 second video ad</li><li>Guaranteed companion display banner in multiple ad sizes</li><li>Companion skin for Web only</li></ul> ",
-                "benefits": "<ul><li>Listeners don't expect video ads on an audio-driven environment</li><li>Videos only play when listener is looking at the screen</li><li>Videos trigger when listeners skip a song, change the station or return from timeout on the Web</li><li>Videos play full-screen while listeners anticipate the next song</li><li>Delivers in a clutter-free environment for greater brand impact</li></ul> "
+                "features": "<ul><li>Guaranteed 15 or 30 second video ad</li><li>Guaranteed companion display banner in multiple ad sizes</li></ul> ",
+                "benefits": "<ul><li>Listeners don't expect video ads on an audio-driven environment</li><li>Videos trigger when listeners skip a song, change the station or return from timeout on the Web</li><li>Videos play full-screen while listeners anticipate the next song</li><li>Delivers in a clutter-free environment for greater brand impact</li></ul>"
             }
         },
         {

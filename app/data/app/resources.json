@@ -61,6 +61,43 @@
                     "type": "link",
                     "text": "Using the Advertiser Objectives Matrix and Marketing Funnel",
                     "url": "https://pandora.my.salesforce.com/sfc/#version?selectedDocumentId=069400000026kLr"
+                },
+                {
+                    "type": "link",
+                    "text": "Pandora Rate Card",
+                    "url": "https://pandora.my.salesforce.com/06940000002X47I"
+                }
+            ]
+        },
+        {
+            "label": "Visual Ad Experience",
+            "role": "all",
+            "links": [
+                {
+                    "type": "link",
+                    "text": "Visual Ad Experience Content Pack",
+                    "url": "https://pandora.my.salesforce.com/06940000003lbwB?retUrl=%2F_ui%2Fcore%2Fchatter%2Ffiles%2FFileTabPage%3Fsearch%3DVAE%26asPhrase%3D1"
+                },
+                {
+                    "type": "link",
+                    "text": "VAE FAQs",
+                    "url": "https://pandora.my.salesforce.com/06940000003lbuA?retUrl=%2F_ui%2Fsearch%2Fui%2FUnifiedSearchResults%3FsearchType%3D2%26sen%3DaCR%26sen%3DaCb%26sen%3D068%26sen%3DaCe%26sen%3DaCY%26str%3Dvae%2Breport"
+                }
+            ]
+        },
+        {
+            "label": "Other Resources",
+            "role": "all",
+            "links": [
+                {
+                    "type": "link",
+                    "text": "Artist Programs Resources",
+                    "url": "https://wiki.savagebeast.com/display/apm/Artist+Programs+on+Pandora"
+                },
+                {
+                    "type": "link",
+                    "text": "Targeting Wiki Page",
+                    "url": "https://wiki.savagebeast.com/display/apm/APSGoTargeting?moved=true"
                 }
             ]
         }

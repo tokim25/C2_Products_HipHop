@@ -2,9 +2,8 @@
   @extend %view;
 
   & .blob1-popup {
-    left: -125px;
-    bottom: -200px;
-    right: auto;
+    @include center-align;
+    margin-top: 75px;
   }
 }
 

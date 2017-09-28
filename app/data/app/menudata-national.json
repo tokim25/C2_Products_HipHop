@@ -94,6 +94,14 @@
             "id": "103",
             "modules": [
                 {
+                    "title": "Dynamic Display",
+                    "moduleName": "DynDisplay",
+                    "path": "interactions/clickreveal/module",
+                    "url": "data/interactions/102/dyndisplay.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
                     "title": "Max Creative Policy",
                     "moduleName": "MaxCreative",
                     "path": "interactions/ratecard/module",
@@ -247,6 +255,15 @@
             "name": "Graduation",
             "id": "conclusion",
             "modules": [
+                {
+                    "title": "Final Quiz",
+                    "moduleName": "FinalQuiz",
+                    "path": "app/interactions/final_quiz/module",
+                    "url": "data/interactions/107/quiz_hiphop_ABCD.json",
+                    "optional": ["national_rd","local_rd","inside_rd","performance_rd","national_noncs"],
+                    "status": 0,
+                    "points": 10
+                },
                 {
                     "title": "Conclusion",
                     "moduleName": "Conclusion",

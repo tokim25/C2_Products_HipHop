@@ -3,12 +3,28 @@
 
 }
 
+.mix-video-container {
+  @extend %view;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: rgba(0,0,0,0.6);
+  & video {
+    @include center-align;
+    width: 70%;
+    border: 4px solid #ff6;
+  }
+  & .close-x-button {
+
+  }
+}
+
 
 
 .mr-container {
   position: absolute;
   top: 50%;
-  margin-top: -350px;
+  margin-top: -335px;
   right: 0px;
   width: 1500px;
   height: 100vh;
@@ -26,7 +42,7 @@
     width: 180px;
     height: 600px;
     top: 16px;
-    left: 511px;
+    left: 411px;
     background: url(../assets/images/core/record-arm.png) no-repeat;
     //transformOrigin: 91 x 103
   }
@@ -35,7 +51,7 @@
     display: block;
     width: 550px;
     height: 550px;
-    left: 38px;
+    left: -62px;
     top: 88px;
     /*&.audio {
       background: url(../assets/images/core/record.png) no-repeat;
@@ -46,18 +62,43 @@
 
   & .popup-view {
     position: absolute;
-    top: 85px;
-    right: 112px;
-    width: 570px;
-    height: 250px;
+    top: 75px;
+    right: 90px;
+    width: 680px;
+    padding-right: 20px;
+    height: 260px;
+    &::-webkit-scrollbar {
+      -webkit-appearance: none;
+      width: 7px;
+    }
+    &::-webkit-scrollbar-thumb {
+      border-radius: 4px;
+      background-color: rgba(0,0,0,.5);
+      -webkit-box-shadow: 0 0 1px rgba(255,255,255,.5);
+    }
     //padding: 20px 40px 20px 20px;
     overflow-y: auto;
+    & .popup-title {
+      font-family: $font-body;
+      text-transform: uppercase;
+    }
+    & h2 {
+      font-size: 1.8em;
+      font-style: italic;
+    }
+    & a {
+      color: white;
+      &:hover {
+
+      }
+    }
+
   }
 }
 
 .mr-products-container {
   position: absolute;
-  width: 480px;
+  width: 580px;
   height: 185px;
   top: 388px;
   right: 85px;
@@ -117,7 +158,7 @@
 
 .mr-product.mr-products-4 {
   width: 105px;
-  margin-left: 20px;
+  margin-left: 45px;
 
   &:first-of-type {
     margin-left: 0px;
@@ -151,7 +192,7 @@
 .mr-product.mr-products-3 {
   //125
   width: 135px;
-  margin-left: 30px;
+  margin-left: 66px;
 
   &:first-of-type {
     margin-left: 0px;
@@ -195,7 +236,7 @@
 .mr-product.mr-products-2 {
   //135
   width: 185px;
-  margin-left: 40px;
+  margin-left: 90px;
 
   & .mr-product-button {
     width: 80px;

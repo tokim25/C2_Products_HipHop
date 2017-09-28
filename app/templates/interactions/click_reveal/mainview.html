@@ -1,0 +1,34 @@
+<script type="text/template" id="clickreveal-mainview-template">
+
+    <div id="dyndisplay-view" style="background-color:<%= colors.backgroundColor %>;">
+        <div class="bg-texture"></div>
+
+        <div class="module-title color-<%= modulename %>"><h1 style="color:<%= colors.highlightColor %>;"><%= name %></h1></div>
+
+
+        <div class="items-container">
+
+
+            <%  _.each(items, function (item, index) { %>
+                <div class="cr-item" data-id="<%= item.id %>">
+                    <div class="item-done-check"></div>
+                    <div class="cr-item-img"></div>
+                    <h3 class="cr-item-label"><%= item.header %></h3>
+                </div>
+            <% }); %>
+
+        </div>
+
+        <div class="scrim-background"></div>
+
+        <div class="feedback-container"></div>
+
+        <div class="main-button continue-button enabled" data-id="continue">Continue</div>
+
+
+        <div class="splash-container"></div>
+        <div class="conclusion-container"></div>
+
+    </div>
+
+</script>

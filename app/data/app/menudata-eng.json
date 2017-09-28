@@ -1,0 +1,293 @@
+{
+    "lockingMode": "open",
+    "roleAlert": {
+        "header": "Hey there!",
+        "body": "<p>It looks like you’re not in Client Services, which means you are only required to take certain parts of Freshman Year. As you scroll through the menu, some items will be crossed out. Those items are still accessible if you’re interested, but are an optional part of your coursework. Everything else in the list that is not crossed out is required for you to complete. Have fun!</p>"
+    },
+    "menu": [
+        {
+            "name": "Intro to Products",
+            "id": "101",
+            "modules": [
+                {
+                    "title": "Intro to Products",
+                    "moduleName": "IntroPodcast",
+                    "path": "interactions/video/module",
+                    "url": "data/interactions/101/intro_podcast.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Quiz - Go Fish",
+                    "moduleName": "GoFish",
+                    "path": "interactions/quiz_gofish/module",
+                    "url": "data/interactions/101/qz_gofish.json",
+                    "badge": {"id":"badge1", "name": "The Concorde"},
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                }
+
+            ]
+
+        },
+        {
+            "name": "The Right Product, Part 1",
+            "id": "102",
+            "modules": [
+                {
+                    "title": "Overview",
+                    "moduleName": "Overview102",
+                    "path": "interactions/pageturner/module",
+                    "url": "data/interactions/102/pageturner_overview102_AS.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Advertiser Objectives Matrix",
+                    "moduleName": "ObjectivesMatrix",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/102/ratecard_objectivesmatrix.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "CPM Rates",
+                    "moduleName": "CPM",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/102/ratecard_cpm_AS.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Amplified Matrix",
+                    "moduleName": "AmplifiedMatrix",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/102/ratecard_amplifiedmatrix_AS.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Sponsorships",
+                    "moduleName": "Sponsorships",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/102/ratecard_sponsorships_AS.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Targeting Matrix",
+                    "moduleName": "TargetingMatrix",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/102/ratecard_targetingmatrix_AS.json",
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Audience Segments",
+                    "moduleName": "AudienceSegments",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/102/ratecard_audiencesegments_AS.json",
+                    "status": 0,
+                    "points": 10
+                }
+
+            ]
+
+        },
+        {
+            "name": "The Right Product, Part 2",
+            "id": "103",
+            "modules": [
+                {
+                    "title": "Dynamic Display",
+                    "moduleName": "DynDisplay",
+                    "path": "interactions/clickreveal/module",
+                    "url": "data/interactions/102/dyndisplay.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Max Creative Policy",
+                    "moduleName": "MaxCreative",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/102/ratecard_maxcreative_AS.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Added Value Policy",
+                    "moduleName": "AddedValuePolicy",
+                    "path": "interactions/ratecard/module",
+                    "url": "data/interactions/102/ratecard_addedvaluepolicy_AS.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Quiz - Product Recommendations",
+                    "moduleName": "IntroQuiz",
+                    "path": "interactions/quiz_intro/module",
+                    "url": "data/interactions/102/qz_intro_AS.json",
+                    "badge": {"id":"badge2", "name": "The Yeezy"},
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                }
+
+            ]
+
+        },
+        {
+            "name": "3rd Party Served",
+            "id": "104",
+            "modules": [
+                {
+                    "title": "3rd Party Served",
+                    "moduleName": "Cassette103",
+                    "path": "interactions/cassette/module",
+                    "url": "data/interactions/103/cassette.json",
+                    "badge": {"id":"badge3", "name": "The Air Yeezy"},
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
+        },
+        {
+            "name": "Audio 2.0",
+            "id": "105",
+            "modules": [
+                {
+                    "title": "Audio 2.0 - Overview",
+                    "moduleName": "Overview104",
+                    "path": "interactions/pageturner/module",
+                    "url": "data/interactions/104/pageturner_overview104.json",
+                    "status": 0,
+                    "points": 10
+                },
+
+                {
+                    "title": "Audio 2.0",
+                    "moduleName": "Audio2",
+                    "path": "interactions/audio2/module",
+                    "url": "data/interactions/104/audio2.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Audio 2.0 Listener Experience",
+                    "moduleName": "ListExp104",
+                    "path": "interactions/pageturner/module_listexp104",
+                    "url": "data/interactions/104/pageturner_listexp104.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Audio 2.0 Creative Policies",
+                    "moduleName": "CreativePolicies",
+                    "path": "interactions/creativepolicies/module",
+                    "url": "data/interactions/104/connectedcar.json",
+                    "badge": {"id":"badge4", "name": "The Jordan I"},
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
+        },
+        {
+            "name": "Core Ad Products",
+            "id": "106",
+            "modules": [
+                {
+                    "title": "Overview - Club Core",
+                    "moduleName": "Core106",
+                    "path": "interactions/pageturner/module",
+                    "url": "data/interactions/106/pageturner_core.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Audio Mixing Room",
+                    "moduleName": "CoreAudio",
+                    "path": "interactions/mixroom/module",
+                    "url": "data/interactions/106/core_audio.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Display Mixing Room",
+                    "moduleName": "CoreDisplay",
+                    "path": "interactions/mixroom/module",
+                    "url": "data/interactions/106/core_display.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Video Mixing Room",
+                    "moduleName": "CoreVideo",
+                    "path": "interactions/mixroom/module",
+                    "url": "data/interactions/106/core_video.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Brand Stations Mixing Room",
+                    "moduleName": "CoreBrandStations",
+                    "path": "interactions/mixroom/module",
+                    "url": "data/interactions/106/core_brandstations.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Sponsorship Mixing Room",
+                    "moduleName": "CoreSponsorship",
+                    "path": "interactions/mixroom/module",
+                    "url": "data/interactions/106/core_sponsorship.json",
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                },
+                {
+                    "title": "Quiz - Choose Your Lyric",
+                    "moduleName": "CoreGame",
+                    "path": "interactions/coregame/module",
+                    "url": "data/interactions/106/core_game.json",
+                    "badge": {"id":"badge6", "name": "The Adidas Wings"},
+                    "markAsDone": true,
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
+        },
+        {
+            "name": "Graduation",
+            "id": "conclusion",
+            "modules": [
+                {
+                    "title": "Conclusion",
+                    "moduleName": "Conclusion",
+                    "path": "app/conclusion/conclusionmodule",
+                    "url": "data/app/conclusion.json",
+                    "status": 0,
+                    "points": 10
+                }
+            ]
+
+        }
+
+    ]
+}

@@ -28,73 +28,95 @@
   &.bg-intropodcast {
     background: url(../assets/images/splashpages/intropodcast-bg-bl.png) no-repeat, url(../assets/images/splashpages/intropodcast-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   &.bg-introquiz{
     background: url(../assets/images/splashpages/introquiz-bg-bl.png) no-repeat, url(../assets/images/splashpages/introquiz-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   // 102
   &.bg-objectivesmatrix {
     background: url(../assets/images/splashpages/objectivesmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/objectivesmatrix-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
   &.bg-amplifiedmatrix {
     background: url(../assets/images/splashpages/amplifiedmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/amplifiedmatrix-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
   &.bg-addedvaluepolicy {
     background: url(../assets/images/splashpages/addedvaluepolicy-bg-bl.png) no-repeat, url(../assets/images/splashpages/addedvaluepolicy-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
   &.bg-audiencesegments {
     background: url(../assets/images/splashpages/audiencesegments-bg-bl.png) no-repeat, url(../assets/images/splashpages/audiencesegments-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
   &.bg-cpm {
     background: url(../assets/images/splashpages/cpm-bg-bl.png) no-repeat, url(../assets/images/splashpages/cpm-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
   &.bg-maxcreative {
     background: url(../assets/images/splashpages/maxcreative-bg-bl.png) no-repeat, url(../assets/images/splashpages/maxcreative-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
   &.bg-sponsorships {
     background: url(../assets/images/splashpages/sponsorships-bg-bl.png) no-repeat, url(../assets/images/splashpages/sponsorships-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
   &.bg-targetingmatrix {
     background: url(../assets/images/splashpages/targetingmatrix-bg-bl.png) no-repeat, url(../assets/images/splashpages/targetingmatrix-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
+  }
+
+
+  &.bg-dyndisplay {
+    background: url(../assets/images/splashpages/dyndisplay-bg-bl.png) no-repeat, url(../assets/images/splashpages/dyndisplay-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
 
   &.bg-gofish {
     background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   // 103
   &.bg-cassette103 {
     background: url(../assets/images/splashpages/cassette103-bg-bl.png) no-repeat, url(../assets/images/splashpages/cassette103-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   // 104
   &.bg-creativepolicies {
      background: url(../assets/images/splashpages/creativepolicies-bg-bl.png) no-repeat, url(../assets/images/splashpages/creativepolicies-bg-tr.png) no-repeat;
      background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
   &.bg-audio2 {
     background: url(../assets/images/splashpages/audio2-bg-bl.png) no-repeat, url(../assets/images/splashpages/audio2-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   // 105
   &.bg-yieldmax {
     background: url(../assets/images/splashpages/yieldmax-bg-bl.png) no-repeat, url(../assets/images/splashpages/yieldmax-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   // 106
@@ -102,31 +124,43 @@
   &.bg-coreaudio {
     background: url(../assets/images/splashpages/coreaudio-bg-bl.png) no-repeat, url(../assets/images/splashpages/coreaudio-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   &.bg-coredisplay {
     background: url(../assets/images/splashpages/coredisplay-bg-bl.png) no-repeat, url(../assets/images/splashpages/coredisplay-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   &.bg-corevideo {
     background: url(../assets/images/splashpages/corevideo-bg-bl.png) no-repeat, url(../assets/images/splashpages/corevideo-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   &.bg-corebrandstations {
     background: url(../assets/images/splashpages/corebrandstations-bg-bl.png) no-repeat, url(../assets/images/splashpages/corebrandstations-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   &.bg-coresponsorship {
     background: url(../assets/images/splashpages/coresponsorship-bg-bl.png) no-repeat, url(../assets/images/splashpages/coresponsorship-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   &.bg-coregame {
     background: url(../assets/images/splashpages/coregame-bg-bl.png) no-repeat, url(../assets/images/splashpages/coregame-bg-tr.png) no-repeat;
     background-position: bottom left, top right;
+    background-size: 50%, 50%;
+  }
+
+  &.bg-finalquiz {
+    background: url(../assets/images/splashpages/gofish-bg-bl.png) no-repeat, url(../assets/images/splashpages/gofish-bg-tr.png) no-repeat;
+    background-position: bottom left, top right;
+    background-size: 50%, 50%;
   }
 
   position: absolute;
@@ -142,6 +176,15 @@
   height: 400px;
   content: '';
   mix-blend-mode: overlay;
+}
+
+.conclusion-container {
+  & .splash-image-container {
+    margin-top: -50px;
+  }
+  & .splash-title-bg {
+    margin-top: -50px;
+  }
 }
 
 .splash-image-container {
@@ -189,7 +232,7 @@
     background: url(../assets/images/badges/badge-bg.png) no-repeat top center;
     position: absolute;
     display: block;
-    bottom: 0px;
+    bottom: -10px;
     left: 50%;
     margin-left: -200px;
     width: 400px;
@@ -208,7 +251,7 @@
 
   & .conclusion-title {
     position: relative;
-    top: 50px;
+    top: 35px;
     color: white;
     font-family: $font-h1;
     //font-weight: 400;

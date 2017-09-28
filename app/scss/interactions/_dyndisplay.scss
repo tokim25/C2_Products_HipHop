@@ -1,0 +1,138 @@
+
+#dyndisplay-view {
+  @extend %view;
+  & .module-title {
+    // modify color??
+  }
+
+  & .dyndisplay-popup{
+    @include vertical-align;
+    left: 40%;
+    margin-top: 2%;
+    background: url(../assets/images/dyndisplay/textbox.png) no-repeat;
+    width: 50%;
+    @include aspect-ratio(868/834);
+    background-size: 100% auto;
+    box-sizing: border-box;
+
+    & .content {
+      text-align: left;
+      @include hover-hack;
+      & h1 {
+        text-align: center;
+      }
+      & p, b, a, li, ol, ul {
+        color: white;
+        font-size: 1.4vw;
+        line-height: 120%;
+        margin-top: 3%;
+        //text-align: justify;
+      }
+      padding: 9% 13% 0% 15%;
+      box-sizing:border-box;
+    }
+
+  }
+}
+
+.items-container {
+  width: 18%;
+  right: 50%;
+  margin-right: 18%;
+  @include vertical-align;
+
+  & .cr-item {
+    width: 100%;
+    @include aspect-ratio(300/250);
+    position: relative;
+    cursor: pointer;
+
+    &:nth-of-type(1) {
+      background: url(../assets/images/dyndisplay/paint1.png) no-repeat center center;
+      background-size: contain;
+      & .cr-item-img {
+        background: url(../assets/images/dyndisplay/hat1.png) no-repeat;
+        background-size: cover;
+      }
+    }
+    &:nth-of-type(2) {
+      background: url(../assets/images/dyndisplay/paint2.png) no-repeat center center;
+      background-size: contain;
+      & .cr-item-img {
+        background: url(../assets/images/dyndisplay/hat2.png) no-repeat;
+        background-size: cover;
+      }
+    }
+    &:nth-of-type(3) {
+      background: url(../assets/images/dyndisplay/paint3.png) no-repeat center center;
+      background-size: contain;
+      & .cr-item-img {
+        background: url(../assets/images/dyndisplay/hat3.png) no-repeat;
+        background-size: cover;
+      }
+    }
+
+
+    & .cr-item-label {
+      @include horizontal-align;
+      bottom: 0;
+      font-family: $font-h1;
+      width: 200%;
+      color: white;
+      padding: 0;
+      text-align: center;
+
+
+    }
+    & .item-done-check {
+      background: url(../assets/images/ui/cr-done-check.png) 0px 0px;
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      top: 50%;
+      left: -15%;
+      display: none;
+    }
+    & .cr-item-img {
+      width: 100%;
+      height: 100%;
+      @include aspect-ratio(300/250);
+      transition: all 0.3s;
+
+    }
+
+    &:hover {
+      //margin-top: -15px;
+      & .cr-item-img {
+        @include scale(1.2, 1.2);
+      }
+    }
+
+    &.selected, &.selected.completed {
+      & p {
+      }
+    }
+    &.completed {
+      & p {
+      }
+      & .item-done-check {
+        display: block;
+      }
+    }
+    cursor: pointer;
+    & p {
+    }
+  }
+
+
+
+}
+
+@media screen and (min-width: 1400px) {
+  .popup-body {
+    & p, ul, a, li, b {
+      font-size: 20px !important;
+    }
+  }
+}
+

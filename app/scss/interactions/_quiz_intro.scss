@@ -2,9 +2,9 @@
   @extend %view;
 
   & .blob4-popup {
-    left: 100px;
+    right: 50%;
     @include vertical-align;
-    margin-top: -100px;
+    margin-top: -50px;
   }
 }
 
