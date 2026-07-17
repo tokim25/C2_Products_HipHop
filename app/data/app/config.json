@@ -1,4 +1,7 @@
 {
+    "utilsConfig": {
+        "loggingEnabled": true
+    },
     "projectTitle": "The School of Hip Hop: Intro to Products",
     "projectID": "products",
     "version": "Gold 1.3",
